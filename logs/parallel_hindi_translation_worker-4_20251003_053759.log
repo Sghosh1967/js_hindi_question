@@ -1,0 +1,18 @@
+2025-10-03 05:37:59,477 - __main__ - INFO - [parallel_hindi_translator.py:647] - Parallel Hindi Translation Service started - Worker: worker-4
+2025-10-03 05:37:59,477 - __main__ - INFO - [parallel_hindi_translator.py:648] - Assigned collections for worker-4: ['ssc_cgl_questions', 'ssc_chsl_questions', 'upsc_prelims_questions']
+2025-10-03 05:37:59,477 - __main__ - INFO - [parallel_hindi_translator.py:616] - Using API Provider: claude
+2025-10-03 05:37:59,477 - __main__ - INFO - [parallel_hindi_translator.py:618] - Claude Model: claude-3-5-sonnet-20241022
+2025-10-03 05:37:59,477 - __main__ - INFO - [parallel_hindi_translator.py:619] - Claude Base URL: https://api.anthropic.com
+2025-10-03 05:37:59,478 - __main__ - INFO - [parallel_hindi_translator.py:923] - Health check server started on port 8080
+2025-10-03 05:38:01,480 - __main__ - INFO - [parallel_hindi_translator.py:839] - Starting parallel processing for all collections
+2025-10-03 05:38:01,662 - root - INFO - [parallel_hindi_translator.py:481] - Connected to MongoDB: jobsafal_test
+2025-10-03 05:38:01,735 - __main__ - INFO - [parallel_hindi_translator.py:855] - Collection ssc_cgl_questions: 1194 records to translate
+2025-10-03 05:38:01,810 - __main__ - INFO - [parallel_hindi_translator.py:855] - Collection ssc_chsl_questions: 1026 records to translate
+2025-10-03 05:38:01,886 - __main__ - INFO - [parallel_hindi_translator.py:855] - Collection upsc_prelims_questions: 588 records to translate
+2025-10-03 05:38:01,886 - __main__ - INFO - [parallel_hindi_translator.py:869] - Worker worker-4 processing collection: ssc_cgl_questions
+2025-10-03 05:38:01,887 - __main__ - INFO - [parallel_hindi_translator.py:757] - Starting processing for collection: ssc_cgl_questions
+2025-10-03 05:38:01,961 - __main__ - INFO - [parallel_hindi_translator.py:783] - Collection ssc_cgl_questions: 1194 records remaining to translate
+2025-10-03 05:38:02,168 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from ssc_cgl_questions
+2025-10-03 05:38:02,168 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch ssc_cgl_questions_1759469882 with 10 records
+2025-10-03 05:38:02,176 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:38:16,637 - __main__ - INFO - [parallel_hindi_translator.py:692] - Received shutdown signal, initiating graceful shutdown...

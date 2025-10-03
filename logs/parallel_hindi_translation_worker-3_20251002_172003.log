@@ -1,0 +1,516 @@
+2025-10-02 17:20:03,592 - __main__ - INFO - [parallel_hindi_translator.py:583] - Parallel Hindi Translation Service started - Worker: worker-3
+2025-10-02 17:20:03,592 - __main__ - INFO - [parallel_hindi_translator.py:552] - Using API Provider: claude
+2025-10-02 17:20:03,592 - __main__ - INFO - [parallel_hindi_translator.py:554] - Claude Model: claude-3-5-sonnet-20241022
+2025-10-02 17:20:03,592 - __main__ - INFO - [parallel_hindi_translator.py:555] - Claude Base URL: https://api.anthropic.com
+2025-10-02 17:20:03,592 - __main__ - INFO - [parallel_hindi_translator.py:854] - Health check server started on port 8080
+2025-10-02 17:20:05,596 - __main__ - INFO - [parallel_hindi_translator.py:774] - Starting parallel processing for all collections
+2025-10-02 17:20:05,740 - root - INFO - [parallel_hindi_translator.py:417] - Connected to MongoDB: jobsafal_test
+2025-10-02 17:20:05,853 - __main__ - INFO - [parallel_hindi_translator.py:790] - Collection delhi_police_constable_questions: 1882 records to translate
+2025-10-02 17:20:05,938 - __main__ - INFO - [parallel_hindi_translator.py:790] - Collection ibps_clerk_questions: 997 records to translate
+2025-10-02 17:20:06,025 - __main__ - INFO - [parallel_hindi_translator.py:790] - Collection ibps_po_questions: 958 records to translate
+2025-10-02 17:20:06,113 - __main__ - INFO - [parallel_hindi_translator.py:790] - Collection ibps_rrb_po_questions: 817 records to translate
+2025-10-02 17:20:06,198 - __main__ - INFO - [parallel_hindi_translator.py:790] - Collection lic_aao_questions: 633 records to translate
+2025-10-02 17:20:06,287 - __main__ - INFO - [parallel_hindi_translator.py:790] - Collection lic_ado_questions: 1425 records to translate
+2025-10-02 17:20:06,370 - __main__ - INFO - [parallel_hindi_translator.py:790] - Collection lic_assistant_questions: 853 records to translate
+2025-10-02 17:20:06,454 - __main__ - INFO - [parallel_hindi_translator.py:790] - Collection rbi_assistant_questions: 468 records to translate
+2025-10-02 17:20:06,538 - __main__ - INFO - [parallel_hindi_translator.py:790] - Collection rbi_grade_b_questions: 475 records to translate
+2025-10-02 17:20:06,621 - __main__ - INFO - [parallel_hindi_translator.py:790] - Collection rrb_group_d_questions: 218 records to translate
+2025-10-02 17:20:06,705 - __main__ - INFO - [parallel_hindi_translator.py:790] - Collection rrb_je_questions: 1271 records to translate
+2025-10-02 17:20:06,788 - __main__ - INFO - [parallel_hindi_translator.py:790] - Collection rrb_ntpc_questions: 1240 records to translate
+2025-10-02 17:20:06,871 - __main__ - INFO - [parallel_hindi_translator.py:790] - Collection sbi_clerk_questions: 1311 records to translate
+2025-10-02 17:20:06,955 - __main__ - INFO - [parallel_hindi_translator.py:790] - Collection sbi_po_questions: 1153 records to translate
+2025-10-02 17:20:07,037 - __main__ - INFO - [parallel_hindi_translator.py:790] - Collection ssc_cgl_questions: 1194 records to translate
+2025-10-02 17:20:07,121 - __main__ - INFO - [parallel_hindi_translator.py:790] - Collection ssc_chsl_questions: 546 records to translate
+2025-10-02 17:20:07,204 - __main__ - INFO - [parallel_hindi_translator.py:790] - Collection upsc_prelims_questions: 339 records to translate
+2025-10-02 17:20:07,204 - __main__ - INFO - [parallel_hindi_translator.py:692] - Starting processing for collection: delhi_police_constable_questions
+2025-10-02 17:20:07,320 - __main__ - INFO - [parallel_hindi_translator.py:718] - Collection delhi_police_constable_questions: 1882 records remaining to translate
+2025-10-02 17:20:07,466 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-02 17:20:07,467 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch delhi_police_constable_questions_1759425607 with 10 records
+2025-10-02 17:20:07,467 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch delhi_police_constable_questions_1759425607: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:07,467 - __main__ - INFO - [parallel_hindi_translator.py:692] - Starting processing for collection: ibps_clerk_questions
+2025-10-02 17:20:07,554 - __main__ - INFO - [parallel_hindi_translator.py:718] - Collection ibps_clerk_questions: 997 records remaining to translate
+2025-10-02 17:20:07,669 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_clerk_questions
+2025-10-02 17:20:07,670 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_clerk_questions_1759425607 with 10 records
+2025-10-02 17:20:07,670 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_clerk_questions_1759425607: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:07,670 - __main__ - INFO - [parallel_hindi_translator.py:692] - Starting processing for collection: ibps_po_questions
+2025-10-02 17:20:07,760 - __main__ - INFO - [parallel_hindi_translator.py:718] - Collection ibps_po_questions: 958 records remaining to translate
+2025-10-02 17:20:07,876 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_po_questions
+2025-10-02 17:20:07,876 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_po_questions_1759425607 with 10 records
+2025-10-02 17:20:07,876 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_po_questions_1759425607: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:07,877 - __main__ - INFO - [parallel_hindi_translator.py:692] - Starting processing for collection: ibps_rrb_po_questions
+2025-10-02 17:20:07,964 - __main__ - INFO - [parallel_hindi_translator.py:718] - Collection ibps_rrb_po_questions: 817 records remaining to translate
+2025-10-02 17:20:08,084 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_rrb_po_questions
+2025-10-02 17:20:08,084 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_rrb_po_questions_1759425608 with 10 records
+2025-10-02 17:20:08,084 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_rrb_po_questions_1759425608: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:08,085 - __main__ - INFO - [parallel_hindi_translator.py:692] - Starting processing for collection: lic_aao_questions
+2025-10-02 17:20:08,172 - __main__ - INFO - [parallel_hindi_translator.py:718] - Collection lic_aao_questions: 633 records remaining to translate
+2025-10-02 17:20:08,288 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-02 17:20:08,288 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_aao_questions_1759425608 with 10 records
+2025-10-02 17:20:08,288 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_aao_questions_1759425608: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:08,288 - __main__ - INFO - [parallel_hindi_translator.py:692] - Starting processing for collection: lic_ado_questions
+2025-10-02 17:20:08,374 - __main__ - INFO - [parallel_hindi_translator.py:718] - Collection lic_ado_questions: 1425 records remaining to translate
+2025-10-02 17:20:08,492 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_ado_questions
+2025-10-02 17:20:08,493 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_ado_questions_1759425608 with 10 records
+2025-10-02 17:20:08,493 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_ado_questions_1759425608: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:08,493 - __main__ - INFO - [parallel_hindi_translator.py:692] - Starting processing for collection: lic_assistant_questions
+2025-10-02 17:20:08,578 - __main__ - INFO - [parallel_hindi_translator.py:718] - Collection lic_assistant_questions: 853 records remaining to translate
+2025-10-02 17:20:08,693 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_assistant_questions
+2025-10-02 17:20:08,693 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_assistant_questions_1759425608 with 10 records
+2025-10-02 17:20:08,693 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_assistant_questions_1759425608: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:08,693 - __main__ - INFO - [parallel_hindi_translator.py:692] - Starting processing for collection: rbi_assistant_questions
+2025-10-02 17:20:08,784 - __main__ - INFO - [parallel_hindi_translator.py:718] - Collection rbi_assistant_questions: 468 records remaining to translate
+2025-10-02 17:20:08,900 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_assistant_questions
+2025-10-02 17:20:08,900 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_assistant_questions_1759425608 with 10 records
+2025-10-02 17:20:08,901 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_assistant_questions_1759425608: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:08,901 - __main__ - INFO - [parallel_hindi_translator.py:692] - Starting processing for collection: rbi_grade_b_questions
+2025-10-02 17:20:08,986 - __main__ - INFO - [parallel_hindi_translator.py:718] - Collection rbi_grade_b_questions: 475 records remaining to translate
+2025-10-02 17:20:09,099 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-02 17:20:09,100 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_grade_b_questions_1759425609 with 10 records
+2025-10-02 17:20:09,100 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_grade_b_questions_1759425609: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:09,100 - __main__ - INFO - [parallel_hindi_translator.py:692] - Starting processing for collection: rrb_group_d_questions
+2025-10-02 17:20:09,182 - __main__ - INFO - [parallel_hindi_translator.py:718] - Collection rrb_group_d_questions: 218 records remaining to translate
+2025-10-02 17:20:09,305 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rrb_group_d_questions
+2025-10-02 17:20:09,305 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rrb_group_d_questions_1759425609 with 10 records
+2025-10-02 17:20:09,305 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rrb_group_d_questions_1759425609: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:09,459 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-02 17:20:09,459 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch delhi_police_constable_questions_1759425609 with 10 records
+2025-10-02 17:20:09,460 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch delhi_police_constable_questions_1759425609: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:09,579 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_clerk_questions
+2025-10-02 17:20:09,579 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_clerk_questions_1759425609 with 10 records
+2025-10-02 17:20:09,579 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_clerk_questions_1759425609: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:09,695 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_po_questions
+2025-10-02 17:20:09,695 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_po_questions_1759425609 with 10 records
+2025-10-02 17:20:09,695 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_po_questions_1759425609: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:09,815 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_rrb_po_questions
+2025-10-02 17:20:09,816 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_rrb_po_questions_1759425609 with 10 records
+2025-10-02 17:20:09,817 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_rrb_po_questions_1759425609: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:09,930 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-02 17:20:09,930 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_aao_questions_1759425609 with 10 records
+2025-10-02 17:20:09,931 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_aao_questions_1759425609: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:10,052 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_ado_questions
+2025-10-02 17:20:10,052 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_ado_questions_1759425610 with 10 records
+2025-10-02 17:20:10,053 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_ado_questions_1759425610: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:10,168 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_assistant_questions
+2025-10-02 17:20:10,169 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_assistant_questions_1759425610 with 10 records
+2025-10-02 17:20:10,169 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_assistant_questions_1759425610: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:10,284 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_assistant_questions
+2025-10-02 17:20:10,285 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_assistant_questions_1759425610 with 10 records
+2025-10-02 17:20:10,285 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_assistant_questions_1759425610: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:10,400 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-02 17:20:10,401 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_grade_b_questions_1759425610 with 10 records
+2025-10-02 17:20:10,401 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_grade_b_questions_1759425610: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:10,517 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rrb_group_d_questions
+2025-10-02 17:20:10,517 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rrb_group_d_questions_1759425610 with 10 records
+2025-10-02 17:20:10,518 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rrb_group_d_questions_1759425610: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:10,668 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-02 17:20:10,669 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch delhi_police_constable_questions_1759425610 with 10 records
+2025-10-02 17:20:10,669 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch delhi_police_constable_questions_1759425610: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:10,784 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_clerk_questions
+2025-10-02 17:20:10,784 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_clerk_questions_1759425610 with 10 records
+2025-10-02 17:20:10,785 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_clerk_questions_1759425610: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:10,903 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_po_questions
+2025-10-02 17:20:10,904 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_po_questions_1759425610 with 10 records
+2025-10-02 17:20:10,904 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_po_questions_1759425610: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:11,020 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_rrb_po_questions
+2025-10-02 17:20:11,020 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_rrb_po_questions_1759425611 with 10 records
+2025-10-02 17:20:11,021 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_rrb_po_questions_1759425611: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:11,146 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-02 17:20:11,147 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_aao_questions_1759425611 with 10 records
+2025-10-02 17:20:11,147 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_aao_questions_1759425611: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:11,263 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_ado_questions
+2025-10-02 17:20:11,263 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_ado_questions_1759425611 with 10 records
+2025-10-02 17:20:11,263 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_ado_questions_1759425611: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:11,382 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_assistant_questions
+2025-10-02 17:20:11,383 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_assistant_questions_1759425611 with 10 records
+2025-10-02 17:20:11,383 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_assistant_questions_1759425611: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:11,502 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_assistant_questions
+2025-10-02 17:20:11,502 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_assistant_questions_1759425611 with 10 records
+2025-10-02 17:20:11,503 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_assistant_questions_1759425611: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:11,628 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-02 17:20:11,628 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_grade_b_questions_1759425611 with 10 records
+2025-10-02 17:20:11,629 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_grade_b_questions_1759425611: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:11,750 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rrb_group_d_questions
+2025-10-02 17:20:11,750 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rrb_group_d_questions_1759425611 with 10 records
+2025-10-02 17:20:11,751 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rrb_group_d_questions_1759425611: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:11,904 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-02 17:20:11,905 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch delhi_police_constable_questions_1759425611 with 10 records
+2025-10-02 17:20:11,905 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch delhi_police_constable_questions_1759425611: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:12,019 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_clerk_questions
+2025-10-02 17:20:12,019 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_clerk_questions_1759425612 with 10 records
+2025-10-02 17:20:12,019 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_clerk_questions_1759425612: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:12,139 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_po_questions
+2025-10-02 17:20:12,139 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_po_questions_1759425612 with 10 records
+2025-10-02 17:20:12,139 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_po_questions_1759425612: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:12,258 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_rrb_po_questions
+2025-10-02 17:20:12,258 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_rrb_po_questions_1759425612 with 10 records
+2025-10-02 17:20:12,259 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_rrb_po_questions_1759425612: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:12,375 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-02 17:20:12,375 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_aao_questions_1759425612 with 10 records
+2025-10-02 17:20:12,375 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_aao_questions_1759425612: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:12,494 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_ado_questions
+2025-10-02 17:20:12,495 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_ado_questions_1759425612 with 10 records
+2025-10-02 17:20:12,495 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_ado_questions_1759425612: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:12,607 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_assistant_questions
+2025-10-02 17:20:12,607 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_assistant_questions_1759425612 with 10 records
+2025-10-02 17:20:12,607 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_assistant_questions_1759425612: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:12,731 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_assistant_questions
+2025-10-02 17:20:12,731 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_assistant_questions_1759425612 with 10 records
+2025-10-02 17:20:12,731 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_assistant_questions_1759425612: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:12,854 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-02 17:20:12,854 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_grade_b_questions_1759425612 with 10 records
+2025-10-02 17:20:12,854 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_grade_b_questions_1759425612: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:12,969 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rrb_group_d_questions
+2025-10-02 17:20:12,970 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rrb_group_d_questions_1759425612 with 10 records
+2025-10-02 17:20:12,970 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rrb_group_d_questions_1759425612: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:13,124 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-02 17:20:13,125 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch delhi_police_constable_questions_1759425613 with 10 records
+2025-10-02 17:20:13,125 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch delhi_police_constable_questions_1759425613: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:13,239 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_clerk_questions
+2025-10-02 17:20:13,239 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_clerk_questions_1759425613 with 10 records
+2025-10-02 17:20:13,239 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_clerk_questions_1759425613: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:13,354 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_po_questions
+2025-10-02 17:20:13,354 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_po_questions_1759425613 with 10 records
+2025-10-02 17:20:13,354 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_po_questions_1759425613: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:13,471 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_rrb_po_questions
+2025-10-02 17:20:13,471 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_rrb_po_questions_1759425613 with 10 records
+2025-10-02 17:20:13,471 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_rrb_po_questions_1759425613: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:13,589 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-02 17:20:13,590 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_aao_questions_1759425613 with 10 records
+2025-10-02 17:20:13,590 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_aao_questions_1759425613: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:13,711 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_ado_questions
+2025-10-02 17:20:13,711 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_ado_questions_1759425613 with 10 records
+2025-10-02 17:20:13,711 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_ado_questions_1759425613: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:13,830 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_assistant_questions
+2025-10-02 17:20:13,830 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_assistant_questions_1759425613 with 10 records
+2025-10-02 17:20:13,830 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_assistant_questions_1759425613: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:13,946 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_assistant_questions
+2025-10-02 17:20:13,946 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_assistant_questions_1759425613 with 10 records
+2025-10-02 17:20:13,946 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_assistant_questions_1759425613: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:14,059 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-02 17:20:14,059 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_grade_b_questions_1759425614 with 10 records
+2025-10-02 17:20:14,059 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_grade_b_questions_1759425614: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:14,178 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rrb_group_d_questions
+2025-10-02 17:20:14,179 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rrb_group_d_questions_1759425614 with 10 records
+2025-10-02 17:20:14,179 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rrb_group_d_questions_1759425614: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:14,334 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-02 17:20:14,335 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch delhi_police_constable_questions_1759425614 with 10 records
+2025-10-02 17:20:14,335 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch delhi_police_constable_questions_1759425614: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:14,452 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_clerk_questions
+2025-10-02 17:20:14,453 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_clerk_questions_1759425614 with 10 records
+2025-10-02 17:20:14,453 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_clerk_questions_1759425614: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:14,571 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_po_questions
+2025-10-02 17:20:14,571 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_po_questions_1759425614 with 10 records
+2025-10-02 17:20:14,571 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_po_questions_1759425614: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:14,690 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_rrb_po_questions
+2025-10-02 17:20:14,691 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_rrb_po_questions_1759425614 with 10 records
+2025-10-02 17:20:14,691 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_rrb_po_questions_1759425614: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:14,811 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-02 17:20:14,811 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_aao_questions_1759425614 with 10 records
+2025-10-02 17:20:14,811 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_aao_questions_1759425614: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:14,923 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_ado_questions
+2025-10-02 17:20:14,924 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_ado_questions_1759425614 with 10 records
+2025-10-02 17:20:14,924 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_ado_questions_1759425614: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:15,043 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_assistant_questions
+2025-10-02 17:20:15,043 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_assistant_questions_1759425615 with 10 records
+2025-10-02 17:20:15,043 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_assistant_questions_1759425615: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:15,161 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_assistant_questions
+2025-10-02 17:20:15,162 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_assistant_questions_1759425615 with 10 records
+2025-10-02 17:20:15,162 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_assistant_questions_1759425615: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:15,279 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-02 17:20:15,279 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_grade_b_questions_1759425615 with 10 records
+2025-10-02 17:20:15,279 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_grade_b_questions_1759425615: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:15,397 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rrb_group_d_questions
+2025-10-02 17:20:15,398 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rrb_group_d_questions_1759425615 with 10 records
+2025-10-02 17:20:15,398 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rrb_group_d_questions_1759425615: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:15,551 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-02 17:20:15,551 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch delhi_police_constable_questions_1759425615 with 10 records
+2025-10-02 17:20:15,552 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch delhi_police_constable_questions_1759425615: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:15,667 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_clerk_questions
+2025-10-02 17:20:15,667 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_clerk_questions_1759425615 with 10 records
+2025-10-02 17:20:15,668 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_clerk_questions_1759425615: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:15,783 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_po_questions
+2025-10-02 17:20:15,784 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_po_questions_1759425615 with 10 records
+2025-10-02 17:20:15,784 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_po_questions_1759425615: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:15,900 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_rrb_po_questions
+2025-10-02 17:20:15,900 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_rrb_po_questions_1759425615 with 10 records
+2025-10-02 17:20:15,900 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_rrb_po_questions_1759425615: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:16,016 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-02 17:20:16,016 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_aao_questions_1759425616 with 10 records
+2025-10-02 17:20:16,016 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_aao_questions_1759425616: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:16,129 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_ado_questions
+2025-10-02 17:20:16,129 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_ado_questions_1759425616 with 10 records
+2025-10-02 17:20:16,129 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_ado_questions_1759425616: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:16,246 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_assistant_questions
+2025-10-02 17:20:16,246 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_assistant_questions_1759425616 with 10 records
+2025-10-02 17:20:16,246 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_assistant_questions_1759425616: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:16,366 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_assistant_questions
+2025-10-02 17:20:16,366 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_assistant_questions_1759425616 with 10 records
+2025-10-02 17:20:16,367 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_assistant_questions_1759425616: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:16,481 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-02 17:20:16,481 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_grade_b_questions_1759425616 with 10 records
+2025-10-02 17:20:16,481 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_grade_b_questions_1759425616: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:16,592 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rrb_group_d_questions
+2025-10-02 17:20:16,593 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rrb_group_d_questions_1759425616 with 10 records
+2025-10-02 17:20:16,593 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rrb_group_d_questions_1759425616: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:16,736 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-02 17:20:16,736 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch delhi_police_constable_questions_1759425616 with 10 records
+2025-10-02 17:20:16,736 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch delhi_police_constable_questions_1759425616: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:16,850 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_clerk_questions
+2025-10-02 17:20:16,850 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_clerk_questions_1759425616 with 10 records
+2025-10-02 17:20:16,850 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_clerk_questions_1759425616: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:16,960 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_po_questions
+2025-10-02 17:20:16,961 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_po_questions_1759425616 with 10 records
+2025-10-02 17:20:16,961 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_po_questions_1759425616: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:17,074 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_rrb_po_questions
+2025-10-02 17:20:17,074 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_rrb_po_questions_1759425617 with 10 records
+2025-10-02 17:20:17,074 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_rrb_po_questions_1759425617: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:17,189 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-02 17:20:17,189 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_aao_questions_1759425617 with 10 records
+2025-10-02 17:20:17,190 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_aao_questions_1759425617: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:17,308 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_ado_questions
+2025-10-02 17:20:17,309 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_ado_questions_1759425617 with 10 records
+2025-10-02 17:20:17,309 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_ado_questions_1759425617: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:17,423 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_assistant_questions
+2025-10-02 17:20:17,423 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_assistant_questions_1759425617 with 10 records
+2025-10-02 17:20:17,423 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_assistant_questions_1759425617: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:17,537 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_assistant_questions
+2025-10-02 17:20:17,537 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_assistant_questions_1759425617 with 10 records
+2025-10-02 17:20:17,538 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_assistant_questions_1759425617: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:17,657 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-02 17:20:17,657 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_grade_b_questions_1759425617 with 10 records
+2025-10-02 17:20:17,657 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_grade_b_questions_1759425617: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:17,772 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rrb_group_d_questions
+2025-10-02 17:20:17,772 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rrb_group_d_questions_1759425617 with 10 records
+2025-10-02 17:20:17,773 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rrb_group_d_questions_1759425617: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:17,918 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-02 17:20:17,918 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch delhi_police_constable_questions_1759425617 with 10 records
+2025-10-02 17:20:17,918 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch delhi_police_constable_questions_1759425617: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:18,031 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_clerk_questions
+2025-10-02 17:20:18,031 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_clerk_questions_1759425618 with 10 records
+2025-10-02 17:20:18,031 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_clerk_questions_1759425618: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:18,152 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_po_questions
+2025-10-02 17:20:18,152 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_po_questions_1759425618 with 10 records
+2025-10-02 17:20:18,153 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_po_questions_1759425618: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:18,303 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_rrb_po_questions
+2025-10-02 17:20:18,304 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_rrb_po_questions_1759425618 with 10 records
+2025-10-02 17:20:18,304 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_rrb_po_questions_1759425618: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:18,418 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-02 17:20:18,419 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_aao_questions_1759425618 with 10 records
+2025-10-02 17:20:18,419 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_aao_questions_1759425618: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:18,535 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_ado_questions
+2025-10-02 17:20:18,535 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_ado_questions_1759425618 with 10 records
+2025-10-02 17:20:18,535 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_ado_questions_1759425618: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:18,654 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_assistant_questions
+2025-10-02 17:20:18,655 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_assistant_questions_1759425618 with 10 records
+2025-10-02 17:20:18,655 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_assistant_questions_1759425618: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:18,766 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_assistant_questions
+2025-10-02 17:20:18,767 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_assistant_questions_1759425618 with 10 records
+2025-10-02 17:20:18,767 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_assistant_questions_1759425618: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:18,883 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-02 17:20:18,883 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_grade_b_questions_1759425618 with 10 records
+2025-10-02 17:20:18,884 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_grade_b_questions_1759425618: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:18,998 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rrb_group_d_questions
+2025-10-02 17:20:18,999 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rrb_group_d_questions_1759425618 with 10 records
+2025-10-02 17:20:18,999 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rrb_group_d_questions_1759425618: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:19,143 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-02 17:20:19,144 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch delhi_police_constable_questions_1759425619 with 10 records
+2025-10-02 17:20:19,144 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch delhi_police_constable_questions_1759425619: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:19,258 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_clerk_questions
+2025-10-02 17:20:19,258 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_clerk_questions_1759425619 with 10 records
+2025-10-02 17:20:19,258 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_clerk_questions_1759425619: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:19,369 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_po_questions
+2025-10-02 17:20:19,370 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_po_questions_1759425619 with 10 records
+2025-10-02 17:20:19,370 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_po_questions_1759425619: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:19,482 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_rrb_po_questions
+2025-10-02 17:20:19,482 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_rrb_po_questions_1759425619 with 10 records
+2025-10-02 17:20:19,482 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_rrb_po_questions_1759425619: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:19,597 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-02 17:20:19,597 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_aao_questions_1759425619 with 10 records
+2025-10-02 17:20:19,597 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_aao_questions_1759425619: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:19,713 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_ado_questions
+2025-10-02 17:20:19,713 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_ado_questions_1759425619 with 10 records
+2025-10-02 17:20:19,713 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_ado_questions_1759425619: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:19,828 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_assistant_questions
+2025-10-02 17:20:19,828 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_assistant_questions_1759425619 with 10 records
+2025-10-02 17:20:19,829 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_assistant_questions_1759425619: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:19,946 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_assistant_questions
+2025-10-02 17:20:19,946 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_assistant_questions_1759425619 with 10 records
+2025-10-02 17:20:19,946 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_assistant_questions_1759425619: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:20,066 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-02 17:20:20,066 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_grade_b_questions_1759425620 with 10 records
+2025-10-02 17:20:20,067 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_grade_b_questions_1759425620: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:20,180 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rrb_group_d_questions
+2025-10-02 17:20:20,181 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rrb_group_d_questions_1759425620 with 10 records
+2025-10-02 17:20:20,181 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rrb_group_d_questions_1759425620: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:20,339 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-02 17:20:20,340 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch delhi_police_constable_questions_1759425620 with 10 records
+2025-10-02 17:20:20,340 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch delhi_police_constable_questions_1759425620: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:20,458 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_clerk_questions
+2025-10-02 17:20:20,458 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_clerk_questions_1759425620 with 10 records
+2025-10-02 17:20:20,458 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_clerk_questions_1759425620: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:20,579 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_po_questions
+2025-10-02 17:20:20,579 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_po_questions_1759425620 with 10 records
+2025-10-02 17:20:20,580 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_po_questions_1759425620: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:20,699 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_rrb_po_questions
+2025-10-02 17:20:20,699 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_rrb_po_questions_1759425620 with 10 records
+2025-10-02 17:20:20,700 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_rrb_po_questions_1759425620: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:20,812 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-02 17:20:20,813 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_aao_questions_1759425620 with 10 records
+2025-10-02 17:20:20,813 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_aao_questions_1759425620: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:20,928 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_ado_questions
+2025-10-02 17:20:20,928 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_ado_questions_1759425620 with 10 records
+2025-10-02 17:20:20,928 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_ado_questions_1759425620: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:21,044 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_assistant_questions
+2025-10-02 17:20:21,045 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_assistant_questions_1759425621 with 10 records
+2025-10-02 17:20:21,045 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_assistant_questions_1759425621: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:21,157 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_assistant_questions
+2025-10-02 17:20:21,157 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_assistant_questions_1759425621 with 10 records
+2025-10-02 17:20:21,157 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_assistant_questions_1759425621: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:21,272 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-02 17:20:21,272 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_grade_b_questions_1759425621 with 10 records
+2025-10-02 17:20:21,272 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_grade_b_questions_1759425621: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:21,398 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rrb_group_d_questions
+2025-10-02 17:20:21,399 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rrb_group_d_questions_1759425621 with 10 records
+2025-10-02 17:20:21,399 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rrb_group_d_questions_1759425621: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:21,568 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-02 17:20:21,568 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch delhi_police_constable_questions_1759425621 with 10 records
+2025-10-02 17:20:21,569 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch delhi_police_constable_questions_1759425621: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:21,684 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_clerk_questions
+2025-10-02 17:20:21,685 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_clerk_questions_1759425621 with 10 records
+2025-10-02 17:20:21,685 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_clerk_questions_1759425621: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:21,802 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_po_questions
+2025-10-02 17:20:21,802 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_po_questions_1759425621 with 10 records
+2025-10-02 17:20:21,803 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_po_questions_1759425621: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:21,924 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_rrb_po_questions
+2025-10-02 17:20:21,925 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_rrb_po_questions_1759425621 with 10 records
+2025-10-02 17:20:21,925 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_rrb_po_questions_1759425621: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:22,050 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-02 17:20:22,050 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_aao_questions_1759425622 with 10 records
+2025-10-02 17:20:22,051 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_aao_questions_1759425622: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:22,168 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_ado_questions
+2025-10-02 17:20:22,169 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_ado_questions_1759425622 with 10 records
+2025-10-02 17:20:22,169 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_ado_questions_1759425622: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:22,290 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_assistant_questions
+2025-10-02 17:20:22,290 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_assistant_questions_1759425622 with 10 records
+2025-10-02 17:20:22,290 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_assistant_questions_1759425622: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:22,407 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_assistant_questions
+2025-10-02 17:20:22,408 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_assistant_questions_1759425622 with 10 records
+2025-10-02 17:20:22,408 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_assistant_questions_1759425622: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:22,527 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-02 17:20:22,528 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_grade_b_questions_1759425622 with 10 records
+2025-10-02 17:20:22,528 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_grade_b_questions_1759425622: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:22,653 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rrb_group_d_questions
+2025-10-02 17:20:22,654 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rrb_group_d_questions_1759425622 with 10 records
+2025-10-02 17:20:22,654 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rrb_group_d_questions_1759425622: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:22,805 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-02 17:20:22,805 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch delhi_police_constable_questions_1759425622 with 10 records
+2025-10-02 17:20:22,805 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch delhi_police_constable_questions_1759425622: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:22,923 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_clerk_questions
+2025-10-02 17:20:22,923 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_clerk_questions_1759425622 with 10 records
+2025-10-02 17:20:22,924 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_clerk_questions_1759425622: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:23,040 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_po_questions
+2025-10-02 17:20:23,041 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_po_questions_1759425623 with 10 records
+2025-10-02 17:20:23,041 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_po_questions_1759425623: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:23,155 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_rrb_po_questions
+2025-10-02 17:20:23,155 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_rrb_po_questions_1759425623 with 10 records
+2025-10-02 17:20:23,156 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_rrb_po_questions_1759425623: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:23,269 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-02 17:20:23,269 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_aao_questions_1759425623 with 10 records
+2025-10-02 17:20:23,269 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_aao_questions_1759425623: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:23,389 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_ado_questions
+2025-10-02 17:20:23,389 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_ado_questions_1759425623 with 10 records
+2025-10-02 17:20:23,389 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_ado_questions_1759425623: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:23,506 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_assistant_questions
+2025-10-02 17:20:23,507 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_assistant_questions_1759425623 with 10 records
+2025-10-02 17:20:23,507 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_assistant_questions_1759425623: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:23,618 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_assistant_questions
+2025-10-02 17:20:23,618 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_assistant_questions_1759425623 with 10 records
+2025-10-02 17:20:23,618 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_assistant_questions_1759425623: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:23,735 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-02 17:20:23,735 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_grade_b_questions_1759425623 with 10 records
+2025-10-02 17:20:23,735 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_grade_b_questions_1759425623: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:23,850 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rrb_group_d_questions
+2025-10-02 17:20:23,850 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rrb_group_d_questions_1759425623 with 10 records
+2025-10-02 17:20:23,850 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rrb_group_d_questions_1759425623: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:23,995 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-02 17:20:23,995 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch delhi_police_constable_questions_1759425623 with 10 records
+2025-10-02 17:20:23,995 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch delhi_police_constable_questions_1759425623: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:24,109 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_clerk_questions
+2025-10-02 17:20:24,109 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_clerk_questions_1759425624 with 10 records
+2025-10-02 17:20:24,109 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_clerk_questions_1759425624: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:24,226 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_po_questions
+2025-10-02 17:20:24,226 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_po_questions_1759425624 with 10 records
+2025-10-02 17:20:24,226 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_po_questions_1759425624: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:24,342 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_rrb_po_questions
+2025-10-02 17:20:24,342 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_rrb_po_questions_1759425624 with 10 records
+2025-10-02 17:20:24,342 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_rrb_po_questions_1759425624: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:24,463 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-02 17:20:24,463 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_aao_questions_1759425624 with 10 records
+2025-10-02 17:20:24,464 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_aao_questions_1759425624: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:24,586 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_ado_questions
+2025-10-02 17:20:24,586 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_ado_questions_1759425624 with 10 records
+2025-10-02 17:20:24,587 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_ado_questions_1759425624: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:24,701 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from lic_assistant_questions
+2025-10-02 17:20:24,701 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch lic_assistant_questions_1759425624 with 10 records
+2025-10-02 17:20:24,701 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch lic_assistant_questions_1759425624: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:24,818 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_assistant_questions
+2025-10-02 17:20:24,818 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_assistant_questions_1759425624 with 10 records
+2025-10-02 17:20:24,818 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_assistant_questions_1759425624: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:24,932 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-02 17:20:24,932 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rbi_grade_b_questions_1759425624 with 10 records
+2025-10-02 17:20:24,933 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rbi_grade_b_questions_1759425624: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:25,053 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from rrb_group_d_questions
+2025-10-02 17:20:25,054 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch rrb_group_d_questions_1759425625 with 10 records
+2025-10-02 17:20:25,054 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch rrb_group_d_questions_1759425625: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:25,209 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-02 17:20:25,209 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch delhi_police_constable_questions_1759425625 with 10 records
+2025-10-02 17:20:25,209 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch delhi_police_constable_questions_1759425625: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:25,321 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_clerk_questions
+2025-10-02 17:20:25,321 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_clerk_questions_1759425625 with 10 records
+2025-10-02 17:20:25,321 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_clerk_questions_1759425625: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:25,433 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_po_questions
+2025-10-02 17:20:25,433 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_po_questions_1759425625 with 10 records
+2025-10-02 17:20:25,434 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_po_questions_1759425625: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:25,549 - __main__ - INFO - [parallel_hindi_translator.py:627] - Received shutdown signal, initiating graceful shutdown...
+2025-10-02 17:20:25,550 - root - INFO - [parallel_hindi_translator.py:486] - Retrieved 10 untranslated records from ibps_rrb_po_questions
+2025-10-02 17:20:25,550 - __main__ - INFO - [parallel_hindi_translator.py:633] - Processing batch ibps_rrb_po_questions_1759425625 with 10 records
+2025-10-02 17:20:25,551 - __main__ - ERROR - [parallel_hindi_translator.py:672] - Error processing batch ibps_rrb_po_questions_1759425625: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-02 17:20:25,552 - __main__ - INFO - [parallel_hindi_translator.py:692] - Starting processing for collection: rrb_je_questions
+2025-10-02 17:20:25,635 - __main__ - INFO - [parallel_hindi_translator.py:718] - Collection rrb_je_questions: 1271 records remaining to translate
+2025-10-02 17:20:25,635 - __main__ - INFO - [parallel_hindi_translator.py:692] - Starting processing for collection: rrb_ntpc_questions
+2025-10-02 17:20:25,717 - __main__ - INFO - [parallel_hindi_translator.py:718] - Collection rrb_ntpc_questions: 1240 records remaining to translate
+2025-10-02 17:20:25,718 - __main__ - INFO - [parallel_hindi_translator.py:692] - Starting processing for collection: sbi_clerk_questions
+2025-10-02 17:20:25,802 - __main__ - INFO - [parallel_hindi_translator.py:718] - Collection sbi_clerk_questions: 1311 records remaining to translate
+2025-10-02 17:20:25,802 - __main__ - INFO - [parallel_hindi_translator.py:692] - Starting processing for collection: sbi_po_questions
+2025-10-02 17:20:25,889 - __main__ - INFO - [parallel_hindi_translator.py:718] - Collection sbi_po_questions: 1153 records remaining to translate
+2025-10-02 17:20:25,889 - __main__ - INFO - [parallel_hindi_translator.py:692] - Starting processing for collection: ssc_cgl_questions
+2025-10-02 17:20:25,975 - __main__ - INFO - [parallel_hindi_translator.py:718] - Collection ssc_cgl_questions: 1194 records remaining to translate
+2025-10-02 17:20:25,975 - __main__ - INFO - [parallel_hindi_translator.py:692] - Starting processing for collection: ssc_chsl_questions
+2025-10-02 17:20:26,059 - __main__ - INFO - [parallel_hindi_translator.py:718] - Collection ssc_chsl_questions: 546 records remaining to translate
+2025-10-02 17:20:26,059 - __main__ - INFO - [parallel_hindi_translator.py:692] - Starting processing for collection: upsc_prelims_questions
+2025-10-02 17:20:26,143 - __main__ - INFO - [parallel_hindi_translator.py:718] - Collection upsc_prelims_questions: 339 records remaining to translate
+2025-10-02 17:20:26,554 - __main__ - INFO - [parallel_hindi_translator.py:831] - Collection delhi_police_constable_questions result: interrupted
+2025-10-02 17:20:26,554 - __main__ - INFO - [parallel_hindi_translator.py:831] - Collection ibps_clerk_questions result: interrupted
+2025-10-02 17:20:26,554 - __main__ - INFO - [parallel_hindi_translator.py:831] - Collection ibps_po_questions result: interrupted
+2025-10-02 17:20:26,555 - __main__ - INFO - [parallel_hindi_translator.py:831] - Collection ibps_rrb_po_questions result: interrupted
+2025-10-02 17:20:26,555 - __main__ - INFO - [parallel_hindi_translator.py:831] - Collection lic_aao_questions result: interrupted
+2025-10-02 17:20:26,555 - __main__ - INFO - [parallel_hindi_translator.py:831] - Collection lic_ado_questions result: interrupted
+2025-10-02 17:20:26,555 - __main__ - INFO - [parallel_hindi_translator.py:831] - Collection lic_assistant_questions result: interrupted
+2025-10-02 17:20:26,555 - __main__ - INFO - [parallel_hindi_translator.py:831] - Collection rbi_assistant_questions result: interrupted
+2025-10-02 17:20:26,555 - __main__ - INFO - [parallel_hindi_translator.py:831] - Collection rbi_grade_b_questions result: interrupted
+2025-10-02 17:20:26,556 - __main__ - INFO - [parallel_hindi_translator.py:831] - Collection rrb_group_d_questions result: interrupted
+2025-10-02 17:20:26,556 - __main__ - INFO - [parallel_hindi_translator.py:831] - Collection rrb_je_questions result: interrupted
+2025-10-02 17:20:26,556 - __main__ - INFO - [parallel_hindi_translator.py:831] - Collection rrb_ntpc_questions result: interrupted
+2025-10-02 17:20:26,556 - __main__ - INFO - [parallel_hindi_translator.py:831] - Collection sbi_clerk_questions result: interrupted
+2025-10-02 17:20:26,556 - __main__ - INFO - [parallel_hindi_translator.py:831] - Collection sbi_po_questions result: interrupted
+2025-10-02 17:20:26,556 - __main__ - INFO - [parallel_hindi_translator.py:831] - Collection ssc_cgl_questions result: interrupted
+2025-10-02 17:20:26,556 - __main__ - INFO - [parallel_hindi_translator.py:831] - Collection ssc_chsl_questions result: interrupted
+2025-10-02 17:20:26,557 - __main__ - INFO - [parallel_hindi_translator.py:831] - Collection upsc_prelims_questions result: interrupted
+2025-10-02 17:20:26,557 - __main__ - INFO - [parallel_hindi_translator.py:835] - === PARALLEL PROCESSING COMPLETE ===
+2025-10-02 17:20:26,557 - __main__ - INFO - [parallel_hindi_translator.py:836] - Total time: 22.96s
+2025-10-02 17:20:26,557 - __main__ - INFO - [parallel_hindi_translator.py:837] - Collections processed: 0/17
+2025-10-02 17:20:26,557 - __main__ - INFO - [parallel_hindi_translator.py:838] - Total records processed: 0
+2025-10-02 17:20:26,557 - __main__ - INFO - [parallel_hindi_translator.py:839] - Total records translated: 0
+2025-10-02 17:20:26,557 - __main__ - INFO - [parallel_hindi_translator.py:840] - Total records stored: 0
+2025-10-02 17:20:26,557 - __main__ - INFO - [parallel_hindi_translator.py:841] - Errors: 144
+2025-10-02 17:20:26,587 - root - INFO - [parallel_hindi_translator.py:426] - Disconnected from MongoDB

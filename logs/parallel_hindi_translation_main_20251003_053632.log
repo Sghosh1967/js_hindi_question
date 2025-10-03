@@ -1,0 +1,33 @@
+2025-10-03 05:36:32,185 - __main__ - INFO - [parallel_hindi_translator.py:611] - Parallel Hindi Translation Service started - Worker: main
+2025-10-03 05:36:32,186 - __main__ - INFO - [parallel_hindi_translator.py:580] - Using API Provider: claude
+2025-10-03 05:36:32,187 - __main__ - INFO - [parallel_hindi_translator.py:582] - Claude Model: claude-3-5-sonnet-20241022
+2025-10-03 05:36:32,187 - __main__ - INFO - [parallel_hindi_translator.py:583] - Claude Base URL: https://api.anthropic.com
+2025-10-03 05:36:32,188 - __main__ - INFO - [parallel_hindi_translator.py:901] - Health check server started on port 8080
+2025-10-03 05:36:34,196 - __main__ - INFO - [parallel_hindi_translator.py:802] - Starting parallel processing for all collections
+2025-10-03 05:36:34,322 - root - INFO - [parallel_hindi_translator.py:445] - Connected to MongoDB: jobsafal_test
+2025-10-03 05:36:34,506 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection delhi_police_constable_questions: 1821 records to translate
+2025-10-03 05:36:34,582 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection ibps_clerk_questions: 1396 records to translate
+2025-10-03 05:36:34,650 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection ibps_po_questions: 1220 records to translate
+2025-10-03 05:36:34,722 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection ibps_rrb_po_questions: 940 records to translate
+2025-10-03 05:36:34,802 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection lic_aao_questions: 1033 records to translate
+2025-10-03 05:36:34,872 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection lic_ado_questions: 1575 records to translate
+2025-10-03 05:36:35,030 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection lic_assistant_questions: 1228 records to translate
+2025-10-03 05:36:35,101 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection rbi_assistant_questions: 804 records to translate
+2025-10-03 05:36:35,176 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection rbi_grade_b_questions: 475 records to translate
+2025-10-03 05:36:35,244 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection rrb_group_d_questions: 894 records to translate
+2025-10-03 05:36:35,316 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection rrb_je_questions: 1271 records to translate
+2025-10-03 05:36:35,386 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection rrb_ntpc_questions: 1240 records to translate
+2025-10-03 05:36:35,460 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection sbi_clerk_questions: 1311 records to translate
+2025-10-03 05:36:35,622 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection sbi_po_questions: 1153 records to translate
+2025-10-03 05:36:35,692 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection ssc_cgl_questions: 1194 records to translate
+2025-10-03 05:36:35,763 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection ssc_chsl_questions: 1026 records to translate
+2025-10-03 05:36:35,842 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection upsc_prelims_questions: 588 records to translate
+2025-10-03 05:36:35,843 - __main__ - INFO - [parallel_hindi_translator.py:831] - Using max concurrent collections: 1
+2025-10-03 05:36:35,843 - __main__ - INFO - [parallel_hindi_translator.py:851] - Processing batch 1: ['delhi_police_constable_questions', 'ibps_clerk_questions', 'ibps_po_questions']
+2025-10-03 05:36:35,843 - __main__ - INFO - [parallel_hindi_translator.py:720] - Starting processing for collection: delhi_police_constable_questions
+2025-10-03 05:36:35,946 - __main__ - INFO - [parallel_hindi_translator.py:746] - Collection delhi_police_constable_questions: 1821 records remaining to translate
+2025-10-03 05:36:36,169 - root - INFO - [parallel_hindi_translator.py:514] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-03 05:36:36,170 - __main__ - INFO - [parallel_hindi_translator.py:661] - Processing batch delhi_police_constable_questions_1759469796 with 10 records
+2025-10-03 05:36:36,218 - root - INFO - [parallel_hindi_translator.py:309] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:37:12,313 - __main__ - INFO - [parallel_hindi_translator.py:655] - Received shutdown signal, initiating graceful shutdown...
+2025-10-03 05:37:16,670 - __main__ - INFO - [parallel_hindi_translator.py:655] - Received shutdown signal, initiating graceful shutdown...

@@ -1,0 +1,34 @@
+2025-10-02 17:00:01,624 - __main__ - INFO - [parallel_hindi_translator.py:502] - Parallel Hindi Translation Service started - Worker: worker-1
+2025-10-02 17:00:01,624 - __main__ - INFO - [parallel_hindi_translator.py:773] - Health check server started on port 8080
+2025-10-02 17:00:03,629 - __main__ - INFO - [parallel_hindi_translator.py:693] - Starting parallel processing for all collections
+2025-10-02 17:00:03,799 - root - INFO - [parallel_hindi_translator.py:346] - Connected to MongoDB: jobsafal_test
+2025-10-02 17:00:03,927 - __main__ - INFO - [parallel_hindi_translator.py:709] - Collection delhi_police_constable_questions: 1882 records to translate
+2025-10-02 17:00:04,019 - __main__ - INFO - [parallel_hindi_translator.py:709] - Collection ibps_clerk_questions: 997 records to translate
+2025-10-02 17:00:04,134 - __main__ - INFO - [parallel_hindi_translator.py:709] - Collection ibps_po_questions: 958 records to translate
+2025-10-02 17:00:04,222 - __main__ - INFO - [parallel_hindi_translator.py:709] - Collection ibps_rrb_po_questions: 817 records to translate
+2025-10-02 17:00:04,305 - __main__ - INFO - [parallel_hindi_translator.py:709] - Collection lic_aao_questions: 633 records to translate
+2025-10-02 17:00:04,388 - __main__ - INFO - [parallel_hindi_translator.py:709] - Collection lic_ado_questions: 1259 records to translate
+2025-10-02 17:00:04,472 - __main__ - INFO - [parallel_hindi_translator.py:709] - Collection lic_assistant_questions: 853 records to translate
+2025-10-02 17:00:04,559 - __main__ - INFO - [parallel_hindi_translator.py:709] - Collection rbi_assistant_questions: 468 records to translate
+2025-10-02 17:00:04,648 - __main__ - INFO - [parallel_hindi_translator.py:709] - Collection rbi_grade_b_questions: 475 records to translate
+2025-10-02 17:00:04,731 - __main__ - INFO - [parallel_hindi_translator.py:709] - Collection rrb_group_d_questions: 218 records to translate
+2025-10-02 17:00:04,822 - __main__ - INFO - [parallel_hindi_translator.py:709] - Collection rrb_je_questions: 1271 records to translate
+2025-10-02 17:00:04,911 - __main__ - INFO - [parallel_hindi_translator.py:709] - Collection rrb_ntpc_questions: 1240 records to translate
+2025-10-02 17:00:05,001 - __main__ - INFO - [parallel_hindi_translator.py:709] - Collection sbi_clerk_questions: 1311 records to translate
+2025-10-02 17:00:05,086 - __main__ - INFO - [parallel_hindi_translator.py:709] - Collection sbi_po_questions: 1153 records to translate
+2025-10-02 17:00:05,177 - __main__ - INFO - [parallel_hindi_translator.py:709] - Collection ssc_cgl_questions: 1194 records to translate
+2025-10-02 17:00:05,261 - __main__ - INFO - [parallel_hindi_translator.py:709] - Collection ssc_chsl_questions: 546 records to translate
+2025-10-02 17:00:05,347 - __main__ - INFO - [parallel_hindi_translator.py:709] - Collection upsc_prelims_questions: 339 records to translate
+2025-10-02 17:00:05,348 - __main__ - INFO - [parallel_hindi_translator.py:611] - Starting processing for collection: delhi_police_constable_questions
+2025-10-02 17:00:05,469 - __main__ - INFO - [parallel_hindi_translator.py:637] - Collection delhi_police_constable_questions: 1882 records remaining to translate
+2025-10-02 17:00:05,627 - root - INFO - [parallel_hindi_translator.py:415] - Retrieved 5 untranslated records from delhi_police_constable_questions
+2025-10-02 17:00:05,628 - __main__ - INFO - [parallel_hindi_translator.py:552] - Processing batch delhi_police_constable_questions_1759424405 with 5 records
+2025-10-02 17:00:05,639 - __main__ - INFO - [parallel_hindi_translator.py:611] - Starting processing for collection: ibps_clerk_questions
+2025-10-02 17:00:05,727 - __main__ - INFO - [parallel_hindi_translator.py:637] - Collection ibps_clerk_questions: 997 records remaining to translate
+2025-10-02 17:00:05,841 - root - INFO - [parallel_hindi_translator.py:415] - Retrieved 5 untranslated records from ibps_clerk_questions
+2025-10-02 17:00:05,841 - __main__ - INFO - [parallel_hindi_translator.py:552] - Processing batch ibps_clerk_questions_1759424405 with 5 records
+2025-10-02 17:00:05,842 - __main__ - INFO - [parallel_hindi_translator.py:611] - Starting processing for collection: ibps_po_questions
+2025-10-02 17:00:05,928 - __main__ - INFO - [parallel_hindi_translator.py:637] - Collection ibps_po_questions: 958 records remaining to translate
+2025-10-02 17:00:06,042 - root - INFO - [parallel_hindi_translator.py:415] - Retrieved 5 untranslated records from ibps_po_questions
+2025-10-02 17:00:06,042 - __main__ - INFO - [parallel_hindi_translator.py:552] - Processing batch ibps_po_questions_1759424406 with 5 records
+2025-10-02 17:03:06,003 - __main__ - INFO - [parallel_hindi_translator.py:546] - Received shutdown signal, initiating graceful shutdown...

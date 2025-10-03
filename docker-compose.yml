@@ -1,0 +1,199 @@
+version: '3.8'
+
+services:
+  hindi-translator:
+    build: .
+    container_name: hindi-translator-main
+    ports:
+      - "8080:8080"
+    environment:
+      - API_PROVIDER=${API_PROVIDER:-gpt-oss}
+      - GPT_OSS_URL=${GPT_OSS_URL}
+      - CLAUDE_API_KEY=${CLAUDE_API_KEY}
+      - CLAUDE_BASE_URL=${CLAUDE_BASE_URL:-https://api.anthropic.com}
+      - MODEL_NAME=${MODEL_NAME}
+      - MONGODB_URI=${MONGODB_URI}
+      - MONGODB_DATABASE=${MONGODB_DATABASE}
+      - MAX_TOKENS=${MAX_TOKENS:-4096}
+      - TEMPERATURE=${TEMPERATURE:-0.2}
+      - MAX_RETRIES=${MAX_RETRIES:-3}
+      - RETRY_DELAY=${RETRY_DELAY:-5}
+      - BATCH_SIZE=${BATCH_SIZE:-10}
+      - MAX_WORKERS=${MAX_WORKERS:-10}
+      - RATE_LIMIT_DELAY=${RATE_LIMIT_DELAY:-2}
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./logs:/app/logs
+      - ./output:/app/output
+      - ./config:/app/config
+    networks:
+      - translator-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import requests; requests.get('http://localhost:8080/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    deploy:
+      resources:
+        limits:
+          memory: 2G
+          cpus: '1.0'
+        reservations:
+          memory: 1G
+          cpus: '0.5'
+
+  # Additional worker instances for parallel processing
+  hindi-translator-worker-1:
+    build: .
+    container_name: hindi-translator-worker-1
+    environment:
+      - API_PROVIDER=${API_PROVIDER:-gpt-oss}
+      - GPT_OSS_URL=${GPT_OSS_URL}
+      - CLAUDE_API_KEY=${CLAUDE_API_KEY}
+      - CLAUDE_BASE_URL=${CLAUDE_BASE_URL:-https://api.anthropic.com}
+      - MODEL_NAME=${MODEL_NAME}
+      - MONGODB_URI=${MONGODB_URI}
+      - MONGODB_DATABASE=${MONGODB_DATABASE}
+      - MAX_TOKENS=${MAX_TOKENS:-4096}
+      - TEMPERATURE=${TEMPERATURE:-0.2}
+      - MAX_RETRIES=${MAX_RETRIES:-3}
+      - RETRY_DELAY=${RETRY_DELAY:-5}
+      - BATCH_SIZE=${BATCH_SIZE:-10}
+      - WORKER_ID=worker-1
+      - RATE_LIMIT_DELAY=${RATE_LIMIT_DELAY:-2}
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./logs:/app/logs
+      - ./output:/app/output
+      - ./config:/app/config
+    networks:
+      - translator-network
+    restart: unless-stopped
+    depends_on:
+      - hindi-translator
+    deploy:
+      resources:
+        limits:
+          memory: 2G
+          cpus: '1.0'
+        reservations:
+          memory: 1G
+          cpus: '0.5'
+
+  hindi-translator-worker-2:
+    build: .
+    container_name: hindi-translator-worker-2
+    environment:
+      - API_PROVIDER=${API_PROVIDER:-gpt-oss}
+      - GPT_OSS_URL=${GPT_OSS_URL}
+      - CLAUDE_API_KEY=${CLAUDE_API_KEY}
+      - CLAUDE_BASE_URL=${CLAUDE_BASE_URL:-https://api.anthropic.com}
+      - MODEL_NAME=${MODEL_NAME}
+      - MONGODB_URI=${MONGODB_URI}
+      - MONGODB_DATABASE=${MONGODB_DATABASE}
+      - MAX_TOKENS=${MAX_TOKENS:-4096}
+      - TEMPERATURE=${TEMPERATURE:-0.2}
+      - MAX_RETRIES=${MAX_RETRIES:-3}
+      - RETRY_DELAY=${RETRY_DELAY:-5}
+      - BATCH_SIZE=${BATCH_SIZE:-10}
+      - WORKER_ID=worker-2
+      - RATE_LIMIT_DELAY=${RATE_LIMIT_DELAY:-2}
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./logs:/app/logs
+      - ./output:/app/output
+      - ./config:/app/config
+    networks:
+      - translator-network
+    restart: unless-stopped
+    depends_on:
+      - hindi-translator
+    deploy:
+      resources:
+        limits:
+          memory: 2G
+          cpus: '1.0'
+        reservations:
+          memory: 1G
+          cpus: '0.5'
+
+  hindi-translator-worker-3:
+    build: .
+    container_name: hindi-translator-worker-3
+    environment:
+      - API_PROVIDER=${API_PROVIDER:-gpt-oss}
+      - GPT_OSS_URL=${GPT_OSS_URL}
+      - CLAUDE_API_KEY=${CLAUDE_API_KEY}
+      - CLAUDE_BASE_URL=${CLAUDE_BASE_URL:-https://api.anthropic.com}
+      - MODEL_NAME=${MODEL_NAME}
+      - MONGODB_URI=${MONGODB_URI}
+      - MONGODB_DATABASE=${MONGODB_DATABASE}
+      - MAX_TOKENS=${MAX_TOKENS:-4096}
+      - TEMPERATURE=${TEMPERATURE:-0.2}
+      - MAX_RETRIES=${MAX_RETRIES:-3}
+      - RETRY_DELAY=${RETRY_DELAY:-5}
+      - BATCH_SIZE=${BATCH_SIZE:-10}
+      - WORKER_ID=worker-3
+      - RATE_LIMIT_DELAY=${RATE_LIMIT_DELAY:-2}
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./logs:/app/logs
+      - ./output:/app/output
+      - ./config:/app/config
+    networks:
+      - translator-network
+    restart: unless-stopped
+    depends_on:
+      - hindi-translator
+    deploy:
+      resources:
+        limits:
+          memory: 2G
+          cpus: '1.0'
+        reservations:
+          memory: 1G
+          cpus: '0.5'
+
+  hindi-translator-worker-4:
+    build: .
+    container_name: hindi-translator-worker-4
+    environment:
+      - API_PROVIDER=${API_PROVIDER:-gpt-oss}
+      - GPT_OSS_URL=${GPT_OSS_URL}
+      - CLAUDE_API_KEY=${CLAUDE_API_KEY}
+      - CLAUDE_BASE_URL=${CLAUDE_BASE_URL:-https://api.anthropic.com}
+      - MODEL_NAME=${MODEL_NAME}
+      - MONGODB_URI=${MONGODB_URI}
+      - MONGODB_DATABASE=${MONGODB_DATABASE}
+      - MAX_TOKENS=${MAX_TOKENS:-4096}
+      - TEMPERATURE=${TEMPERATURE:-0.2}
+      - MAX_RETRIES=${MAX_RETRIES:-3}
+      - RETRY_DELAY=${RETRY_DELAY:-5}
+      - BATCH_SIZE=${BATCH_SIZE:-10}
+      - WORKER_ID=worker-4
+      - RATE_LIMIT_DELAY=${RATE_LIMIT_DELAY:-2}
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./logs:/app/logs
+      - ./output:/app/output
+      - ./config:/app/config
+    networks:
+      - translator-network
+    restart: unless-stopped
+    depends_on:
+      - hindi-translator
+    deploy:
+      resources:
+        limits:
+          memory: 2G
+          cpus: '1.0'
+        reservations:
+          memory: 1G
+          cpus: '0.5'
+
+
+networks:
+  translator-network:
+    driver: bridge

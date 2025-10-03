@@ -1,0 +1,19 @@
+2025-10-03 05:37:59,482 - __main__ - INFO - [parallel_hindi_translator.py:647] - Parallel Hindi Translation Service started - Worker: worker-1
+2025-10-03 05:37:59,482 - __main__ - INFO - [parallel_hindi_translator.py:648] - Assigned collections for worker-1: ['lic_aao_questions', 'lic_ado_questions', 'lic_assistant_questions', 'rbi_assistant_questions']
+2025-10-03 05:37:59,482 - __main__ - INFO - [parallel_hindi_translator.py:616] - Using API Provider: claude
+2025-10-03 05:37:59,482 - __main__ - INFO - [parallel_hindi_translator.py:618] - Claude Model: claude-3-5-sonnet-20241022
+2025-10-03 05:37:59,482 - __main__ - INFO - [parallel_hindi_translator.py:619] - Claude Base URL: https://api.anthropic.com
+2025-10-03 05:37:59,483 - __main__ - INFO - [parallel_hindi_translator.py:923] - Health check server started on port 8080
+2025-10-03 05:38:01,485 - __main__ - INFO - [parallel_hindi_translator.py:839] - Starting parallel processing for all collections
+2025-10-03 05:38:01,662 - root - INFO - [parallel_hindi_translator.py:481] - Connected to MongoDB: jobsafal_test
+2025-10-03 05:38:01,735 - __main__ - INFO - [parallel_hindi_translator.py:855] - Collection lic_aao_questions: 1033 records to translate
+2025-10-03 05:38:01,809 - __main__ - INFO - [parallel_hindi_translator.py:855] - Collection lic_ado_questions: 1575 records to translate
+2025-10-03 05:38:01,886 - __main__ - INFO - [parallel_hindi_translator.py:855] - Collection lic_assistant_questions: 1228 records to translate
+2025-10-03 05:38:01,961 - __main__ - INFO - [parallel_hindi_translator.py:855] - Collection rbi_assistant_questions: 804 records to translate
+2025-10-03 05:38:01,962 - __main__ - INFO - [parallel_hindi_translator.py:869] - Worker worker-1 processing collection: lic_aao_questions
+2025-10-03 05:38:01,963 - __main__ - INFO - [parallel_hindi_translator.py:757] - Starting processing for collection: lic_aao_questions
+2025-10-03 05:38:02,117 - __main__ - INFO - [parallel_hindi_translator.py:783] - Collection lic_aao_questions: 1033 records remaining to translate
+2025-10-03 05:38:02,248 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-03 05:38:02,248 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch lic_aao_questions_1759469882 with 10 records
+2025-10-03 05:38:02,257 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:38:16,642 - __main__ - INFO - [parallel_hindi_translator.py:692] - Received shutdown signal, initiating graceful shutdown...

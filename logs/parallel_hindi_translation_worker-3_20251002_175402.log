@@ -1,0 +1,44 @@
+2025-10-02 17:54:02,457 - __main__ - INFO - [parallel_hindi_translator.py:601] - Parallel Hindi Translation Service started - Worker: worker-3
+2025-10-02 17:54:02,458 - __main__ - INFO - [parallel_hindi_translator.py:570] - Using API Provider: claude
+2025-10-02 17:54:02,458 - __main__ - INFO - [parallel_hindi_translator.py:572] - Claude Model: claude-3-5-sonnet-20241022
+2025-10-02 17:54:02,458 - __main__ - INFO - [parallel_hindi_translator.py:573] - Claude Base URL: https://api.anthropic.com
+2025-10-02 17:54:02,459 - __main__ - INFO - [parallel_hindi_translator.py:872] - Health check server started on port 8080
+2025-10-02 17:54:04,461 - __main__ - INFO - [parallel_hindi_translator.py:792] - Starting parallel processing for all collections
+2025-10-02 17:54:04,611 - root - INFO - [parallel_hindi_translator.py:435] - Connected to MongoDB: jobsafal_test
+2025-10-02 17:54:04,728 - __main__ - INFO - [parallel_hindi_translator.py:808] - Collection delhi_police_constable_questions: 1882 records to translate
+2025-10-02 17:54:04,820 - __main__ - INFO - [parallel_hindi_translator.py:808] - Collection ibps_clerk_questions: 997 records to translate
+2025-10-02 17:54:04,915 - __main__ - INFO - [parallel_hindi_translator.py:808] - Collection ibps_po_questions: 958 records to translate
+2025-10-02 17:54:05,010 - __main__ - INFO - [parallel_hindi_translator.py:808] - Collection ibps_rrb_po_questions: 817 records to translate
+2025-10-02 17:54:05,107 - __main__ - INFO - [parallel_hindi_translator.py:808] - Collection lic_aao_questions: 633 records to translate
+2025-10-02 17:54:05,202 - __main__ - INFO - [parallel_hindi_translator.py:808] - Collection lic_ado_questions: 1505 records to translate
+2025-10-02 17:54:05,289 - __main__ - INFO - [parallel_hindi_translator.py:808] - Collection lic_assistant_questions: 853 records to translate
+2025-10-02 17:54:05,375 - __main__ - INFO - [parallel_hindi_translator.py:808] - Collection rbi_assistant_questions: 468 records to translate
+2025-10-02 17:54:05,459 - __main__ - INFO - [parallel_hindi_translator.py:808] - Collection rbi_grade_b_questions: 475 records to translate
+2025-10-02 17:54:05,543 - __main__ - INFO - [parallel_hindi_translator.py:808] - Collection rrb_group_d_questions: 218 records to translate
+2025-10-02 17:54:05,636 - __main__ - INFO - [parallel_hindi_translator.py:808] - Collection rrb_je_questions: 1271 records to translate
+2025-10-02 17:54:05,719 - __main__ - INFO - [parallel_hindi_translator.py:808] - Collection rrb_ntpc_questions: 1240 records to translate
+2025-10-02 17:54:05,808 - __main__ - INFO - [parallel_hindi_translator.py:808] - Collection sbi_clerk_questions: 1311 records to translate
+2025-10-02 17:54:05,892 - __main__ - INFO - [parallel_hindi_translator.py:808] - Collection sbi_po_questions: 1153 records to translate
+2025-10-02 17:54:05,976 - __main__ - INFO - [parallel_hindi_translator.py:808] - Collection ssc_cgl_questions: 1194 records to translate
+2025-10-02 17:54:06,060 - __main__ - INFO - [parallel_hindi_translator.py:808] - Collection ssc_chsl_questions: 546 records to translate
+2025-10-02 17:54:06,144 - __main__ - INFO - [parallel_hindi_translator.py:808] - Collection upsc_prelims_questions: 339 records to translate
+2025-10-02 17:54:06,145 - __main__ - INFO - [parallel_hindi_translator.py:710] - Starting processing for collection: delhi_police_constable_questions
+2025-10-02 17:54:06,268 - __main__ - INFO - [parallel_hindi_translator.py:736] - Collection delhi_police_constable_questions: 1882 records remaining to translate
+2025-10-02 17:54:06,426 - root - INFO - [parallel_hindi_translator.py:504] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-02 17:54:06,426 - __main__ - INFO - [parallel_hindi_translator.py:651] - Processing batch delhi_police_constable_questions_1759427646 with 10 records
+2025-10-02 17:54:06,441 - root - INFO - [parallel_hindi_translator.py:315] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-02 17:54:06,441 - __main__ - INFO - [parallel_hindi_translator.py:710] - Starting processing for collection: ibps_clerk_questions
+2025-10-02 17:54:06,534 - __main__ - INFO - [parallel_hindi_translator.py:736] - Collection ibps_clerk_questions: 997 records remaining to translate
+2025-10-02 17:54:06,652 - root - INFO - [parallel_hindi_translator.py:504] - Retrieved 10 untranslated records from ibps_clerk_questions
+2025-10-02 17:54:06,652 - __main__ - INFO - [parallel_hindi_translator.py:651] - Processing batch ibps_clerk_questions_1759427646 with 10 records
+2025-10-02 17:54:06,663 - __main__ - INFO - [parallel_hindi_translator.py:710] - Starting processing for collection: ibps_po_questions
+2025-10-02 17:54:06,746 - __main__ - INFO - [parallel_hindi_translator.py:736] - Collection ibps_po_questions: 958 records remaining to translate
+2025-10-02 17:54:06,860 - root - INFO - [parallel_hindi_translator.py:504] - Retrieved 10 untranslated records from ibps_po_questions
+2025-10-02 17:54:06,860 - __main__ - INFO - [parallel_hindi_translator.py:651] - Processing batch ibps_po_questions_1759427646 with 10 records
+2025-10-02 17:54:36,019 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-02 18:18:48,394 - __main__ - INFO - [parallel_hindi_translator.py:645] - Received shutdown signal, initiating graceful shutdown...
+2025-10-02 18:18:49,879 - __main__ - INFO - [parallel_hindi_translator.py:645] - Received shutdown signal, initiating graceful shutdown...
+2025-10-02 18:18:51,746 - __main__ - INFO - [parallel_hindi_translator.py:645] - Received shutdown signal, initiating graceful shutdown...
+2025-10-02 18:18:52,532 - __main__ - INFO - [parallel_hindi_translator.py:645] - Received shutdown signal, initiating graceful shutdown...
+2025-10-02 18:18:53,029 - __main__ - INFO - [parallel_hindi_translator.py:645] - Received shutdown signal, initiating graceful shutdown...
+2025-10-02 18:18:53,478 - __main__ - INFO - [parallel_hindi_translator.py:645] - Received shutdown signal, initiating graceful shutdown...

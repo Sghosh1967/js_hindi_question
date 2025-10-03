@@ -1,0 +1,55 @@
+2025-10-03 05:37:59,459 - __main__ - INFO - [parallel_hindi_translator.py:647] - Parallel Hindi Translation Service started - Worker: worker-3
+2025-10-03 05:37:59,459 - __main__ - INFO - [parallel_hindi_translator.py:648] - Assigned collections for worker-3: ['rrb_ntpc_questions', 'sbi_clerk_questions', 'sbi_po_questions']
+2025-10-03 05:37:59,459 - __main__ - INFO - [parallel_hindi_translator.py:616] - Using API Provider: claude
+2025-10-03 05:37:59,459 - __main__ - INFO - [parallel_hindi_translator.py:618] - Claude Model: claude-3-5-sonnet-20241022
+2025-10-03 05:37:59,459 - __main__ - INFO - [parallel_hindi_translator.py:619] - Claude Base URL: https://api.anthropic.com
+2025-10-03 05:37:59,460 - __main__ - INFO - [parallel_hindi_translator.py:923] - Health check server started on port 8080
+2025-10-03 05:38:01,462 - __main__ - INFO - [parallel_hindi_translator.py:839] - Starting parallel processing for all collections
+2025-10-03 05:38:01,662 - root - INFO - [parallel_hindi_translator.py:481] - Connected to MongoDB: jobsafal_test
+2025-10-03 05:38:01,735 - __main__ - INFO - [parallel_hindi_translator.py:855] - Collection rrb_ntpc_questions: 1240 records to translate
+2025-10-03 05:38:01,809 - __main__ - INFO - [parallel_hindi_translator.py:855] - Collection sbi_clerk_questions: 1311 records to translate
+2025-10-03 05:38:01,886 - __main__ - INFO - [parallel_hindi_translator.py:855] - Collection sbi_po_questions: 1153 records to translate
+2025-10-03 05:38:01,886 - __main__ - INFO - [parallel_hindi_translator.py:869] - Worker worker-3 processing collection: rrb_ntpc_questions
+2025-10-03 05:38:01,887 - __main__ - INFO - [parallel_hindi_translator.py:757] - Starting processing for collection: rrb_ntpc_questions
+2025-10-03 05:38:01,961 - __main__ - INFO - [parallel_hindi_translator.py:783] - Collection rrb_ntpc_questions: 1240 records remaining to translate
+2025-10-03 05:38:02,144 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rrb_ntpc_questions
+2025-10-03 05:38:02,145 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rrb_ntpc_questions_1759469882 with 10 records
+2025-10-03 05:38:02,154 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:38:16,632 - __main__ - INFO - [parallel_hindi_translator.py:692] - Received shutdown signal, initiating graceful shutdown...
+2025-10-03 05:38:22,335 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:38:22,355 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:38:22,356 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:38:22,356 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:38:22,356 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 2869 characters
+2025-10-03 05:38:22,356 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+"source_id": "68d6d9adde47ca21806261b3",
+"question": "यदि ट्रेन A 60 किमी/घंटा की गति से और ट्रेन B 80 किमी/घंटा की गति से विपरीत दिशाओं में चलती हैं, तो यदि प्रत्येक ट्रेन की लंबाई 200 मीटर है, त...
+2025-10-03 05:38:22,356 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:38:22,356 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 2869 characters
+2025-10-03 05:38:22,356 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+"source_id": "68d6d9adde47ca21806261b3",
+"question": "यदि ट्रेन A 60 किमी/घंटा की गति से और ट्रेन B 80 किमी/घंटा की गति से विपरीत दिशाओं में चलती हैं, तो यदि प्रत्येक ट्रेन की लंबाई 200 मीटर है, तो उन्हें एक-दूसरे को पार करने में कितना समय लगेगा?",
+"options": ["(a) 12 seconds", "(b) 15 seconds", "(c) 18 seconds", "(d) 10 seconds"],
+"answer": "उत्तर(b) : 15 seconds. जब ट्रेनें विपरीत दिशाओं में चलती हैं, गतियां जुड़ जाती हैं। कुल दूरी = 400m (संयुक्त लंबाई)। सापेक्ष गति = 140 km/hr = 38.89 m/...
+2025-10-03 05:38:22,357 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=2869
+2025-10-03 05:38:22,387 - root - INFO - [parallel_hindi_translator.py:595] - Stored 2 Hindi records in rrb_ntpc_questions_hindi
+2025-10-03 05:38:22,388 - __main__ - INFO - [parallel_hindi_translator.py:714] - Batch rrb_ntpc_questions_1759469882 completed: 2 translated, 2 stored
+2025-10-03 05:38:24,397 - __main__ - INFO - [parallel_hindi_translator.py:869] - Worker worker-3 processing collection: sbi_clerk_questions
+2025-10-03 05:38:24,397 - __main__ - INFO - [parallel_hindi_translator.py:757] - Starting processing for collection: sbi_clerk_questions
+2025-10-03 05:38:24,468 - __main__ - INFO - [parallel_hindi_translator.py:783] - Collection sbi_clerk_questions: 1311 records remaining to translate
+2025-10-03 05:38:25,473 - __main__ - INFO - [parallel_hindi_translator.py:869] - Worker worker-3 processing collection: sbi_po_questions
+2025-10-03 05:38:25,473 - __main__ - INFO - [parallel_hindi_translator.py:757] - Starting processing for collection: sbi_po_questions
+2025-10-03 05:38:25,544 - __main__ - INFO - [parallel_hindi_translator.py:783] - Collection sbi_po_questions: 1153 records remaining to translate
+2025-10-03 05:38:26,545 - __main__ - INFO - [parallel_hindi_translator.py:900] - Collection rrb_ntpc_questions result: interrupted
+2025-10-03 05:38:26,545 - __main__ - INFO - [parallel_hindi_translator.py:900] - Collection sbi_clerk_questions result: interrupted
+2025-10-03 05:38:26,545 - __main__ - INFO - [parallel_hindi_translator.py:900] - Collection sbi_po_questions result: interrupted
+2025-10-03 05:38:26,545 - __main__ - INFO - [parallel_hindi_translator.py:904] - === PARALLEL PROCESSING COMPLETE ===
+2025-10-03 05:38:26,545 - __main__ - INFO - [parallel_hindi_translator.py:905] - Total time: 27.09s
+2025-10-03 05:38:26,545 - __main__ - INFO - [parallel_hindi_translator.py:906] - Collections processed: 0/3
+2025-10-03 05:38:26,545 - __main__ - INFO - [parallel_hindi_translator.py:907] - Total records processed: 10
+2025-10-03 05:38:26,545 - __main__ - INFO - [parallel_hindi_translator.py:908] - Total records translated: 2
+2025-10-03 05:38:26,546 - __main__ - INFO - [parallel_hindi_translator.py:909] - Total records stored: 2
+2025-10-03 05:38:26,546 - __main__ - INFO - [parallel_hindi_translator.py:910] - Errors: 0
+2025-10-03 05:38:26,568 - root - INFO - [parallel_hindi_translator.py:490] - Disconnected from MongoDB

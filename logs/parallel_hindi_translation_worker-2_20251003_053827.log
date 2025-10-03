@@ -1,0 +1,294 @@
+2025-10-03 05:38:27,657 - __main__ - INFO - [parallel_hindi_translator.py:647] - Parallel Hindi Translation Service started - Worker: worker-2
+2025-10-03 05:38:27,657 - __main__ - INFO - [parallel_hindi_translator.py:648] - Assigned collections for worker-2: ['rbi_grade_b_questions', 'rrb_group_d_questions', 'rrb_je_questions']
+2025-10-03 05:38:27,658 - __main__ - INFO - [parallel_hindi_translator.py:616] - Using API Provider: claude
+2025-10-03 05:38:27,658 - __main__ - INFO - [parallel_hindi_translator.py:618] - Claude Model: claude-3-5-sonnet-20241022
+2025-10-03 05:38:27,658 - __main__ - INFO - [parallel_hindi_translator.py:619] - Claude Base URL: https://api.anthropic.com
+2025-10-03 05:38:27,658 - __main__ - INFO - [parallel_hindi_translator.py:923] - Health check server started on port 8080
+2025-10-03 05:38:29,664 - __main__ - INFO - [parallel_hindi_translator.py:839] - Starting parallel processing for all collections
+2025-10-03 05:38:29,871 - root - INFO - [parallel_hindi_translator.py:481] - Connected to MongoDB: jobsafal_test
+2025-10-03 05:38:29,950 - __main__ - INFO - [parallel_hindi_translator.py:855] - Collection rbi_grade_b_questions: 475 records to translate
+2025-10-03 05:38:30,018 - __main__ - INFO - [parallel_hindi_translator.py:855] - Collection rrb_group_d_questions: 917 records to translate
+2025-10-03 05:38:30,088 - __main__ - INFO - [parallel_hindi_translator.py:855] - Collection rrb_je_questions: 1271 records to translate
+2025-10-03 05:38:30,088 - __main__ - INFO - [parallel_hindi_translator.py:869] - Worker worker-2 processing collection: rbi_grade_b_questions
+2025-10-03 05:38:30,088 - __main__ - INFO - [parallel_hindi_translator.py:757] - Starting processing for collection: rbi_grade_b_questions
+2025-10-03 05:38:30,167 - __main__ - INFO - [parallel_hindi_translator.py:783] - Collection rbi_grade_b_questions: 475 records remaining to translate
+2025-10-03 05:38:30,369 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-03 05:38:30,370 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rbi_grade_b_questions_1759469910 with 10 records
+2025-10-03 05:38:30,387 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:39:25,067 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:39:25,148 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:39:25,149 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:39:25,149 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:39:25,149 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 7339 characters
+2025-10-03 05:39:25,149 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+"question": "हाल ही में RBI की नीति बैठक में, 12 अधिकारी एक गोल मेज के चारों ओर बैठे हैं। A, B के दाईं ओर तीसरे स्थान पर बैठा है। C, B के बाईं ओर चौथे स्थान पर बैठा है। D, A और C के ठीक बीच में बै...
+2025-10-03 05:39:25,149 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:39:25,149 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 7339 characters
+2025-10-03 05:39:25,150 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+"question": "हाल ही में RBI की नीति बैठक में, 12 अधिकारी एक गोल मेज के चारों ओर बैठे हैं। A, B के दाईं ओर तीसरे स्थान पर बैठा है। C, B के बाईं ओर चौथे स्थान पर बैठा है। D, A और C के ठीक बीच में बैठा है। B से D तक दाईं ओर से गिनने पर कितने लोग बैठे हैं?",
+"options": ["(a) 2", "(b) 3", "(c) 4", "(d) 5"],
+"answer": "उत्तर(d) : B से D तक दाईं ओर से गिनने पर 5 लोग बैठे हैं",
+"explanation": "इसे चरणबद्ध तरीके से हल करें:\n1. सबसे पहले, B को किसी भी स्थान पर रखें\n2. A, B के दाईं ओर तीसरे स्थान पर ...
+2025-10-03 05:39:25,150 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=7311
+2025-10-03 05:39:25,150 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 74 column 158 (char 7311)
+2025-10-03 05:39:25,150 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [
+{
+"question": "हाल ही में RBI की नीति बैठक में, 12 अधिकारी एक गोल मेज के चारों ओर बैठे हैं। A, B के दाईं ओर तीसरे स्थान पर बैठा है। C, B के बाईं ओर चौथे स्थान पर बैठा है। D, A और C के ठीक बीच में बैठा है। B से D तक दाईं ओर से गिनने पर कितने लोग बैठे हैं?",
+"options": ["(a) 2", "(b) 3", "(c) 4", "(d) 5"],
+"answer": "उत्तर(d) : B से D तक दाईं ओर से गिनने पर 5 लोग बैठे हैं",
+"explanation": "इसे चरणबद्ध तरीके से हल करें:\n1. सबसे पहले, B को किसी भी स्थान पर रखें\n2. A, B के दाईं ओर तीसरे स्थान पर है\n3. C, B के बाईं ओर चौथे स्थान पर है\n4. D, A और C के ठीक बीच में है\n5. B से दाईं ओर D तक गिनने पर, हमें 5 लोग मिलते हैं",
+"grade": "Managerial Tier I",
+"exam_name": "RBI Grade B",
+"exam_category": "तार्किक क्षमता",
+"exam_sub_category": "बैठक व्यवस्था",
+"svg_code": "",
+"svg_explanation": "<svg viewBox='0 0 500 400' xmlns='http://www.w3.org/2000/svg'><circle cx='250' cy='200' r='150' fill='none' stroke='#002B5C' stroke-width='2'/><text x='250' y='30' text-anchor='middle' font-size='14'>उत्तर<...
+2025-10-03 05:39:25,150 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch rbi_grade_b_questions_1759469910
+2025-10-03 05:39:26,272 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-03 05:39:26,273 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rbi_grade_b_questions_1759469966 with 10 records
+2025-10-03 05:39:26,283 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:40:19,795 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:40:19,949 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:40:19,949 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:40:19,949 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:40:19,949 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 7848 characters
+2025-10-03 05:40:19,949 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [{"question": "निम्नलिखित बार ग्राफ जो RBI के विदेशी मुद्रा भंडार (बिलियन USD में) को दर्शाता है, का अध्ययन करें और नीचे दिए गए प्रश्न का उत्तर दें।\n\n2019 से 2020 तक विदेशी मुद्रा भंडार में कितने प्...
+2025-10-03 05:40:19,949 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:40:19,950 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 7848 characters
+2025-10-03 05:40:19,950 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [{"question": "निम्नलिखित बार ग्राफ जो RBI के विदेशी मुद्रा भंडार (बिलियन USD में) को दर्शाता है, का अध्ययन करें और नीचे दिए गए प्रश्न का उत्तर दें।\n\n2019 से 2020 तक विदेशी मुद्रा भंडार में कितने प्रतिशत की वृद्धि हुई?", "options": ["(a) 15.4%", "(b) 17.2%", "(c) 18.9%", "(d) 21.3%"], "answer": "उत्तर(b) : विदेशी मुद्रा भंडार 2019 में $457.5 बिलियन से बढ़कर 2020 में $536.2 बिलियन हो गया, जो 17.2% की वृद्धि दर्शाता है। गणना: ((536.2 - 457.5)/457.5) × 100 = 17.2%", "explanation": "प्रतिशत वृद्धि...
+2025-10-03 05:40:19,950 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=7584
+2025-10-03 05:40:19,950 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 9 column 224 (char 7584)
+2025-10-03 05:40:19,950 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [{"question": "निम्नलिखित बार ग्राफ जो RBI के विदेशी मुद्रा भंडार (बिलियन USD में) को दर्शाता है, का अध्ययन करें और नीचे दिए गए प्रश्न का उत्तर दें।\n\n2019 से 2020 तक विदेशी मुद्रा भंडार में कितने प्रतिशत की वृद्धि हुई?", "options": ["(a) 15.4%", "(b) 17.2%", "(c) 18.9%", "(d) 21.3%"], "answer": "उत्तर(b) : विदेशी मुद्रा भंडार 2019 में $457.5 बिलियन से बढ़कर 2020 में $536.2 बिलियन हो गया, जो 17.2% की वृद्धि दर्शाता है। गणना: ((536.2 - 457.5)/457.5) × 100 = 17.2%", "explanation": "प्रतिशत वृद्धि ज्ञात करने के लिए:\n1. 2019 का मान = $457.5 बिलियन\n2. 2020 का मान = $536.2 बिलियन\n3. पूर्ण वृद्धि = 536.2 - 457.5 = 78.7 बिलियन\n4. प्रतिशत वृद्धि = (78.7/457.5) × 100 = 17.2%", "grade": "Managerial Tier I", "exam_name": "RBI Grade B", "exam_category": "परिमाणात्मक अभिरुचि", "exam_sub_category": "डाटा व्याख्या", "source_id": "68d6cef0de47ca2180626004", "svg_code": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 400'><style>text{font-family:Arial,sans-serif;}.title{font-size:16px;fon...
+2025-10-03 05:40:19,950 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch rbi_grade_b_questions_1759469966
+2025-10-03 05:40:21,095 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-03 05:40:21,095 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rbi_grade_b_questions_1759470021 with 10 records
+2025-10-03 05:40:21,102 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:41:17,461 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:41:17,623 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:41:17,624 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:41:17,624 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:41:17,624 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 7210 characters
+2025-10-03 05:41:17,624 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+"source_id": "68d6cf23de47ca218062600e",
+"question": "निम्नलिखित पाई चार्ट का अध्ययन करें जो RBI के विदेशी मुद्रा भंडार का वितरण दर्शाता है और प्रश्नों का उत्तर दें। यदि कुल विदेशी मुद्रा भंडार $6...
+2025-10-03 05:41:17,624 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:41:17,625 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 7210 characters
+2025-10-03 05:41:17,625 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+"source_id": "68d6cf23de47ca218062600e",
+"question": "निम्नलिखित पाई चार्ट का अध्ययन करें जो RBI के विदेशी मुद्रा भंडार का वितरण दर्शाता है और प्रश्नों का उत्तर दें। यदि कुल विदेशी मुद्रा भंडार $620 बिलियन है, तो प्रतिभूतियों का मूल्य क्या है?",
+"options": ["(a) $372 बिलियन", "(b) $384.4 बिलियन", "(c) $396.8 बिलियन", "(d) $409.2 बिलियन"],
+"answer": "उत्तर(b) : $620 बिलियन का 62% = $384.4 बिलियन प्रतिभूतियों में",
+"explanation": "पाई चार्ट दर्शाता है कि प्रतिभूतियां कुल भंडार का 62% हैं। मूल्...
+2025-10-03 05:41:17,625 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=6843
+2025-10-03 05:41:17,625 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 89 column 72 (char 6843)
+2025-10-03 05:41:17,625 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [
+{
+"source_id": "68d6cf23de47ca218062600e",
+"question": "निम्नलिखित पाई चार्ट का अध्ययन करें जो RBI के विदेशी मुद्रा भंडार का वितरण दर्शाता है और प्रश्नों का उत्तर दें। यदि कुल विदेशी मुद्रा भंडार $620 बिलियन है, तो प्रतिभूतियों का मूल्य क्या है?",
+"options": ["(a) $372 बिलियन", "(b) $384.4 बिलियन", "(c) $396.8 बिलियन", "(d) $409.2 बिलियन"],
+"answer": "उत्तर(b) : $620 बिलियन का 62% = $384.4 बिलियन प्रतिभूतियों में",
+"explanation": "पाई चार्ट दर्शाता है कि प्रतिभूतियां कुल भंडार का 62% हैं। मूल्य ज्ञात करने के लिए: $620 बिलियन का 62% = (62/100) × 620 = $384.4 बिलियन",
+"grade": "Managerial Tier I",
+"exam_name": "RBI Grade B",
+"exam_category": "परिमाणात्मक अभिरुचि",
+"exam_sub_category": "डाटा व्याख्या",
+"svg_code": "<svg viewBox='0 0 500 400' xmlns='http://www.w3.org/2000/svg'><title>Foreign Exchange Reserves Distribution</title><g transform='translate(250,200)'><path d='M0,-150 A150,150 0 1,1 -142.658,45.794 L0,0' fill='#002B5C' stroke='white' stroke-width='1'/><path d='M-142.658,45.794...
+2025-10-03 05:41:17,626 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch rbi_grade_b_questions_1759470021
+2025-10-03 05:41:18,779 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-03 05:41:18,780 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rbi_grade_b_questions_1759470078 with 10 records
+2025-10-03 05:41:18,791 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:41:41,615 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:41:41,617 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:41:41,618 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:41:41,618 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:41:41,618 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 3288 characters
+2025-10-03 05:41:41,618 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [{"question": "हाल ही में RBI की नीति बैठक में, क्षेत्रीय ऋण वृद्धि (प्रतिशत में) के बारे में निम्नलिखित डेटा प्रस्तुत किया गया। चार्ट का अध्ययन करें और नीचे दिए गए प्रश्न का उत्तर दें।\n\nउच्चतम और न...
+2025-10-03 05:41:41,618 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:41:41,619 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 3288 characters
+2025-10-03 05:41:41,619 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [{"question": "हाल ही में RBI की नीति बैठक में, क्षेत्रीय ऋण वृद्धि (प्रतिशत में) के बारे में निम्नलिखित डेटा प्रस्तुत किया गया। चार्ट का अध्ययन करें और नीचे दिए गए प्रश्न का उत्तर दें।\n\nउच्चतम और निम्नतम क्षेत्रीय ऋण वृद्धि दरों के बीच का अंतर क्या है?", "options": ["(a) 8.4%", "(b) 9.2%", "(c) 7.6%", "(d) 8.8%"], "answer": "उत्तर(b) : उच्चतम (कृषि में 15.8%) और निम्नतम (उद्योग में 6.6%) के बीच का अंतर 15.8% - 6.6% = 9.2% है", "explanation": "उच्चतम और निम्नतम के बीच अंतर ज्ञात करने के लिए:\n...
+2025-10-03 05:41:41,619 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=3288
+2025-10-03 05:41:41,619 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting value: line 5 column 2 (char 3074)
+2025-10-03 05:41:41,619 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [{"question": "हाल ही में RBI की नीति बैठक में, क्षेत्रीय ऋण वृद्धि (प्रतिशत में) के बारे में निम्नलिखित डेटा प्रस्तुत किया गया। चार्ट का अध्ययन करें और नीचे दिए गए प्रश्न का उत्तर दें।\n\nउच्चतम और निम्नतम क्षेत्रीय ऋण वृद्धि दरों के बीच का अंतर क्या है?", "options": ["(a) 8.4%", "(b) 9.2%", "(c) 7.6%", "(d) 8.8%"], "answer": "उत्तर(b) : उच्चतम (कृषि में 15.8%) और निम्नतम (उद्योग में 6.6%) के बीच का अंतर 15.8% - 6.6% = 9.2% है", "explanation": "उच्चतम और निम्नतम के बीच अंतर ज्ञात करने के लिए:\n1. कृषि क्षेत्र: 15.8%\n2. उद्योग क्षेत्र: 6.6%\n3. सेवा क्षेत्र: 12.3%\n4. व्यक्तिगत ऋण: 14.5%\n\nउच्चतम = 15.8% (कृषि)\nनिम्नतम = 6.6% (उद्योग)\nअंतर = 15.8% - 6.6% = 9.2%", "grade": "Managerial Tier I", "exam_name": "RBI Grade B", "exam_category": "परिमाणात्मक अभिरुचि", "exam_sub_category": "डाटा व्याख्या", "svg_code": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 400'><style>text{font-family:Arial,sans-serif;font-size:14px}</style><rect x='50' y='50' width='80' height='158' fill=...
+2025-10-03 05:41:41,619 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch rbi_grade_b_questions_1759470078
+2025-10-03 05:41:42,810 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-03 05:41:42,811 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rbi_grade_b_questions_1759470102 with 10 records
+2025-10-03 05:41:42,821 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:42:37,511 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:42:37,564 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:42:37,564 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:42:37,565 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:42:37,565 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 7391 characters
+2025-10-03 05:42:37,565 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [{"question": "लाइन ग्राफ त्रैमासिक जीडीपी वृद्धि दर दर्शाता है। यदि Q3 में Q2 से 2.5% की वृद्धि हुई है, और Q4 में समान वृद्धि प्रवृत्ति बनी रहती है, तो Q4 में जीडीपी वृद्धि दर क्या होगी?", "options":...
+2025-10-03 05:42:37,565 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:42:37,566 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 7391 characters
+2025-10-03 05:42:37,566 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [{"question": "लाइन ग्राफ त्रैमासिक जीडीपी वृद्धि दर दर्शाता है। यदि Q3 में Q2 से 2.5% की वृद्धि हुई है, और Q4 में समान वृद्धि प्रवृत्ति बनी रहती है, तो Q4 में जीडीपी वृद्धि दर क्या होगी?", "options": ["(a) 3.8%", "(b) 4.2%", "(c) 4.5%", "(d) 4.8%"], "answer": "उत्तर(b) : Q4 में जीडीपी वृद्धि दर 4.2% होगी। समान वृद्धि प्रवृत्ति 2.5% को जोड़ते हुए, हम Q3 के मान 1.7% में 2.5% जोड़ते हैं, जो हमें 4.2% देता है।", "explanation": "Q1 में -0.8%, Q2 में -0.5%, Q3 में 1.7% दिखाता है। Q3 के मान में समान व...
+2025-10-03 05:42:37,566 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=6954
+2025-10-03 05:42:37,566 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 1 column 6955 (char 6954)
+2025-10-03 05:42:37,567 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [{"question": "लाइन ग्राफ त्रैमासिक जीडीपी वृद्धि दर दर्शाता है। यदि Q3 में Q2 से 2.5% की वृद्धि हुई है, और Q4 में समान वृद्धि प्रवृत्ति बनी रहती है, तो Q4 में जीडीपी वृद्धि दर क्या होगी?", "options": ["(a) 3.8%", "(b) 4.2%", "(c) 4.5%", "(d) 4.8%"], "answer": "उत्तर(b) : Q4 में जीडीपी वृद्धि दर 4.2% होगी। समान वृद्धि प्रवृत्ति 2.5% को जोड़ते हुए, हम Q3 के मान 1.7% में 2.5% जोड़ते हैं, जो हमें 4.2% देता है।", "explanation": "Q1 में -0.8%, Q2 में -0.5%, Q3 में 1.7% दिखाता है। Q3 के मान में समान वृद्धि 2.5% जोड़ने पर: 1.7% + 2.5% = 4.2%", "grade": "Managerial Tier I", "exam_name": "RBI Grade B", "exam_category": "परिमाणात्मक अभिरुचि", "exam_sub_category": "डाटा व्याख्या", "svg_code": "<svg viewBox='0 0 500 400' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='500' height='400' fill='#ffffff'/><line x1='50' y1='350' x2='450' y2='350' stroke='#002B5C' stroke-width='2'/><line x1='50' y1='50' x2='50' y2='350' stroke='#002B5C' stroke-width='2'/><text x='30' y='360' font-family='Ari...
+2025-10-03 05:42:37,567 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch rbi_grade_b_questions_1759470102
+2025-10-03 05:42:38,727 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-03 05:42:38,728 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rbi_grade_b_questions_1759470158 with 10 records
+2025-10-03 05:42:38,737 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:43:31,924 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:43:31,994 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:43:31,994 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:43:31,995 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:43:31,995 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 7885 characters
+2025-10-03 05:43:31,995 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [{"question": "निम्नलिखित ग्राफ जो एक देश की त्रैमासिक जीडीपी वृद्धि दर (%) दर्शाता है, का अध्ययन करें और नीचे दिए गए प्रश्न का उत्तर दें। दिखाई गई सभी तिमाहियों की औसत जीडीपी वृद्धि दर क्या है?", "op...
+2025-10-03 05:43:31,995 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:43:31,995 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 7885 characters
+2025-10-03 05:43:31,996 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [{"question": "निम्नलिखित ग्राफ जो एक देश की त्रैमासिक जीडीपी वृद्धि दर (%) दर्शाता है, का अध्ययन करें और नीचे दिए गए प्रश्न का उत्तर दें। दिखाई गई सभी तिमाहियों की औसत जीडीपी वृद्धि दर क्या है?", "options": ["(a) 2.8%", "(b) 3.2%", "(c) 3.4%", "(d) 3.6%"], "answer": "उत्तर(b) : औसत जीडीपी वृद्धि दर 3.2% है। सभी त्रैमासिक दरों को जोड़ने पर (2.8 + 3.5 + 3.1 + 3.4) = 12.8, फिर 4 तिमाहियों से विभाजित करने पर 3.2% प्राप्त होता है", "explanation": "औसत वृद्धि दर निकालने के लिए:\n1. सभी त्रैमासिक दरों...
+2025-10-03 05:43:31,996 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=7703
+2025-10-03 05:43:31,996 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 1 column 7704 (char 7703)
+2025-10-03 05:43:31,996 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [{"question": "निम्नलिखित ग्राफ जो एक देश की त्रैमासिक जीडीपी वृद्धि दर (%) दर्शाता है, का अध्ययन करें और नीचे दिए गए प्रश्न का उत्तर दें। दिखाई गई सभी तिमाहियों की औसत जीडीपी वृद्धि दर क्या है?", "options": ["(a) 2.8%", "(b) 3.2%", "(c) 3.4%", "(d) 3.6%"], "answer": "उत्तर(b) : औसत जीडीपी वृद्धि दर 3.2% है। सभी त्रैमासिक दरों को जोड़ने पर (2.8 + 3.5 + 3.1 + 3.4) = 12.8, फिर 4 तिमाहियों से विभाजित करने पर 3.2% प्राप्त होता है", "explanation": "औसत वृद्धि दर निकालने के लिए:\n1. सभी त्रैमासिक दरों का योग: Q1(2.8) + Q2(3.5) + Q3(3.1) + Q4(3.4) = 12.8\n2. तिमाहियों की संख्या से विभाजित: 12.8 ÷ 4 = 3.2%", "grade": "Managerial Tier I", "exam_name": "RBI Grade B", "exam_category": "परिमाणात्मक अभिरुचि", "exam_sub_category": "डाटा व्याख्या", "svg_code": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 400'><style>text{font-family:sans-serif;font-size:14px}</style><rect x='0' y='0' width='500' height='400' fill='#ffffff'/><line x1='50' y1='350' x2='450' y2='350' stroke='#002B5C' stroke...
+2025-10-03 05:43:31,997 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch rbi_grade_b_questions_1759470158
+2025-10-03 05:43:33,126 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-03 05:43:33,126 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rbi_grade_b_questions_1759470213 with 10 records
+2025-10-03 05:43:33,138 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:43:57,811 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:43:57,835 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:43:57,835 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:43:57,836 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:43:57,836 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 3318 characters
+2025-10-03 05:43:57,836 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [{"question": "निम्नलिखित पाई चार्ट जो RBI के विदेशी मुद्रा भंडार का वितरण दर्शाता है, का अध्ययन करें और निम्नलिखित प्रश्न का उत्तर दें। भंडार का कितना प्रतिशत अमेरिकी डॉलर में रखा गया है?", "options"...
+2025-10-03 05:43:57,836 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:43:57,837 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 3318 characters
+2025-10-03 05:43:57,837 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [{"question": "निम्नलिखित पाई चार्ट जो RBI के विदेशी मुद्रा भंडार का वितरण दर्शाता है, का अध्ययन करें और निम्नलिखित प्रश्न का उत्तर दें। भंडार का कितना प्रतिशत अमेरिकी डॉलर में रखा गया है?", "options": ["(a) 45%", "(b) 55%", "(c) 65%", "(d) 75%"], "answer": "उत्तर(b) : पाई चार्ट दर्शाता है कि RBI के विदेशी मुद्रा भंडार का 55% अमेरिकी डॉलर में रखा गया है", "explanation": "पाई चार्ट से, हम सीधे देख सकते हैं कि अमेरिकी डॉलर की होल्डिंग कुल विदेशी मुद्रा भंडार का 55% है, जो सभी मुद्राओं में सबसे बड़...
+2025-10-03 05:43:57,837 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=3119
+2025-10-03 05:43:57,866 - root - INFO - [parallel_hindi_translator.py:595] - Stored 2 Hindi records in rbi_grade_b_questions_hindi
+2025-10-03 05:43:57,866 - __main__ - INFO - [parallel_hindi_translator.py:714] - Batch rbi_grade_b_questions_1759470213 completed: 2 translated, 2 stored
+2025-10-03 05:43:58,986 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-03 05:43:58,987 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rbi_grade_b_questions_1759470238 with 10 records
+2025-10-03 05:43:58,996 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:44:34,474 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:44:34,522 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:44:34,522 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:44:34,523 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:44:34,523 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 4600 characters
+2025-10-03 05:44:34,523 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [{"question": "आरबीआई मुख्यालय में एक बोर्ड मीटिंग में, 8 लोग एक गोल मेज के चारों ओर बैठे हैं। यदि दो लोगों को अपनी स्थिति बदलनी है, तो यह कितने तरीकों से किया जा सकता है?", "options": ["(a) 56", "(b)...
+2025-10-03 05:44:34,523 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:44:34,524 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 4600 characters
+2025-10-03 05:44:34,524 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [{"question": "आरबीआई मुख्यालय में एक बोर्ड मीटिंग में, 8 लोग एक गोल मेज के चारों ओर बैठे हैं। यदि दो लोगों को अपनी स्थिति बदलनी है, तो यह कितने तरीकों से किया जा सकता है?", "options": ["(a) 56", "(b) 28", "(c) 32", "(d) 64"], "answer": "उत्तर(b) : तरीकों की संख्या 28 है", "explanation": "8 लोगों में से दो लोगों को स्थिति बदलने के लिए चुनने के लिए:\nसंयोजन सूत्र का उपयोग करते हुए: C(8,2) = 8!/(2!(8-2)!) = 8!/(2!6!) = (8×7)/(2×1) = 28 तरीके", "grade": "Managerial Tier I", "exam_name": "RBI Grade ...
+2025-10-03 05:44:34,525 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=4600
+2025-10-03 05:44:34,525 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting value: line 9 column 2 (char 4500)
+2025-10-03 05:44:34,525 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [{"question": "आरबीआई मुख्यालय में एक बोर्ड मीटिंग में, 8 लोग एक गोल मेज के चारों ओर बैठे हैं। यदि दो लोगों को अपनी स्थिति बदलनी है, तो यह कितने तरीकों से किया जा सकता है?", "options": ["(a) 56", "(b) 28", "(c) 32", "(d) 64"], "answer": "उत्तर(b) : तरीकों की संख्या 28 है", "explanation": "8 लोगों में से दो लोगों को स्थिति बदलने के लिए चुनने के लिए:\nसंयोजन सूत्र का उपयोग करते हुए: C(8,2) = 8!/(2!(8-2)!) = 8!/(2!6!) = (8×7)/(2×1) = 28 तरीके", "grade": "Managerial Tier I", "exam_name": "RBI Grade B", "exam_category": "तार्किक क्षमता", "exam_sub_category": "बैठक व्यवस्था", "svg_code": "", "svg_explanation": "<svg viewBox='0 0 500 400' xmlns='http://www.w3.org/2000/svg'><circle cx='250' cy='200' r='120' fill='none' stroke='#002B5C' stroke-width='2'/><g font-family='Arial' font-size='14'><circle cx='250' cy='80' r='20' fill='#E6F2FF' stroke='#002B5C' stroke-width='1'/><text x='245' y='85'>1</text><circle cx='345' cy='125' r='20' fill='#E6F2FF' stroke='#002B5C' stroke-width='1'/><text x='340...
+2025-10-03 05:44:34,526 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch rbi_grade_b_questions_1759470238
+2025-10-03 05:44:35,650 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-03 05:44:35,651 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rbi_grade_b_questions_1759470275 with 10 records
+2025-10-03 05:44:35,661 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:45:15,647 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:45:15,655 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:45:15,655 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:45:15,656 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:45:15,657 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 4976 characters
+2025-10-03 05:45:15,658 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [{
+  "source_id": "68d6d0c6de47ca218062604c",
+  "question": "72 किमी प्रति घंटे की गति से चलती एक ट्रेन एक प्लेटफॉर्म को पार करने में 15 सेकंड लेती है। यदि ट्रेन की लंबाई 200 मीटर है, तो प्लेटफॉर्म की...
+2025-10-03 05:45:15,660 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:45:15,661 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 4976 characters
+2025-10-03 05:45:15,663 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [{
+  "source_id": "68d6d0c6de47ca218062604c",
+  "question": "72 किमी प्रति घंटे की गति से चलती एक ट्रेन एक प्लेटफॉर्म को पार करने में 15 सेकंड लेती है। यदि ट्रेन की लंबाई 200 मीटर है, तो प्लेटफॉर्म की लंबाई मीटर में क्या होगी?",
+  "options": ["(a) 100 meters", "(b) 200 meters", "(c) 300 meters", "(d) 400 meters"],
+  "answer": "उत्तर(a) : प्लेटफॉर्म की लंबाई 100 मीटर है। गति = 72 किमी प्रति घंटा = 20 मी/से, कुल दूरी = गति × समय = 20 × 15 = 300 मी। प्लेटफॉर्म की लंबाई = कुल दूरी - ट्रेन की लंबाई =...
+2025-10-03 05:45:15,664 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=4976
+2025-10-03 05:45:15,665 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Extra data: line 40 column 1 (char 4786)
+2025-10-03 05:45:15,665 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [{
+  "source_id": "68d6d0c6de47ca218062604c",
+  "question": "72 किमी प्रति घंटे की गति से चलती एक ट्रेन एक प्लेटफॉर्म को पार करने में 15 सेकंड लेती है। यदि ट्रेन की लंबाई 200 मीटर है, तो प्लेटफॉर्म की लंबाई मीटर में क्या होगी?",
+  "options": ["(a) 100 meters", "(b) 200 meters", "(c) 300 meters", "(d) 400 meters"],
+  "answer": "उत्तर(a) : प्लेटफॉर्म की लंबाई 100 मीटर है। गति = 72 किमी प्रति घंटा = 20 मी/से, कुल दूरी = गति × समय = 20 × 15 = 300 मी। प्लेटफॉर्म की लंबाई = कुल दूरी - ट्रेन की लंबाई = 300 - 200 = 100 मी",
+  "explanation": "चरण 1: गति को मी/से में बदलें\n72 किमी प्रति घंटा = (72 × 5/18) = 20 मी/से\nचरण 2: कुल दूरी = गति × समय = 20 × 15 = 300 मी\nचरण 3: कुल दूरी = ट्रेन की लंबाई + प्लेटफॉर्म की लंबाई\n300 = 200 + प्लेटफॉर्म की लंबाई\nप्लेटफॉर्म की लंबाई = 100 मीटर",
+  "grade": "Managerial Tier I",
+  "exam_name": "RBI Grade B",
+  "exam_category": "परिमाणात्मक अभिरुचि",
+  "exam_sub_category": "समय और दूरी",
+  "svg_code": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 ...
+2025-10-03 05:45:15,666 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch rbi_grade_b_questions_1759470275
+2025-10-03 05:45:16,810 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-03 05:45:16,810 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rbi_grade_b_questions_1759470316 with 10 records
+2025-10-03 05:45:16,820 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:45:41,367 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:45:41,369 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:45:41,369 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:45:41,369 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:45:41,369 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 3091 characters
+2025-10-03 05:45:41,369 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+  "question": "सरलीकरण करें: [(16)^(1/2) + (81)^(1/4)]^2",
+  "options": ["(a) 25", "(b) 36", "(c) 49", "(d) 64"],
+  "answer": "उत्तर(c) : [(16)^(1/2) + (81)^(1/4)]^2 = [4 + 3]^2 = 7^2 = 49",
+  "ex...
+2025-10-03 05:45:41,370 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:45:41,370 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 3091 characters
+2025-10-03 05:45:41,370 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+  "question": "सरलीकरण करें: [(16)^(1/2) + (81)^(1/4)]^2",
+  "options": ["(a) 25", "(b) 36", "(c) 49", "(d) 64"],
+  "answer": "उत्तर(c) : [(16)^(1/2) + (81)^(1/4)]^2 = [4 + 3]^2 = 7^2 = 49",
+  "explanation": "चरण-दर-चरण हल करें:\n1. (16)^(1/2) = 4\n2. (81)^(1/4) = (81^(1/2))^(1/2) = 9^(1/2) = 3\n3. अतः, हमारे पास है [4 + 3]^2\n4. = 7^2\n5. = 49",
+  "grade": "Managerial Tier I",
+  "exam_name": "RBI Grade B",
+  "exam_category": "परिमाणात्मक अभिरुचि",
+  "exam_sub_category": "सरलीकरण",
+  "svg_co...
+2025-10-03 05:45:41,371 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=3091
+2025-10-03 05:45:41,396 - root - INFO - [parallel_hindi_translator.py:595] - Stored 3 Hindi records in rbi_grade_b_questions_hindi
+2025-10-03 05:45:41,396 - __main__ - INFO - [parallel_hindi_translator.py:714] - Batch rbi_grade_b_questions_1759470316 completed: 3 translated, 3 stored
+2025-10-03 05:45:42,524 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-03 05:45:42,525 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rbi_grade_b_questions_1759470342 with 10 records
+2025-10-03 05:45:42,536 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:46:14,416 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:46:14,451 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:46:14,451 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:46:14,451 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:46:14,452 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 4001 characters
+2025-10-03 05:46:14,452 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+  "source_id": "68d6d178de47ca2180626063",
+  "question": "निम्नलिखित IS-LM मॉडल आरेख मौद्रिक नीति कड़ी करने का प्रभाव दर्शाता है। संतुलन बिंदु E1 से E2 तक के संक्रमण का सही वर्णन कौन सा है?",
+  "o...
+2025-10-03 05:46:14,452 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:46:14,453 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 4001 characters
+2025-10-03 05:46:14,453 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+  "source_id": "68d6d178de47ca2180626063",
+  "question": "निम्नलिखित IS-LM मॉडल आरेख मौद्रिक नीति कड़ी करने का प्रभाव दर्शाता है। संतुलन बिंदु E1 से E2 तक के संक्रमण का सही वर्णन कौन सा है?",
+  "options": [
+    "(a) उच्च ब्याज दरें निवेश और उत्पादन को कम करती हैं",
+    "(b) कम मुद्रा आपूर्ति धन प्रभाव के माध्यम से उत्पादन बढ़ाती है",
+    "(c) मुद्रा अवमूल्यन निर्यात को प्रोत्साहित करता है और उत्पादन बढ़ाता है",
+    "(d) राजकोषीय विस्तार IS और LM दोनों वक्रों को दायीं ओर स्थानांतरित करता है"
+...
+2025-10-03 05:46:14,453 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=3881
+2025-10-03 05:46:14,491 - root - INFO - [parallel_hindi_translator.py:595] - Stored 2 Hindi records in rbi_grade_b_questions_hindi
+2025-10-03 05:46:14,491 - __main__ - INFO - [parallel_hindi_translator.py:714] - Batch rbi_grade_b_questions_1759470342 completed: 2 translated, 2 stored
+2025-10-03 05:46:15,613 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-03 05:46:15,614 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rbi_grade_b_questions_1759470375 with 10 records
+2025-10-03 05:46:15,623 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:46:53,020 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:46:53,025 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:46:53,025 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:46:53,025 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:46:53,025 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 4411 characters
+2025-10-03 05:46:53,026 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+  "question": "बेसल III पूंजी आवश्यकताओं के संदर्भ में, काउंटर-साइक्लिकल कैपिटल बफर (CCyB) के संबंध में निम्नलिखित कथन का विश्लेषण करें: 'CCyB आवश्यकता RWAs के 0% से 2.5% तक होती है, जिसे पूंजी सं...
+2025-10-03 05:46:53,026 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:46:53,026 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 4411 characters
+2025-10-03 05:46:53,026 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+  "question": "बेसल III पूंजी आवश्यकताओं के संदर्भ में, काउंटर-साइक्लिकल कैपिटल बफर (CCyB) के संबंध में निम्नलिखित कथन का विश्लेषण करें: 'CCyB आवश्यकता RWAs के 0% से 2.5% तक होती है, जिसे पूंजी संरक्षण बफर को बढ़ाकर लागू किया जाता है।'",
+  "options": ["(a) यह कथन गलत है क्योंकि CCyB रेंज 0-3% है", "(b) यह कथन सही है और सभी अनुसूचित वाणिज्यिक बैंकों पर लागू होता है", "(c) यह कथन आंशिक रूप से सही है लेकिन CCyB केवल D-SIBs पर लागू होता है", "(d) यह कथन गलत है क्योंकि CCyB पूंजी संरक्षण बफर से अ...
+2025-10-03 05:46:53,027 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=4152
+2025-10-03 05:46:53,052 - root - INFO - [parallel_hindi_translator.py:595] - Stored 2 Hindi records in rbi_grade_b_questions_hindi
+2025-10-03 05:46:53,053 - __main__ - INFO - [parallel_hindi_translator.py:714] - Batch rbi_grade_b_questions_1759470375 completed: 2 translated, 2 stored
+2025-10-03 05:46:54,262 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rbi_grade_b_questions
+2025-10-03 05:46:54,262 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rbi_grade_b_questions_1759470414 with 10 records
+2025-10-03 05:46:54,272 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:47:06,039 - __main__ - INFO - [parallel_hindi_translator.py:692] - Received shutdown signal, initiating graceful shutdown...
+2025-10-03 05:47:08,325 - __main__ - INFO - [parallel_hindi_translator.py:692] - Received shutdown signal, initiating graceful shutdown...

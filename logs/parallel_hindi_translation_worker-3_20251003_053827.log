@@ -1,0 +1,418 @@
+2025-10-03 05:38:27,664 - __main__ - INFO - [parallel_hindi_translator.py:647] - Parallel Hindi Translation Service started - Worker: worker-3
+2025-10-03 05:38:27,664 - __main__ - INFO - [parallel_hindi_translator.py:648] - Assigned collections for worker-3: ['rrb_ntpc_questions', 'sbi_clerk_questions', 'sbi_po_questions']
+2025-10-03 05:38:27,664 - __main__ - INFO - [parallel_hindi_translator.py:616] - Using API Provider: claude
+2025-10-03 05:38:27,664 - __main__ - INFO - [parallel_hindi_translator.py:618] - Claude Model: claude-3-5-sonnet-20241022
+2025-10-03 05:38:27,665 - __main__ - INFO - [parallel_hindi_translator.py:619] - Claude Base URL: https://api.anthropic.com
+2025-10-03 05:38:27,666 - __main__ - INFO - [parallel_hindi_translator.py:923] - Health check server started on port 8080
+2025-10-03 05:38:29,673 - __main__ - INFO - [parallel_hindi_translator.py:839] - Starting parallel processing for all collections
+2025-10-03 05:38:29,876 - root - INFO - [parallel_hindi_translator.py:481] - Connected to MongoDB: jobsafal_test
+2025-10-03 05:38:29,960 - __main__ - INFO - [parallel_hindi_translator.py:855] - Collection rrb_ntpc_questions: 1238 records to translate
+2025-10-03 05:38:30,034 - __main__ - INFO - [parallel_hindi_translator.py:855] - Collection sbi_clerk_questions: 1311 records to translate
+2025-10-03 05:38:30,103 - __main__ - INFO - [parallel_hindi_translator.py:855] - Collection sbi_po_questions: 1153 records to translate
+2025-10-03 05:38:30,104 - __main__ - INFO - [parallel_hindi_translator.py:869] - Worker worker-3 processing collection: rrb_ntpc_questions
+2025-10-03 05:38:30,104 - __main__ - INFO - [parallel_hindi_translator.py:757] - Starting processing for collection: rrb_ntpc_questions
+2025-10-03 05:38:30,177 - __main__ - INFO - [parallel_hindi_translator.py:783] - Collection rrb_ntpc_questions: 1238 records remaining to translate
+2025-10-03 05:38:30,284 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rrb_ntpc_questions
+2025-10-03 05:38:30,285 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rrb_ntpc_questions_1759469910 with 10 records
+2025-10-03 05:38:30,305 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:39:24,375 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:39:24,445 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:39:24,445 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:39:24,446 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:39:24,446 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 7278 characters
+2025-10-03 05:39:24,446 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+"question": "कोई धनराशि साधारण ब्याज पर 8 वर्षों में दोगुनी हो जाती है। ब्याज की दर क्या है?",
+"options": ["(a) 12.5%", "(b) 10%", "(c) 15%", "(d) 8%"],
+"answer": "उत्तर(a) : 12.5%. साधारण ब्याज स...
+2025-10-03 05:39:24,446 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:39:24,446 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 7278 characters
+2025-10-03 05:39:24,447 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+"question": "कोई धनराशि साधारण ब्याज पर 8 वर्षों में दोगुनी हो जाती है। ब्याज की दर क्या है?",
+"options": ["(a) 12.5%", "(b) 10%", "(c) 15%", "(d) 8%"],
+"answer": "उत्तर(a) : 12.5%. साधारण ब्याज सूत्र का उपयोग करते हुए, मूलधन दोगुना होने का अर्थ है 8 वर्षों में 100% ब्याज, इसलिए वार्षिक दर = 100/8 = 12.5%",
+"explanation": "मान लें मूलधन = P\n8 वर्ष बाद राशि = 2P\nब्याज = राशि - मूलधन = 2P - P = P\nसाधारण ब्याज सूत्र का उपयोग: I = (P × R × T)/100\nP = (P × R × 8)/100\n100 = 8R\nR = 12.5%",
+"g...
+2025-10-03 05:39:24,447 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=7035
+2025-10-03 05:39:24,447 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 102 column 71 (char 7035)
+2025-10-03 05:39:24,447 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [
+{
+"question": "कोई धनराशि साधारण ब्याज पर 8 वर्षों में दोगुनी हो जाती है। ब्याज की दर क्या है?",
+"options": ["(a) 12.5%", "(b) 10%", "(c) 15%", "(d) 8%"],
+"answer": "उत्तर(a) : 12.5%. साधारण ब्याज सूत्र का उपयोग करते हुए, मूलधन दोगुना होने का अर्थ है 8 वर्षों में 100% ब्याज, इसलिए वार्षिक दर = 100/8 = 12.5%",
+"explanation": "मान लें मूलधन = P\n8 वर्ष बाद राशि = 2P\nब्याज = राशि - मूलधन = 2P - P = P\nसाधारण ब्याज सूत्र का उपयोग: I = (P × R × T)/100\nP = (P × R × 8)/100\n100 = 8R\nR = 12.5%",
+"grade": "Clerical Tier I",
+"exam_name": "RRB NTPC",
+"exam_category": "गणित",
+"exam_sub_category": "साधारण ब्याज",
+"source_id": "68d6d9adde47ca21806261b5",
+"svg_code": "<svg width='300' height='200' xmlns='http://www.w3.org/2000/svg'><line x1='50' y1='50' x2='250' y2='50' stroke='black'/><text x='30' y='55'>P</text><line x1='50' y1='150' x2='250' y2='150' stroke='black'/><text x='20' y='155'>2P</text><path d='M 50,50 Q 150,100 250,150' stroke='blue' fill='none'/><text x='150' y='90'>8 वर्ष</text><...
+2025-10-03 05:39:24,448 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch rrb_ntpc_questions_1759469910
+2025-10-03 05:39:25,545 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rrb_ntpc_questions
+2025-10-03 05:39:25,546 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rrb_ntpc_questions_1759469965 with 10 records
+2025-10-03 05:39:25,556 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:40:19,532 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:40:19,601 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:40:19,601 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:40:19,601 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:40:19,601 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 7656 characters
+2025-10-03 05:40:19,602 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+"question": "यदि TEACHER को VGCEJGT के रूप में कूटबद्ध किया जाता है, तो STUDENT को कैसे कूटबद्ध किया जाएगा?",
+"options": ["(a) UVWFGPV", "(b) UVWFPGV", "(c) UVWFGPV", "(d) UVWFGVP"],
+"answer": "उत...
+2025-10-03 05:40:19,602 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:40:19,602 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 7656 characters
+2025-10-03 05:40:19,602 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+"question": "यदि TEACHER को VGCEJGT के रूप में कूटबद्ध किया जाता है, तो STUDENT को कैसे कूटबद्ध किया जाएगा?",
+"options": ["(a) UVWFGPV", "(b) UVWFPGV", "(c) UVWFGPV", "(d) UVWFGVP"],
+"answer": "उत्तर(c) : STUDENT को UVWFGPV के रूप में कूटबद्ध किया जाएगा",
+"explanation": "दिए गए कूट में, प्रत्येक अक्षर को वर्णमाला में उसके दो स्थान बाद आने वाले अक्षर से बदला जाता है।\nT→V, E→G, A→C, C→E, H→J, E→G, R→T\nइसी प्रकार,\nS→U, T→V, U→W, D→F, E→G, N→P, T→V",
+"grade": "Clerical Tier I",
+"exam_name": "...
+2025-10-03 05:40:19,603 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=7412
+2025-10-03 05:40:19,603 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 130 column 68 (char 7412)
+2025-10-03 05:40:19,603 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [
+{
+"question": "यदि TEACHER को VGCEJGT के रूप में कूटबद्ध किया जाता है, तो STUDENT को कैसे कूटबद्ध किया जाएगा?",
+"options": ["(a) UVWFGPV", "(b) UVWFPGV", "(c) UVWFGPV", "(d) UVWFGVP"],
+"answer": "उत्तर(c) : STUDENT को UVWFGPV के रूप में कूटबद्ध किया जाएगा",
+"explanation": "दिए गए कूट में, प्रत्येक अक्षर को वर्णमाला में उसके दो स्थान बाद आने वाले अक्षर से बदला जाता है।\nT→V, E→G, A→C, C→E, H→J, E→G, R→T\nइसी प्रकार,\nS→U, T→V, U→W, D→F, E→G, N→P, T→V",
+"grade": "Clerical Tier I",
+"exam_name": "RRB NTPC",
+"exam_category": "सामान्य बुद्धिमत्ता",
+"exam_sub_category": "कूटलेखन-कूटवाचन",
+"source_id": "68d6d9e6de47ca21806261bf",
+"svg_code": "<svg width='400' height='100' xmlns='http://www.w3.org/2000/svg'><text x='50' y='30'>TEACHER → VGCEJGT</text><text x='50' y='70'>STUDENT → ?</text></svg>",
+"svg_explanation": "",
+"options_svg": null
+},
+{
+"question": "एक पाइप एक टंकी को 12 घंटे में भर सकता है। रिसाव के कारण, टंकी को भरने में 15 घंटे लगते हैं। यदि टंकी भरी हुई है, तो रिसाव इसे कितने घंटों...
+2025-10-03 05:40:19,603 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch rrb_ntpc_questions_1759469965
+2025-10-03 05:40:20,705 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rrb_ntpc_questions
+2025-10-03 05:40:20,705 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rrb_ntpc_questions_1759470020 with 10 records
+2025-10-03 05:40:20,712 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:41:13,429 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:41:13,496 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:41:13,496 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:41:13,496 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:41:13,497 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 7235 characters
+2025-10-03 05:41:13,497 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+"question": "निम्नलिखित में से कौन भारत का जोनल रेलवे नहीं है?",
+"options": ["(a) उत्तर रेलवे", "(b) पश्चिम रेलवे", "(c) मध्य रेलवे", "(d) हिमालयन रेलवे"],
+"answer": "उत्तर(d) : हिमालयन रेलवे एक ज...
+2025-10-03 05:41:13,497 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:41:13,497 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 7235 characters
+2025-10-03 05:41:13,498 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+"question": "निम्नलिखित में से कौन भारत का जोनल रेलवे नहीं है?",
+"options": ["(a) उत्तर रेलवे", "(b) पश्चिम रेलवे", "(c) मध्य रेलवे", "(d) हिमालयन रेलवे"],
+"answer": "उत्तर(d) : हिमालयन रेलवे एक जोनल रेलवे नहीं है",
+"explanation": "हिमालयन रेलवे एक जोनल रेलवे नहीं बल्कि एक विरासत रेलवे है। भारत में 18 रेलवे जोन हैं, जिनमें उत्तर, पश्चिम, मध्य, पूर्वी, दक्षिण पूर्व, दक्षिण मध्य, दक्षिण, पूर्वोत्तर, उत्तर पश्चिम आदि शामिल हैं।",
+"grade": "Clerical Tier I",
+"exam_name": "RRB NTPC",
+"exam_catego...
+2025-10-03 05:41:13,498 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=7189
+2025-10-03 05:41:13,498 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 130 column 49 (char 7189)
+2025-10-03 05:41:13,498 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [
+{
+"question": "निम्नलिखित में से कौन भारत का जोनल रेलवे नहीं है?",
+"options": ["(a) उत्तर रेलवे", "(b) पश्चिम रेलवे", "(c) मध्य रेलवे", "(d) हिमालयन रेलवे"],
+"answer": "उत्तर(d) : हिमालयन रेलवे एक जोनल रेलवे नहीं है",
+"explanation": "हिमालयन रेलवे एक जोनल रेलवे नहीं बल्कि एक विरासत रेलवे है। भारत में 18 रेलवे जोन हैं, जिनमें उत्तर, पश्चिम, मध्य, पूर्वी, दक्षिण पूर्व, दक्षिण मध्य, दक्षिण, पूर्वोत्तर, उत्तर पश्चिम आदि शामिल हैं।",
+"grade": "Clerical Tier I",
+"exam_name": "RRB NTPC",
+"exam_category": "सामान्य जागरूकता",
+"exam_sub_category": "रेलवे",
+"svg_code": "",
+"svg_explanation": "",
+"options_svg": null,
+"source_id": "68d6da13de47ca21806261c9"
+},
+{
+"question": "उस शब्द का चयन करें जो अन्य से अलग है।",
+"options": ["(a) प्लेटफॉर्म", "(b) ट्रैक", "(c) सिग्नल", "(d) यात्री"],
+"answer": "उत्तर(d) : यात्री अलग है क्योंकि यह एक व्यक्ति को संदर्भित करता है जबकि अन्य रेलवे अवसंरचना हैं",
+"explanation": "प्लेटफॉर्म, ट्रैक और सिग्नल सभी स्थिर रेलवे अवसंरचना या उपकरण हैं, जबकि यात्री एक व्यक्ति...
+2025-10-03 05:41:13,499 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch rrb_ntpc_questions_1759470020
+2025-10-03 05:41:14,601 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rrb_ntpc_questions
+2025-10-03 05:41:14,602 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rrb_ntpc_questions_1759470074 with 10 records
+2025-10-03 05:41:14,613 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:41:36,234 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:41:36,249 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:41:36,249 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:41:36,250 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:41:36,250 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 2829 characters
+2025-10-03 05:41:36,250 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+"question": "यदि sin θ = 3/5 है, तो cos θ का मान क्या होगा?",
+"options": ["(a) 4/5", "(b) 5/4", "(c) 3/4", "(d) 5/3"],
+"answer": "उत्तर(a) : cos θ = 4/5",
+"explanation": "पाइथागोरस सर्वसमिका sin²θ...
+2025-10-03 05:41:36,250 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:41:36,251 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 2829 characters
+2025-10-03 05:41:36,251 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+"question": "यदि sin θ = 3/5 है, तो cos θ का मान क्या होगा?",
+"options": ["(a) 4/5", "(b) 5/4", "(c) 3/4", "(d) 5/3"],
+"answer": "उत्तर(a) : cos θ = 4/5",
+"explanation": "पाइथागोरस सर्वसमिका sin²θ + cos²θ = 1 का प्रयोग करें। दिया है sin θ = 3/5, तो (3/5)² + cos²θ = 1। अतः, 9/25 + cos²θ = 1। cos²θ = 16/25। इसलिए, cos θ = 4/5",
+"grade": "Clerical Tier I",
+"exam_name": "RRB NTPC",
+"exam_category": "परिमाणात्मक अभिरुचि",
+"exam_sub_category": "त्रिकोणमिति",
+"source_id": "68d6da40de47ca21806261d3"...
+2025-10-03 05:41:36,251 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=2829
+2025-10-03 05:41:36,275 - root - INFO - [parallel_hindi_translator.py:595] - Stored 3 Hindi records in rrb_ntpc_questions_hindi
+2025-10-03 05:41:36,275 - __main__ - INFO - [parallel_hindi_translator.py:714] - Batch rrb_ntpc_questions_1759470074 completed: 3 translated, 3 stored
+2025-10-03 05:41:37,370 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rrb_ntpc_questions
+2025-10-03 05:41:37,371 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rrb_ntpc_questions_1759470097 with 10 records
+2025-10-03 05:41:37,378 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:42:28,736 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:42:28,771 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:42:28,772 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:42:28,772 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:42:28,772 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 7461 characters
+2025-10-03 05:42:28,772 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+"question": "एक व्यक्ति ने एक वस्तु को ₹1200 में खरीदा और 15% की हानि पर बेच दिया। विक्रय मूल्य ज्ञात कीजिए।",
+"options": ["(a) ₹1020", "(b) ₹1080", "(c) ₹1140", "(d) ₹1180"],
+"answer": "उत्तर(a) ...
+2025-10-03 05:42:28,773 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:42:28,773 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 7461 characters
+2025-10-03 05:42:28,773 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+"question": "एक व्यक्ति ने एक वस्तु को ₹1200 में खरीदा और 15% की हानि पर बेच दिया। विक्रय मूल्य ज्ञात कीजिए।",
+"options": ["(a) ₹1020", "(b) ₹1080", "(c) ₹1140", "(d) ₹1180"],
+"answer": "उत्तर(a) : ₹1020 - हानि = 1200 का 15% = 180, अतः विक्रय मूल्य = 1200 - 180 = 1020",
+"explanation": "1. क्रय मूल्य (CP) = ₹1200\n2. हानि प्रतिशत = 15%\n3. हानि राशि = 1200 का 15% = (15/100) × 1200 = ₹180\n4. विक्रय मूल्य (SP) = CP - हानि = 1200 - 180 = ₹1020",
+"grade": "Clerical Tier I",
+"exam_name": "RRB NTP...
+2025-10-03 05:42:28,773 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=7053
+2025-10-03 05:42:28,773 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 116 column 52 (char 7053)
+2025-10-03 05:42:28,774 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [
+{
+"question": "एक व्यक्ति ने एक वस्तु को ₹1200 में खरीदा और 15% की हानि पर बेच दिया। विक्रय मूल्य ज्ञात कीजिए।",
+"options": ["(a) ₹1020", "(b) ₹1080", "(c) ₹1140", "(d) ₹1180"],
+"answer": "उत्तर(a) : ₹1020 - हानि = 1200 का 15% = 180, अतः विक्रय मूल्य = 1200 - 180 = 1020",
+"explanation": "1. क्रय मूल्य (CP) = ₹1200\n2. हानि प्रतिशत = 15%\n3. हानि राशि = 1200 का 15% = (15/100) × 1200 = ₹180\n4. विक्रय मूल्य (SP) = CP - हानि = 1200 - 180 = ₹1020",
+"grade": "Clerical Tier I",
+"exam_name": "RRB NTPC",
+"exam_category": "गणित",
+"exam_sub_category": "लाभ और हानि",
+"svg_code": "<svg width='400' height='200' xmlns='http://www.w3.org/2000/svg'><rect x='100' y='50' width='200' height='100' fill='#e8f4f8'/><text x='200' y='100' font-size='16' text-anchor='middle'>क्रय मूल्य: 1200</text></svg>",
+"svg_explanation": "",
+"options_svg": null,
+"source_id": "68d6da9ade47ca21806261e1"
+},
+{
+"question": "वह छोटी से छोटी संख्या क्या है जिसे 12, 15, 20 और 25 से विभाजित करने पर प्रत्येक स्थिति में शेषफल 7 बचत...
+2025-10-03 05:42:28,774 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch rrb_ntpc_questions_1759470097
+2025-10-03 05:42:29,874 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rrb_ntpc_questions
+2025-10-03 05:42:29,874 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rrb_ntpc_questions_1759470149 with 10 records
+2025-10-03 05:42:29,884 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:43:17,266 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:43:17,337 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:43:17,337 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:43:17,337 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:43:17,337 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 6973 characters
+2025-10-03 05:43:17,337 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+"source_id": "68d6dabade47ca21806261eb",
+"question": "यदि 'TRAIN' को 'USBJO' के रूप में कूटबद्ध किया जाता है, तो 'TRACK' को कैसे कूटबद्ध किया जाएगा?",
+"options": ["(a) USBDL", "(b) USBFL", "(c) US...
+2025-10-03 05:43:17,338 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:43:17,338 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 6973 characters
+2025-10-03 05:43:17,338 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+"source_id": "68d6dabade47ca21806261eb",
+"question": "यदि 'TRAIN' को 'USBJO' के रूप में कूटबद्ध किया जाता है, तो 'TRACK' को कैसे कूटबद्ध किया जाएगा?",
+"options": ["(a) USBDL", "(b) USBFL", "(c) USBHL", "(d) USBKL"],
+"answer": "उत्तर(a) : USBDL",
+"explanation": "प्रत्येक अक्षर को वर्णमाला में अगले अक्षर से बदला जाता है:\nT → U\nR → S\nA → B\nI → J\nN → O\nइसी प्रकार,\nT → U\nR → S\nA → B\nC → D\nK → L",
+"grade": "Clerical Tier I",
+"exam_name": "RRB NTPC",
+"exam_category": "सामान्य बुद्धिमत्ता...
+2025-10-03 05:43:17,338 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=6973
+2025-10-03 05:43:17,364 - root - INFO - [parallel_hindi_translator.py:595] - Stored 10 Hindi records in rrb_ntpc_questions_hindi
+2025-10-03 05:43:17,364 - __main__ - INFO - [parallel_hindi_translator.py:714] - Batch rrb_ntpc_questions_1759470149 completed: 10 translated, 10 stored
+2025-10-03 05:43:18,466 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rrb_ntpc_questions
+2025-10-03 05:43:18,466 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rrb_ntpc_questions_1759470198 with 10 records
+2025-10-03 05:43:18,477 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:44:09,997 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:44:10,113 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:44:10,114 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:44:10,114 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:44:10,114 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 7118 characters
+2025-10-03 05:44:10,114 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+"source_id": "68d6db0ede47ca21806261ff",
+"question": "यदि PAINT को 74128 के रूप में और MASTER को 945826 के रूप में कूटबद्ध किया जाता है, तो आप STEAM को कैसे कूटबद्ध करेंगे?",
+"options": ["(a) 5824...
+2025-10-03 05:44:10,114 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:44:10,115 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 7118 characters
+2025-10-03 05:44:10,115 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+"source_id": "68d6db0ede47ca21806261ff",
+"question": "यदि PAINT को 74128 के रूप में और MASTER को 945826 के रूप में कूटबद्ध किया जाता है, तो आप STEAM को कैसे कूटबद्ध करेंगे?",
+"options": ["(a) 58249", "(b) 58294", "(c) 52894", "(d) 58429"],
+"answer": "उत्तर(b) : STEAM को 58294 के रूप में कूटबद्ध किया जाएगा",
+"explanation": "दिए गए कूट में:\nP=7, A=4, I=1, N=2, T=8\nM=9, A=4, S=5, T=8, E=2, R=6\nइसलिए, STEAM = 58294",
+"grade": "Clerical Tier I",
+"exam_name": "RRB NTPC",
+"exam_category": "सामान...
+2025-10-03 05:44:10,115 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=6707
+2025-10-03 05:44:10,115 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 131 column 72 (char 6707)
+2025-10-03 05:44:10,115 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [
+{
+"source_id": "68d6db0ede47ca21806261ff",
+"question": "यदि PAINT को 74128 के रूप में और MASTER को 945826 के रूप में कूटबद्ध किया जाता है, तो आप STEAM को कैसे कूटबद्ध करेंगे?",
+"options": ["(a) 58249", "(b) 58294", "(c) 52894", "(d) 58429"],
+"answer": "उत्तर(b) : STEAM को 58294 के रूप में कूटबद्ध किया जाएगा",
+"explanation": "दिए गए कूट में:\nP=7, A=4, I=1, N=2, T=8\nM=9, A=4, S=5, T=8, E=2, R=6\nइसलिए, STEAM = 58294",
+"grade": "Clerical Tier I",
+"exam_name": "RRB NTPC",
+"exam_category": "सामान्य बुद्धिमत्ता",
+"exam_sub_category": "कूटलेखन-कूटवाचन",
+"svg_code": "",
+"svg_explanation": "",
+"options_svg": null
+},
+{
+"source_id": "68d6db0ede47ca2180626200",
+"question": "एक कार 6.5 घंटे में 624 किमी की दूरी तय करती है। मीटर प्रति सेकंड में इसकी गति क्या है?",
+"options": ["(a) 24 m/s", "(b) 26.67 m/s", "(c) 28.5 m/s", "(d) 30 m/s"],
+"answer": "उत्तर(b) : गति 26.67 m/s है",
+"explanation": "गति = 624/6.5 = 96 km/hr\nm/s में परिवर्तन:\n96 × (1000/3600) = 26.67 m/s",
+"grade": "Clerical Tier I",
+...
+2025-10-03 05:44:10,116 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch rrb_ntpc_questions_1759470198
+2025-10-03 05:44:11,274 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rrb_ntpc_questions
+2025-10-03 05:44:11,275 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rrb_ntpc_questions_1759470251 with 10 records
+2025-10-03 05:44:11,286 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:45:06,228 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:45:06,229 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:45:06,229 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:45:06,230 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:45:06,230 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 7414 characters
+2025-10-03 05:45:06,230 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+"question": "विषम को चुनिए: प्रिंटर, स्कैनर, मॉनिटर, कीबोर्ड, टेबल",
+"options": ["(a) स्कैनर", "(b) मॉनिटर", "(c) टेबल", "(d) प्रिंटर"],
+"answer": "उत्तर(c) : टेबल",
+"explanation": "'टेबल' को छोड़...
+2025-10-03 05:45:06,230 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:45:06,230 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 7414 characters
+2025-10-03 05:45:06,231 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+"question": "विषम को चुनिए: प्रिंटर, स्कैनर, मॉनिटर, कीबोर्ड, टेबल",
+"options": ["(a) स्कैनर", "(b) मॉनिटर", "(c) टेबल", "(d) प्रिंटर"],
+"answer": "उत्तर(c) : टेबल",
+"explanation": "'टेबल' को छोड़कर सभी वस्तुएं कंप्यूटर के परिधीय या इनपुट/आउटपुट उपकरण हैं। टेबल एक फर्नीचर है और कंप्यूटर हार्डवेयर से संबंधित नहीं है।",
+"grade": "Clerical Tier I",
+"exam_name": "RRB NTPC",
+"exam_category": "सामान्य बुद्धिमत्ता और तर्क शक्ति",
+"exam_sub_category": "विषम चयन",
+"svg_code": "<svg width='400' height...
+2025-10-03 05:45:06,231 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=6799
+2025-10-03 05:45:06,231 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 88 column 80 (char 6799)
+2025-10-03 05:45:06,231 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [
+{
+"question": "विषम को चुनिए: प्रिंटर, स्कैनर, मॉनिटर, कीबोर्ड, टेबल",
+"options": ["(a) स्कैनर", "(b) मॉनिटर", "(c) टेबल", "(d) प्रिंटर"],
+"answer": "उत्तर(c) : टेबल",
+"explanation": "'टेबल' को छोड़कर सभी वस्तुएं कंप्यूटर के परिधीय या इनपुट/आउटपुट उपकरण हैं। टेबल एक फर्नीचर है और कंप्यूटर हार्डवेयर से संबंधित नहीं है।",
+"grade": "Clerical Tier I",
+"exam_name": "RRB NTPC",
+"exam_category": "सामान्य बुद्धिमत्ता और तर्क शक्ति",
+"exam_sub_category": "विषम चयन",
+"svg_code": "<svg width='400' height='200' xmlns='http://www.w3.org/2000/svg'><rect x='50' y='50' width='60' height='40' fill='gray'/><rect x='130' y='50' width='60' height='40' fill='gray'/><rect x='210' y='50' width='60' height='40' fill='gray'/><rect x='290' y='50' width='60' height='40' fill='gray'/><rect x='170' y='120' width='60' height='40' fill='brown'/></svg>",
+"svg_explanation": "",
+"options_svg": null,
+"source_id": "68d6db25de47ca2180626209"
+},
+{
+"question": "यदि दो ट्रेनों की लंबाई का अनुपात 3:4 है और वे एक ही दिशा में...
+2025-10-03 05:45:06,231 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch rrb_ntpc_questions_1759470251
+2025-10-03 05:45:07,350 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rrb_ntpc_questions
+2025-10-03 05:45:07,350 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rrb_ntpc_questions_1759470307 with 10 records
+2025-10-03 05:45:07,356 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:45:57,683 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:45:57,763 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:45:57,763 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:45:57,763 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:45:57,763 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 7690 characters
+2025-10-03 05:45:57,764 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+"question": "यदि ट्रेन A 4 घंटे में 360 किमी और ट्रेन B 5 घंटे में 420 किमी की यात्रा करती है, तो उनकी गति का अनुपात क्या है?",
+"options": ["(a) 6:7", "(b) 15:14", "(c) 14:15", "(d) 7:6"],
+"answer...
+2025-10-03 05:45:57,764 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:45:57,764 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 7690 characters
+2025-10-03 05:45:57,764 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+"question": "यदि ट्रेन A 4 घंटे में 360 किमी और ट्रेन B 5 घंटे में 420 किमी की यात्रा करती है, तो उनकी गति का अनुपात क्या है?",
+"options": ["(a) 6:7", "(b) 15:14", "(c) 14:15", "(d) 7:6"],
+"answer": "उत्तर(b) : अनुपात 15:14 है",
+"explanation": "ट्रेन A की गति = 360/4 = 90 किमी/घंटा\nट्रेन B की गति = 420/5 = 84 किमी/घंटा\nअनुपात = 90:84 = 15:14",
+"grade": "Clerical Tier I",
+"exam_name": "RRB NTPC",
+"exam_category": "गणित",
+"exam_sub_category": "गति और दूरी",
+"svg_code": "<svg width='400' heig...
+2025-10-03 05:45:57,765 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=7406
+2025-10-03 05:45:57,765 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 116 column 80 (char 7406)
+2025-10-03 05:45:57,765 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [
+{
+"question": "यदि ट्रेन A 4 घंटे में 360 किमी और ट्रेन B 5 घंटे में 420 किमी की यात्रा करती है, तो उनकी गति का अनुपात क्या है?",
+"options": ["(a) 6:7", "(b) 15:14", "(c) 14:15", "(d) 7:6"],
+"answer": "उत्तर(b) : अनुपात 15:14 है",
+"explanation": "ट्रेन A की गति = 360/4 = 90 किमी/घंटा\nट्रेन B की गति = 420/5 = 84 किमी/घंटा\nअनुपात = 90:84 = 15:14",
+"grade": "Clerical Tier I",
+"exam_name": "RRB NTPC",
+"exam_category": "गणित",
+"exam_sub_category": "गति और दूरी",
+"svg_code": "<svg width='400' height='200' xmlns='http://www.w3.org/2000/svg'><line x1='50' y1='50' x2='350' y2='50' stroke='black' stroke-width='2'/><rect x='70' y='30' width='80' height='40' fill='none' stroke='black'/><text x='85' y='55' font-size='14'>ट्रेन A</text><line x1='50' y1='150' x2='350' y2='150' stroke='black' stroke-width='2'/><rect x='70' y='130' width='80' height='40' fill='none' stroke='black'/><text x='85' y='155' font-size='14'>ट्रेन B</text></svg>",
+"svg_explanation": "",
+"options_svg": null,
+"source_id": "6...
+2025-10-03 05:45:57,766 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch rrb_ntpc_questions_1759470307
+2025-10-03 05:45:58,879 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rrb_ntpc_questions
+2025-10-03 05:45:58,880 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rrb_ntpc_questions_1759470358 with 10 records
+2025-10-03 05:45:58,891 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:46:46,756 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:46:46,876 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:46:46,876 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:46:46,876 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:46:46,877 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 7096 characters
+2025-10-03 05:46:46,877 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+"question": "श्रृंखला में अगली संख्या ज्ञात करें: 2, 6, 12, 20, 30, ?",
+"options": ["(a) 36", "(b) 40", "(c) 42", "(d) 44"],
+"answer": "उत्तर(c) : अगली संख्या 42 है",
+"explanation": "क्रमागत पदों ...
+2025-10-03 05:46:46,877 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:46:46,877 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 7096 characters
+2025-10-03 05:46:46,877 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+"question": "श्रृंखला में अगली संख्या ज्ञात करें: 2, 6, 12, 20, 30, ?",
+"options": ["(a) 36", "(b) 40", "(c) 42", "(d) 44"],
+"answer": "उत्तर(c) : अगली संख्या 42 है",
+"explanation": "क्रमागत पदों के बीच का अंतर 2 से बढ़ता है:\n6-2 = 4\n12-6 = 6\n20-12 = 8\n30-20 = 10\nइसलिए, अगला अंतर 12 होगा\n30+12 = 42",
+"grade": "Clerical Tier I",
+"exam_name": "RRB NTPC",
+"exam_category": "तार्किक क्षमता",
+"exam_sub_category": "संख्या श्रृंखला",
+"svg_code": "<svg width='400' height='100' xmlns='http://www...
+2025-10-03 05:46:46,878 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=7096
+2025-10-03 05:46:46,903 - root - INFO - [parallel_hindi_translator.py:595] - Stored 10 Hindi records in rrb_ntpc_questions_hindi
+2025-10-03 05:46:46,903 - __main__ - INFO - [parallel_hindi_translator.py:714] - Batch rrb_ntpc_questions_1759470358 completed: 10 translated, 10 stored
+2025-10-03 05:46:48,018 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from rrb_ntpc_questions
+2025-10-03 05:46:48,019 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch rrb_ntpc_questions_1759470408 with 10 records
+2025-10-03 05:46:48,029 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:47:06,039 - __main__ - INFO - [parallel_hindi_translator.py:692] - Received shutdown signal, initiating graceful shutdown...
+2025-10-03 05:47:08,324 - __main__ - INFO - [parallel_hindi_translator.py:692] - Received shutdown signal, initiating graceful shutdown...

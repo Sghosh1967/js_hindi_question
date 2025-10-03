@@ -1,0 +1,317 @@
+2025-10-03 05:38:27,703 - __main__ - INFO - [parallel_hindi_translator.py:647] - Parallel Hindi Translation Service started - Worker: worker-1
+2025-10-03 05:38:27,703 - __main__ - INFO - [parallel_hindi_translator.py:648] - Assigned collections for worker-1: ['lic_aao_questions', 'lic_ado_questions', 'lic_assistant_questions', 'rbi_assistant_questions']
+2025-10-03 05:38:27,703 - __main__ - INFO - [parallel_hindi_translator.py:616] - Using API Provider: claude
+2025-10-03 05:38:27,703 - __main__ - INFO - [parallel_hindi_translator.py:618] - Claude Model: claude-3-5-sonnet-20241022
+2025-10-03 05:38:27,703 - __main__ - INFO - [parallel_hindi_translator.py:619] - Claude Base URL: https://api.anthropic.com
+2025-10-03 05:38:27,704 - __main__ - INFO - [parallel_hindi_translator.py:923] - Health check server started on port 8080
+2025-10-03 05:38:29,707 - __main__ - INFO - [parallel_hindi_translator.py:839] - Starting parallel processing for all collections
+2025-10-03 05:38:29,923 - root - INFO - [parallel_hindi_translator.py:481] - Connected to MongoDB: jobsafal_test
+2025-10-03 05:38:29,995 - __main__ - INFO - [parallel_hindi_translator.py:855] - Collection lic_aao_questions: 1033 records to translate
+2025-10-03 05:38:30,065 - __main__ - INFO - [parallel_hindi_translator.py:855] - Collection lic_ado_questions: 1575 records to translate
+2025-10-03 05:38:30,140 - __main__ - INFO - [parallel_hindi_translator.py:855] - Collection lic_assistant_questions: 1228 records to translate
+2025-10-03 05:38:30,213 - __main__ - INFO - [parallel_hindi_translator.py:855] - Collection rbi_assistant_questions: 804 records to translate
+2025-10-03 05:38:30,213 - __main__ - INFO - [parallel_hindi_translator.py:869] - Worker worker-1 processing collection: lic_aao_questions
+2025-10-03 05:38:30,214 - __main__ - INFO - [parallel_hindi_translator.py:757] - Starting processing for collection: lic_aao_questions
+2025-10-03 05:38:30,369 - __main__ - INFO - [parallel_hindi_translator.py:783] - Collection lic_aao_questions: 1033 records remaining to translate
+2025-10-03 05:38:30,581 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-03 05:38:30,582 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch lic_aao_questions_1759469910 with 10 records
+2025-10-03 05:38:30,597 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:39:03,057 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:39:03,101 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:39:03,102 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:39:03,102 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:39:03,102 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 5018 characters
+2025-10-03 05:39:03,102 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [{
+  "source_id": "68d6b45dde47ca2180625dd7",
+  "question": "एक जीवन बीमा कंपनी के पास एक नए टर्म इंश्योरेंस प्रोडक्ट के लिए निम्नलिखित डेटा है:\nबीमा राशि: ₹10,00,000\nमृत्यु दर: 2 प्रति 1000\nखर्च ल...
+2025-10-03 05:39:03,102 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:39:03,102 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 5018 characters
+2025-10-03 05:39:03,103 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [{
+  "source_id": "68d6b45dde47ca2180625dd7",
+  "question": "एक जीवन बीमा कंपनी के पास एक नए टर्म इंश्योरेंस प्रोडक्ट के लिए निम्नलिखित डेटा है:\nबीमा राशि: ₹10,00,000\nमृत्यु दर: 2 प्रति 1000\nखर्च लोडिंग: 30%\nलाभ मार्जिन: 15%\nइस पॉलिसी के लिए वार्षिक प्रीमियम की गणना करें।",
+  "options": ["(a) ₹2,990", "(b) ₹3,450", "(c) ₹2,760", "(d) ₹3,220"],
+  "answer": "उत्तर(b) : ₹3,450",
+  "explanation": "चरण 1: बेस प्रीमियम = (बीमा राशि × मृत्यु दर)/1000 = (10,00,000 × 2)/1000 = ₹2,000\nचरण 2: खर्च लो...
+2025-10-03 05:39:03,103 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=5018
+2025-10-03 05:39:03,103 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Extra data: line 30 column 1 (char 4873)
+2025-10-03 05:39:03,103 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [{
+  "source_id": "68d6b45dde47ca2180625dd7",
+  "question": "एक जीवन बीमा कंपनी के पास एक नए टर्म इंश्योरेंस प्रोडक्ट के लिए निम्नलिखित डेटा है:\nबीमा राशि: ₹10,00,000\nमृत्यु दर: 2 प्रति 1000\nखर्च लोडिंग: 30%\nलाभ मार्जिन: 15%\nइस पॉलिसी के लिए वार्षिक प्रीमियम की गणना करें।",
+  "options": ["(a) ₹2,990", "(b) ₹3,450", "(c) ₹2,760", "(d) ₹3,220"],
+  "answer": "उत्तर(b) : ₹3,450",
+  "explanation": "चरण 1: बेस प्रीमियम = (बीमा राशि × मृत्यु दर)/1000 = (10,00,000 × 2)/1000 = ₹2,000\nचरण 2: खर्च लोडिंग जोड़ें (30%) = 2,000 + (2,000 × 0.30) = ₹2,600\nचरण 3: लाभ मार्जिन जोड़ें (15%) = 2,600 + (2,600 × 0.15) = ₹3,450",
+  "grade": "Managerial Tier II",
+  "exam_name": "LIC AAO",
+  "exam_category": "बीमा एवं वित्तीय बाजार जागरूकता",
+  "exam_sub_category": "जीवन बीमा उत्पाद",
+  "svg_code": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 400'><rect x='50' y='50' width='400' height='300' fill='#F8F9FA' stroke='#002D62' stroke-width='2'/><text x='250' y='100' text-anchor='middle' font-siz...
+2025-10-03 05:39:03,103 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch lic_aao_questions_1759469910
+2025-10-03 05:39:04,245 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-03 05:39:04,246 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch lic_aao_questions_1759469944 with 10 records
+2025-10-03 05:39:04,255 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:39:57,721 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:39:57,735 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:39:57,735 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:39:57,735 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:39:57,736 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 8022 characters
+2025-10-03 05:39:57,736 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [{"question": "दी गई पाई चार्ट में LIC के निवेश पोर्टफोलियो वितरण को दर्शाया गया है, यदि इक्विटी निवेश 25% और इन्फ्रास्ट्रक्चर बॉन्ड्स 15% हैं, तो कुल निवेश का कितना प्रतिशत सरकारी प्रतिभूतियों में है...
+2025-10-03 05:39:57,736 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:39:57,736 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 8022 characters
+2025-10-03 05:39:57,736 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [{"question": "दी गई पाई चार्ट में LIC के निवेश पोर्टफोलियो वितरण को दर्शाया गया है, यदि इक्विटी निवेश 25% और इन्फ्रास्ट्रक्चर बॉन्ड्स 15% हैं, तो कुल निवेश का कितना प्रतिशत सरकारी प्रतिभूतियों में है?", "options": ["(a) 45%", "(b) 40%", "(c) 35%", "(d) 30%"], "answer": "उत्तर(a) : 45% सरकारी प्रतिभूतियों में निवेश किया गया है", "explanation": "पाई चार्ट से, हम देख सकते हैं कि कुल पोर्टफोलियो में से: इक्विटी = 25%, इन्फ्रास्ट्रक्चर = 15%, कॉर्पोरेट बॉन्ड्स = 15%, सरकारी प्रतिभूतियां = 45%। इसलिए...
+2025-10-03 05:39:57,737 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=6606
+2025-10-03 05:39:57,737 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 1 column 6607 (char 6606)
+2025-10-03 05:39:57,737 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [{"question": "दी गई पाई चार्ट में LIC के निवेश पोर्टफोलियो वितरण को दर्शाया गया है, यदि इक्विटी निवेश 25% और इन्फ्रास्ट्रक्चर बॉन्ड्स 15% हैं, तो कुल निवेश का कितना प्रतिशत सरकारी प्रतिभूतियों में है?", "options": ["(a) 45%", "(b) 40%", "(c) 35%", "(d) 30%"], "answer": "उत्तर(a) : 45% सरकारी प्रतिभूतियों में निवेश किया गया है", "explanation": "पाई चार्ट से, हम देख सकते हैं कि कुल पोर्टफोलियो में से: इक्विटी = 25%, इन्फ्रास्ट्रक्चर = 15%, कॉर्पोरेट बॉन्ड्स = 15%, सरकारी प्रतिभूतियां = 45%। इसलिए, सरकारी प्रतिभूतियां कुल निवेश पोर्टफोलियो का 45% हिस्सा हैं।", "grade": "Managerial Tier II", "exam_name": "LIC AAO", "exam_category": "बीमा और वित्तीय बाजार जागरूकता", "exam_sub_category": "वित्तीय बाजार", "svg_code": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 400'><defs><style>.chart-title { font-family: Arial; font-size: 16px; font-weight: bold; }.chart-text { font-family: Arial; font-size: 12px; }</style></defs><text x='250' y='50' text-anchor='middle' class='chart-title' fi...
+2025-10-03 05:39:57,737 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch lic_aao_questions_1759469944
+2025-10-03 05:39:58,863 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-03 05:39:58,864 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch lic_aao_questions_1759469998 with 10 records
+2025-10-03 05:39:58,874 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:40:50,570 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:40:50,649 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:40:50,649 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:40:50,650 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:40:50,650 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 7643 characters
+2025-10-03 05:40:50,650 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [{
+  "source_id": "68d6b583de47ca2180625deb",
+  "question": "निम्नलिखित पाई चार्ट का अध्ययन करें जो 2023 में LIC के विभिन्न बीमा खंडों में दावों का वितरण दर्शाता है और नीचे दिए गए प्रश्न का उत्तर दें।...
+2025-10-03 05:40:50,650 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:40:50,650 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 7643 characters
+2025-10-03 05:40:50,650 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [{
+  "source_id": "68d6b583de47ca2180625deb",
+  "question": "निम्नलिखित पाई चार्ट का अध्ययन करें जो 2023 में LIC के विभिन्न बीमा खंडों में दावों का वितरण दर्शाता है और नीचे दिए गए प्रश्न का उत्तर दें। टर्म इंश्योरेंस और हेल्थ इंश्योरेंस से कुल मिलाकर कितने प्रतिशत दावे आए?",
+  "options": ["(a) 45%", "(b) 35%", "(c) 40%", "(d) 30%"],
+  "answer": "उत्तर(a) : टर्म इंश्योरेंस (25%) + हेल्थ इंश्योरेंस (20%) = कुल दावों का 45%",
+  "explanation": "पाई चार्ट से, हम देख सकते हैं कि टर्म इंश्योरेंस कुल दा...
+2025-10-03 05:40:50,650 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=6640
+2025-10-03 05:40:50,651 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 46 column 66 (char 6640)
+2025-10-03 05:40:50,651 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [{
+  "source_id": "68d6b583de47ca2180625deb",
+  "question": "निम्नलिखित पाई चार्ट का अध्ययन करें जो 2023 में LIC के विभिन्न बीमा खंडों में दावों का वितरण दर्शाता है और नीचे दिए गए प्रश्न का उत्तर दें। टर्म इंश्योरेंस और हेल्थ इंश्योरेंस से कुल मिलाकर कितने प्रतिशत दावे आए?",
+  "options": ["(a) 45%", "(b) 35%", "(c) 40%", "(d) 30%"],
+  "answer": "उत्तर(a) : टर्म इंश्योरेंस (25%) + हेल्थ इंश्योरेंस (20%) = कुल दावों का 45%",
+  "explanation": "पाई चार्ट से, हम देख सकते हैं कि टर्म इंश्योरेंस कुल दावों का 25% और हेल्थ इंश्योरेंस 20% है। इन दोनों खंडों को जोड़ने पर: 25% + 20% = कुल दावों का 45% टर्म इंश्योरेंस और हेल्थ इंश्योरेंस से आया।",
+  "grade": "Managerial Tier II",
+  "exam_name": "LIC AAO",
+  "exam_category": "डाटा व्याख्या",
+  "exam_sub_category": "जटिल चार्ट और ग्राफ",
+  "svg_code": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 450'>\n    <title>Insurance Claims Distribution 2023</title>\n    <circle cx='300' cy='225' r='150' fill='none' stroke='#002D62' stroke-width='2...
+2025-10-03 05:40:50,651 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch lic_aao_questions_1759469998
+2025-10-03 05:40:51,767 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-03 05:40:51,767 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch lic_aao_questions_1759470051 with 10 records
+2025-10-03 05:40:51,777 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:41:21,345 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:41:21,382 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:41:21,382 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:41:21,382 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:41:21,382 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 4308 characters
+2025-10-03 05:41:21,383 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [{
+  "source_id": "68d6b643de47ca2180625df5",
+  "question": "आठ बीमा प्रबंधक P, Q, R, S, T, U, V, और W एक बैठक के लिए वृत्ताकार व्यवस्था में बैठे हैं। R, P के दायें से तीसरे स्थान पर बैठा है। S, R के ...
+2025-10-03 05:41:21,383 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:41:21,383 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 4308 characters
+2025-10-03 05:41:21,383 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [{
+  "source_id": "68d6b643de47ca2180625df5",
+  "question": "आठ बीमा प्रबंधक P, Q, R, S, T, U, V, और W एक बैठक के लिए वृत्ताकार व्यवस्था में बैठे हैं। R, P के दायें से तीसरे स्थान पर बैठा है। S, R के बायें से दूसरे स्थान पर बैठा है। Q, S के दायें से चौथे स्थान पर बैठा है। T, Q के दायें से दूसरे स्थान पर बैठा है। U, T के बायें से तीसरे स्थान पर बैठा है। V, W और P के बीच बैठा है। ज्ञात कीजिए कि R और T के ठीक बीच कौन बैठा है।",
+  "options": ["(a) W", "(b) U", "(c) V", "(d) Q"],
+  "answer": "उत्तर(b...
+2025-10-03 05:41:21,384 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=4308
+2025-10-03 05:41:21,384 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Extra data: line 28 column 1 (char 4165)
+2025-10-03 05:41:21,384 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [{
+  "source_id": "68d6b643de47ca2180625df5",
+  "question": "आठ बीमा प्रबंधक P, Q, R, S, T, U, V, और W एक बैठक के लिए वृत्ताकार व्यवस्था में बैठे हैं। R, P के दायें से तीसरे स्थान पर बैठा है। S, R के बायें से दूसरे स्थान पर बैठा है। Q, S के दायें से चौथे स्थान पर बैठा है। T, Q के दायें से दूसरे स्थान पर बैठा है। U, T के बायें से तीसरे स्थान पर बैठा है। V, W और P के बीच बैठा है। ज्ञात कीजिए कि R और T के ठीक बीच कौन बैठा है।",
+  "options": ["(a) W", "(b) U", "(c) V", "(d) Q"],
+  "answer": "उत्तर(b) : U, R और T के ठीक बीच बैठा है",
+  "explanation": "चरण-दर-चरण हल करें: 1) पहले P और V को आसन्न रखें जिसमें W, V के दूसरी तरफ हो। 2) R, P के दायें से तीसरा है। 3) S, R के बायें से दूसरा है। 4) Q, S के दायें से चौथा है। 5) T, Q के दायें से दूसरा है। 6) U, T के बायें से तीसरा है। इन चरणों को फॉलो करने पर अंतिम व्यवस्था दिखाती है कि U, R और T के बीच बैठा है।",
+  "grade": "Managerial Tier II",
+  "exam_name": "LIC AAO",
+  "exam_category": "तार्किक क्षमता",
+  "exam_sub_category": "जटिल पहेली और व्यवस...
+2025-10-03 05:41:21,385 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch lic_aao_questions_1759470051
+2025-10-03 05:41:22,512 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-03 05:41:22,512 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch lic_aao_questions_1759470082 with 10 records
+2025-10-03 05:41:22,524 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:42:17,961 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:42:17,964 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:42:17,965 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:42:17,965 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:42:17,965 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 7312 characters
+2025-10-03 05:42:17,965 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [{"question": "पाई चार्ट 2023 में एलआईसी के विभिन्न बीमा उत्पादों में प्रीमियम आय का वितरण दर्शाता है। यदि कुल प्रीमियम आय ₹24,000 करोड़ है, तो यूलिप से प्रीमियम आय क्या है?", "options": ["(a) ₹4,800 ...
+2025-10-03 05:42:17,965 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:42:17,966 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 7312 characters
+2025-10-03 05:42:17,966 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [{"question": "पाई चार्ट 2023 में एलआईसी के विभिन्न बीमा उत्पादों में प्रीमियम आय का वितरण दर्शाता है। यदि कुल प्रीमियम आय ₹24,000 करोड़ है, तो यूलिप से प्रीमियम आय क्या है?", "options": ["(a) ₹4,800 करोड़", "(b) ₹3,600 करोड़", "(c) ₹5,280 करोड़", "(d) ₹6,000 करोड़"], "answer": "उत्तर(a) : यूलिप से प्रीमियम आय ₹4,800 करोड़ है (₹24,000 करोड़ का 20%)", "explanation": "यूलिप से प्रीमियम आय = कुल प्रीमियम का 20%\n= 20% × ₹24,000 करोड़\n= ₹4,800 करोड़", "grade": "Managerial Tier II", "exam_name": "LI...
+2025-10-03 05:42:17,966 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=7250
+2025-10-03 05:42:17,967 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 1 column 7251 (char 7250)
+2025-10-03 05:42:17,967 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [{"question": "पाई चार्ट 2023 में एलआईसी के विभिन्न बीमा उत्पादों में प्रीमियम आय का वितरण दर्शाता है। यदि कुल प्रीमियम आय ₹24,000 करोड़ है, तो यूलिप से प्रीमियम आय क्या है?", "options": ["(a) ₹4,800 करोड़", "(b) ₹3,600 करोड़", "(c) ₹5,280 करोड़", "(d) ₹6,000 करोड़"], "answer": "उत्तर(a) : यूलिप से प्रीमियम आय ₹4,800 करोड़ है (₹24,000 करोड़ का 20%)", "explanation": "यूलिप से प्रीमियम आय = कुल प्रीमियम का 20%\n= 20% × ₹24,000 करोड़\n= ₹4,800 करोड़", "grade": "Managerial Tier II", "exam_name": "LIC AAO", "exam_category": "बीमा और वित्तीय बाजार जागरूकता", "exam_sub_category": "जीवन बीमा उत्पाद", "svg_code": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 400'><title>Premium Distribution</title><g transform='translate(250,200)'><path d='M0,-150 A150,150 0 0,1 129.9,75 L0,0 Z' fill='#002D62'/><path d='M129.9,75 A150,150 0 0,1 -129.9,75 L0,0 Z' fill='#005BAC'/><path d='M-129.9,75 A150,150 0 0,1 -129.9,-75 L0,0 Z' fill='#87CEEB'/><path d='M-129.9,-75 A150,150 0 0,1 0,-150 L0,0 Z' fi...
+2025-10-03 05:42:17,967 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch lic_aao_questions_1759470082
+2025-10-03 05:42:19,101 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-03 05:42:19,101 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch lic_aao_questions_1759470139 with 10 records
+2025-10-03 05:42:19,113 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:43:11,807 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:43:11,916 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:43:11,917 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:43:11,917 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:43:11,917 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 7485 characters
+2025-10-03 05:43:11,918 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+  "source_id": "68d6b6e0de47ca2180625e09",
+  "question": "एक जीवन बीमा कंपनी ने तीन नए उत्पाद लॉन्च किए - टर्म प्लान (T), यूलिप (U), और पेंशन प्लान (P)। इन उत्पादों के बीच प्रीमियम संग्रह का अनुपा...
+2025-10-03 05:43:11,918 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:43:11,918 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 7485 characters
+2025-10-03 05:43:11,918 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+  "source_id": "68d6b6e0de47ca2180625e09",
+  "question": "एक जीवन बीमा कंपनी ने तीन नए उत्पाद लॉन्च किए - टर्म प्लान (T), यूलिप (U), और पेंशन प्लान (P)। इन उत्पादों के बीच प्रीमियम संग्रह का अनुपात 2:3:1 है। यदि कुल एकत्रित प्रीमियम ₹36 करोड़ है, तो यूलिप से एकत्रित प्रीमियम की गणना करें।",
+  "options": ["(a) ₹18 करोड़", "(b) ₹12 करोड़", "(c) ₹6 करोड़", "(d) ₹9 करोड़"],
+  "answer": "उत्तर.(a) : यूलिप प्रीमियम = ₹18 करोड़",
+  "explanation": "कुल अनुपात = 2 + 3 + 1 = 6\nएक भाग = 36/6 = 6 करोड़...
+2025-10-03 05:43:11,919 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=6580
+2025-10-03 05:43:11,919 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 61 column 98 (char 6580)
+2025-10-03 05:43:11,919 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [
+{
+  "source_id": "68d6b6e0de47ca2180625e09",
+  "question": "एक जीवन बीमा कंपनी ने तीन नए उत्पाद लॉन्च किए - टर्म प्लान (T), यूलिप (U), और पेंशन प्लान (P)। इन उत्पादों के बीच प्रीमियम संग्रह का अनुपात 2:3:1 है। यदि कुल एकत्रित प्रीमियम ₹36 करोड़ है, तो यूलिप से एकत्रित प्रीमियम की गणना करें।",
+  "options": ["(a) ₹18 करोड़", "(b) ₹12 करोड़", "(c) ₹6 करोड़", "(d) ₹9 करोड़"],
+  "answer": "उत्तर.(a) : यूलिप प्रीमियम = ₹18 करोड़",
+  "explanation": "कुल अनुपात = 2 + 3 + 1 = 6\nएक भाग = 36/6 = 6 करोड़\nयूलिप अनुपात 3 है, इसलिए यूलिप प्रीमियम = 3 × 6 = ₹18 करोड़",
+  "grade": "Managerial Tier II",
+  "exam_name": "LIC AAO",
+  "exam_category": "बीमा और वित्तीय बाजार जागरूकता",
+  "exam_sub_category": "जीवन बीमा उत्पाद",
+  "svg_code": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 400'><rect x='50' y='50' width='400' height='300' fill='#F8F9FA' stroke='#002D62' stroke-width='2'/><text x='250' y='100' text-anchor='middle' font-size='16' fill='#002D62'>प्रीमियम संग्रह अनुपात</text><rect x...
+2025-10-03 05:43:11,919 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch lic_aao_questions_1759470139
+2025-10-03 05:43:13,110 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-03 05:43:13,111 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch lic_aao_questions_1759470193 with 10 records
+2025-10-03 05:43:13,122 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:44:05,778 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:44:05,919 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:44:05,920 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:44:05,920 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:44:05,920 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 7897 characters
+2025-10-03 05:44:05,921 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [{"question": "एक बीमा एजेंट उत्तर की ओर 10 किमी चलता है। फिर वह दाएं मुड़कर 5 किमी चलता है। इसके बाद, वह दाएं मुड़कर 15 किमी चलता है। अंत में, वह फिर से दाएं मुड़कर 5 किमी चलता है। उसके प्रारंभिक और ...
+2025-10-03 05:44:05,921 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:44:05,921 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 7897 characters
+2025-10-03 05:44:05,921 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [{"question": "एक बीमा एजेंट उत्तर की ओर 10 किमी चलता है। फिर वह दाएं मुड़कर 5 किमी चलता है। इसके बाद, वह दाएं मुड़कर 15 किमी चलता है। अंत में, वह फिर से दाएं मुड़कर 5 किमी चलता है। उसके प्रारंभिक और अंतिम स्थान के बीच की न्यूनतम दूरी की गणना करें।", "options": ["(a) 5 km", "(b) 10 km", "(c) 15 km", "(d) 20 km"], "answer": "उत्तर(a) : 5 km न्यूनतम दूरी है", "explanation": "मार्ग का अनुरेखण करें:\n1. उत्तर: 10 किमी\n2. पूर्व: 5 किमी\n3. दक्षिण: 15 किमी\n4. पश्चिम: 5 किमी\nकुल विस्थापन:\n- उत्तर-द...
+2025-10-03 05:44:05,922 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=6449
+2025-10-03 05:44:05,922 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 1 column 6450 (char 6449)
+2025-10-03 05:44:05,922 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [{"question": "एक बीमा एजेंट उत्तर की ओर 10 किमी चलता है। फिर वह दाएं मुड़कर 5 किमी चलता है। इसके बाद, वह दाएं मुड़कर 15 किमी चलता है। अंत में, वह फिर से दाएं मुड़कर 5 किमी चलता है। उसके प्रारंभिक और अंतिम स्थान के बीच की न्यूनतम दूरी की गणना करें।", "options": ["(a) 5 km", "(b) 10 km", "(c) 15 km", "(d) 20 km"], "answer": "उत्तर(a) : 5 km न्यूनतम दूरी है", "explanation": "मार्ग का अनुरेखण करें:\n1. उत्तर: 10 किमी\n2. पूर्व: 5 किमी\n3. दक्षिण: 15 किमी\n4. पश्चिम: 5 किमी\nकुल विस्थापन:\n- उत्तर-दक्षिण: 10 किमी उत्तर - 15 किमी दक्षिण = 5 किमी दक्षिण\n- पूर्व-पश्चिम: 5 किमी पूर्व - 5 किमी पश्चिम = 0 किमी\nइसलिए, अंतिम स्थिति प्रारंभिक बिंदु से 5 किमी दक्षिण में है", "grade": "Managerial Tier II", "exam_name": "LIC AAO", "exam_category": "तार्किक क्षमता", "exam_sub_category": "बहु-आयामी दिशा", "svg_code": "", "svg_explanation": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 400'><line x1='250' y1='350' x2='250' y2='50' stroke='#002D62' stroke-width='1' stroke-dasharray='5,3'/><l...
+2025-10-03 05:44:05,923 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch lic_aao_questions_1759470193
+2025-10-03 05:44:07,081 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-03 05:44:07,082 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch lic_aao_questions_1759470247 with 10 records
+2025-10-03 05:44:07,092 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:44:38,536 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:44:38,538 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:44:38,538 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:44:38,539 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:44:38,539 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 4416 characters
+2025-10-03 05:44:38,539 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [{"question": "निम्नलिखित पाई चार्ट जो विभिन्न बीमा खंडों में दावों का वितरण दर्शाता है, का अध्ययन करें और उत्तर दें: यदि कुल दावे ₹5000 करोड़ हैं, तो स्वास्थ्य और मोटर बीमा दावों के बीच क्या अंतर है?...
+2025-10-03 05:44:38,540 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:44:38,540 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 4416 characters
+2025-10-03 05:44:38,540 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [{"question": "निम्नलिखित पाई चार्ट जो विभिन्न बीमा खंडों में दावों का वितरण दर्शाता है, का अध्ययन करें और उत्तर दें: यदि कुल दावे ₹5000 करोड़ हैं, तो स्वास्थ्य और मोटर बीमा दावों के बीच क्या अंतर है?", "options": ["(a) ₹250 करोड़", "(b) ₹500 करोड़", "(c) ₹750 करोड़", "(d) ₹1000 करोड़"], "answer": "उत्तर(b) : अंतर ₹500 करोड़ है", "explanation": "स्वास्थ्य बीमा दावे = 5000 का 35% = ₹1750 करोड़\nमोटर बीमा दावे = 5000 का 25% = ₹1250 करोड़\nअंतर = 1750 - 1250 = ₹500 करोड़", "grade": "Managerial Tier...
+2025-10-03 05:44:38,541 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=4416
+2025-10-03 05:44:38,541 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Extra data: line 7 column 1 (char 4102)
+2025-10-03 05:44:38,541 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [{"question": "निम्नलिखित पाई चार्ट जो विभिन्न बीमा खंडों में दावों का वितरण दर्शाता है, का अध्ययन करें और उत्तर दें: यदि कुल दावे ₹5000 करोड़ हैं, तो स्वास्थ्य और मोटर बीमा दावों के बीच क्या अंतर है?", "options": ["(a) ₹250 करोड़", "(b) ₹500 करोड़", "(c) ₹750 करोड़", "(d) ₹1000 करोड़"], "answer": "उत्तर(b) : अंतर ₹500 करोड़ है", "explanation": "स्वास्थ्य बीमा दावे = 5000 का 35% = ₹1750 करोड़\nमोटर बीमा दावे = 5000 का 25% = ₹1250 करोड़\nअंतर = 1750 - 1250 = ₹500 करोड़", "grade": "Managerial Tier II", "exam_name": "LIC AAO", "exam_category": "डाटा व्याख्या", "exam_sub_category": "जटिल चार्ट और ग्राफ", "source_id": "68d6b780de47ca2180625e1d", "svg_code": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 450'>\n    <text x='300' y='50' text-anchor='middle' font-size='16' font-weight='bold'>बीमा दावों का वितरण</text>\n    <path d='M300,225 L300,75 A150,150 0 0,1 428,225 Z' fill='#002D62'/>\n    <path d='M300,225 L428,225 A150,150 0 0,1 300,375 Z' fill='#005BAC'/>\n    <path d='M300...
+2025-10-03 05:44:38,541 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch lic_aao_questions_1759470247
+2025-10-03 05:44:39,671 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-03 05:44:39,671 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch lic_aao_questions_1759470279 with 10 records
+2025-10-03 05:44:39,682 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:45:02,371 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:45:02,373 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:45:02,373 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:45:02,374 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:45:02,374 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 3616 characters
+2025-10-03 05:45:02,374 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [{
+  "source_id": "68d6b7cede47ca2180625e27",
+  "question": "निम्नलिखित रेखा ग्राफ एक बीमा कंपनी के छह महीनों के लिए मासिक प्रीमियम संग्रह (₹ करोड़ में) को दर्शाता है। अप्रैल से जून तक प्रीमियम संग्रह...
+2025-10-03 05:45:02,375 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:45:02,375 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 3616 characters
+2025-10-03 05:45:02,375 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [{
+  "source_id": "68d6b7cede47ca2180625e27",
+  "question": "निम्नलिखित रेखा ग्राफ एक बीमा कंपनी के छह महीनों के लिए मासिक प्रीमियम संग्रह (₹ करोड़ में) को दर्शाता है। अप्रैल से जून तक प्रीमियम संग्रह में कितने प्रतिशत की वृद्धि हुई?",
+  "options": ["(a) 40%", "(b) 50%", "(c) 60%", "(d) 45%"],
+  "answer": "उत्तर(b) : 50% वृद्धि",
+  "explanation": "अप्रैल का प्रीमियम संग्रह = 200 करोड़, जून का प्रीमियम संग्रह = 300 करोड़। प्रतिशत वृद्धि = ((300-200)/200) × 100 = (100/200) × 100 = 50%",
+  "grade":...
+2025-10-03 05:45:02,375 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=3616
+2025-10-03 05:45:02,376 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Extra data: line 30 column 1 (char 3519)
+2025-10-03 05:45:02,376 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [{
+  "source_id": "68d6b7cede47ca2180625e27",
+  "question": "निम्नलिखित रेखा ग्राफ एक बीमा कंपनी के छह महीनों के लिए मासिक प्रीमियम संग्रह (₹ करोड़ में) को दर्शाता है। अप्रैल से जून तक प्रीमियम संग्रह में कितने प्रतिशत की वृद्धि हुई?",
+  "options": ["(a) 40%", "(b) 50%", "(c) 60%", "(d) 45%"],
+  "answer": "उत्तर(b) : 50% वृद्धि",
+  "explanation": "अप्रैल का प्रीमियम संग्रह = 200 करोड़, जून का प्रीमियम संग्रह = 300 करोड़। प्रतिशत वृद्धि = ((300-200)/200) × 100 = (100/200) × 100 = 50%",
+  "grade": "Managerial Tier II",
+  "exam_name": "LIC AAO",
+  "exam_category": "डाटा व्याख्या",
+  "exam_sub_category": "जटिल चार्ट और ग्राफ",
+  "svg_code": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 450'>\n    <line x1='50' y1='400' x2='550' y2='400' stroke='#002D62' stroke-width='2'/>\n    <line x1='50' y1='50' x2='50' y2='400' stroke='#002D62' stroke-width='2'/>\n    <polyline points='50,300 150,200 250,100 350,150 450,250 550,200' fill='none' stroke='#005BAC' stroke-width='2'/>\n    <text...
+2025-10-03 05:45:02,376 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch lic_aao_questions_1759470279
+2025-10-03 05:45:03,498 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-03 05:45:03,499 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch lic_aao_questions_1759470303 with 10 records
+2025-10-03 05:45:03,508 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:45:31,897 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:45:31,922 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:45:31,923 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:45:31,923 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:45:31,923 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 4085 characters
+2025-10-03 05:45:31,924 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [{
+  "source_id": "68d6b800de47ca2180625e31",
+  "question": "एक जीवन बीमा शाखा में छह सहायक प्रबंधक हैं: P, Q, R, S, T, और U। उनकी प्रदर्शन रेटिंग के आधार पर: P का प्रदर्शन Q से बेहतर है लेकिन R जितना...
+2025-10-03 05:45:31,924 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:45:31,924 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 4085 characters
+2025-10-03 05:45:31,925 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [{
+  "source_id": "68d6b800de47ca2180625e31",
+  "question": "एक जीवन बीमा शाखा में छह सहायक प्रबंधक हैं: P, Q, R, S, T, और U। उनकी प्रदर्शन रेटिंग के आधार पर: P का प्रदर्शन Q से बेहतर है लेकिन R जितना अच्छा नहीं है। S का प्रदर्शन T से बेहतर है लेकिन Q से खराब है। U का प्रदर्शन P से बेहतर है लेकिन R से खराब है। दूसरी सबसे उच्च प्रदर्शन रेटिंग किसकी है?",
+  "options": ["(a) P", "(b) Q", "(c) U", "(d) S"],
+  "answer": "उत्तर(c) : U की दूसरी सबसे उच्च प्रदर्शन रेटिंग है",
+  "explanation": "आइए उन्हे...
+2025-10-03 05:45:31,925 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=4085
+2025-10-03 05:45:31,925 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Extra data: line 29 column 1 (char 3859)
+2025-10-03 05:45:31,926 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [{
+  "source_id": "68d6b800de47ca2180625e31",
+  "question": "एक जीवन बीमा शाखा में छह सहायक प्रबंधक हैं: P, Q, R, S, T, और U। उनकी प्रदर्शन रेटिंग के आधार पर: P का प्रदर्शन Q से बेहतर है लेकिन R जितना अच्छा नहीं है। S का प्रदर्शन T से बेहतर है लेकिन Q से खराब है। U का प्रदर्शन P से बेहतर है लेकिन R से खराब है। दूसरी सबसे उच्च प्रदर्शन रेटिंग किसकी है?",
+  "options": ["(a) P", "(b) Q", "(c) U", "(d) S"],
+  "answer": "उत्तर(c) : U की दूसरी सबसे उच्च प्रदर्शन रेटिंग है",
+  "explanation": "आइए उन्हें क्रम में व्यवस्थित करें: 1) R > P > Q 2) Q > S > T 3) R > U > P। इन सभी शर्तों को मिलाकर: R > U > P > Q > S > T। इसलिए, U की दूसरी सबसे उच्च रेटिंग है।",
+  "grade": "Managerial Tier II",
+  "exam_name": "LIC AAO",
+  "exam_category": "तार्किक क्षमता",
+  "exam_sub_category": "पदानुक्रमिक श्रेणीकरण",
+  "svg_code": "",
+  "svg_explanation": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 400'><rect x='50' y='50' width='400' height='300' fill='#F8F9FA' stroke='#002D62' stroke-width='2'/><te...
+2025-10-03 05:45:31,926 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch lic_aao_questions_1759470303
+2025-10-03 05:45:33,074 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-03 05:45:33,074 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch lic_aao_questions_1759470333 with 10 records
+2025-10-03 05:45:33,085 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:45:55,842 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:45:55,844 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:45:55,845 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:45:55,845 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:45:55,845 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 3420 characters
+2025-10-03 05:45:55,845 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [{"question": "निम्नलिखित आरेख एक जटिल रक्त संबंध दर्शाता है। P, Q का पिता है। Q और R भाई-बहन हैं। S, R की बेटी है। T, P की पत्नी के भाई का बेटा है। T का S से क्या संबंध है?", "options": ["(a) चाचा", ...
+2025-10-03 05:45:55,846 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:45:55,846 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 3420 characters
+2025-10-03 05:45:55,846 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [{"question": "निम्नलिखित आरेख एक जटिल रक्त संबंध दर्शाता है। P, Q का पिता है। Q और R भाई-बहन हैं। S, R की बेटी है। T, P की पत्नी के भाई का बेटा है। T का S से क्या संबंध है?", "options": ["(a) चाचा", "(b) चचेरा भाई", "(c) भाई", "(d) भतीजा"], "answer": "उत्तर(b) : T, S का चचेरा भाई है", "explanation": "P, Q का पिता है, Q और R भाई-बहन हैं (एक ही माता-पिता की संतान)। S, R की बेटी है। T, P की पत्नी (Q और R की माँ) के भाई का बेटा है। इसलिए, T और S चचेरे भाई-बहन हैं क्योंकि उनके माता-पिता (R और P की प...
+2025-10-03 05:45:55,847 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=3420
+2025-10-03 05:45:55,847 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting value: line 5 column 2 (char 3152)
+2025-10-03 05:45:55,847 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [{"question": "निम्नलिखित आरेख एक जटिल रक्त संबंध दर्शाता है। P, Q का पिता है। Q और R भाई-बहन हैं। S, R की बेटी है। T, P की पत्नी के भाई का बेटा है। T का S से क्या संबंध है?", "options": ["(a) चाचा", "(b) चचेरा भाई", "(c) भाई", "(d) भतीजा"], "answer": "उत्तर(b) : T, S का चचेरा भाई है", "explanation": "P, Q का पिता है, Q और R भाई-बहन हैं (एक ही माता-पिता की संतान)। S, R की बेटी है। T, P की पत्नी (Q और R की माँ) के भाई का बेटा है। इसलिए, T और S चचेरे भाई-बहन हैं क्योंकि उनके माता-पिता (R और P की पत्नी का भाई) भाई-बहन हैं।", "grade": "Managerial Tier II", "exam_name": "LIC AAO", "exam_category": "तार्किक क्षमता", "exam_sub_category": "उन्नत रक्त संबंध", "svg_code": "", "svg_explanation": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 400'><rect x='200' y='50' width='100' height='40' fill='#002D62' stroke='#005BAC'><title>P</title></rect><text x='250' y='75' fill='white' text-anchor='middle'>P</text><rect x='100' y='150' width='100' height='40' fill='#005BAC' stroke='#002D62'><t...
+2025-10-03 05:45:55,848 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch lic_aao_questions_1759470333
+2025-10-03 05:45:56,969 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-03 05:45:56,970 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch lic_aao_questions_1759470356 with 10 records
+2025-10-03 05:45:56,981 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:46:49,824 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:46:49,897 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:46:49,898 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:46:49,899 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:46:49,899 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 7683 characters
+2025-10-03 05:46:49,899 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [{"question": "एक बीमा कंपनी की प्रीमियम आय (₹ करोड़ में) विभिन्न तिमाहियों में निम्नलिखित प्रवृत्ति दिखाती है: Q1: 240, Q2: 280, Q3: 320, Q4: 400। Q2 से Q4 तक प्रीमियम आय में कितने प्रतिशत की वृद्धि ...
+2025-10-03 05:46:49,899 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:46:49,899 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 7683 characters
+2025-10-03 05:46:49,900 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [{"question": "एक बीमा कंपनी की प्रीमियम आय (₹ करोड़ में) विभिन्न तिमाहियों में निम्नलिखित प्रवृत्ति दिखाती है: Q1: 240, Q2: 280, Q3: 320, Q4: 400। Q2 से Q4 तक प्रीमियम आय में कितने प्रतिशत की वृद्धि हुई?", "options": ["(a) 42.86%", "(b) 38.75%", "(c) 45.55%", "(d) 40.25%"], "answer": "उत्तर(a) : 42.86%", "explanation": "प्रतिशत वृद्धि = ((अंतिम मूल्य - प्रारंभिक मूल्य)/प्रारंभिक मूल्य) × 100\n= ((400 - 280)/280) × 100\n= (120/280) × 100\n= 42.86%", "grade": "Managerial Tier II", "exam_name": "L...
+2025-10-03 05:46:49,900 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=6963
+2025-10-03 05:46:49,901 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 9 column 297 (char 6963)
+2025-10-03 05:46:49,901 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [{"question": "एक बीमा कंपनी की प्रीमियम आय (₹ करोड़ में) विभिन्न तिमाहियों में निम्नलिखित प्रवृत्ति दिखाती है: Q1: 240, Q2: 280, Q3: 320, Q4: 400। Q2 से Q4 तक प्रीमियम आय में कितने प्रतिशत की वृद्धि हुई?", "options": ["(a) 42.86%", "(b) 38.75%", "(c) 45.55%", "(d) 40.25%"], "answer": "उत्तर(a) : 42.86%", "explanation": "प्रतिशत वृद्धि = ((अंतिम मूल्य - प्रारंभिक मूल्य)/प्रारंभिक मूल्य) × 100\n= ((400 - 280)/280) × 100\n= (120/280) × 100\n= 42.86%", "grade": "Managerial Tier II", "exam_name": "LIC AAO", "exam_category": "डाटा व्याख्या", "exam_sub_category": "सांख्यिकीय विश्लेषण", "svg_code": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 450'><rect x='50' y='50' width='500' height='350' fill='#F8F9FA' stroke='#002D62' stroke-width='2'/><text x='300' y='100' text-anchor='middle' font-size='16' fill='#002D62'>त्रैमासिक प्रीमियम आय प्रवृत्ति</text><path d='M100 350 L550 350 M100 350 L100 100' stroke='#002D62' stroke-width='2'/><polyline points='150,280 250,260 350,240 450,200' ...
+2025-10-03 05:46:49,901 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch lic_aao_questions_1759470356
+2025-10-03 05:46:51,112 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from lic_aao_questions
+2025-10-03 05:46:51,113 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch lic_aao_questions_1759470411 with 10 records
+2025-10-03 05:46:51,123 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:47:06,038 - __main__ - INFO - [parallel_hindi_translator.py:692] - Received shutdown signal, initiating graceful shutdown...
+2025-10-03 05:47:08,325 - __main__ - INFO - [parallel_hindi_translator.py:692] - Received shutdown signal, initiating graceful shutdown...

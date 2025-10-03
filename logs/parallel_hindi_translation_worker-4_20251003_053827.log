@@ -1,0 +1,423 @@
+2025-10-03 05:38:27,674 - __main__ - INFO - [parallel_hindi_translator.py:647] - Parallel Hindi Translation Service started - Worker: worker-4
+2025-10-03 05:38:27,675 - __main__ - INFO - [parallel_hindi_translator.py:648] - Assigned collections for worker-4: ['ssc_cgl_questions', 'ssc_chsl_questions', 'upsc_prelims_questions']
+2025-10-03 05:38:27,675 - __main__ - INFO - [parallel_hindi_translator.py:616] - Using API Provider: claude
+2025-10-03 05:38:27,675 - __main__ - INFO - [parallel_hindi_translator.py:618] - Claude Model: claude-3-5-sonnet-20241022
+2025-10-03 05:38:27,675 - __main__ - INFO - [parallel_hindi_translator.py:619] - Claude Base URL: https://api.anthropic.com
+2025-10-03 05:38:27,675 - __main__ - INFO - [parallel_hindi_translator.py:923] - Health check server started on port 8080
+2025-10-03 05:38:29,679 - __main__ - INFO - [parallel_hindi_translator.py:839] - Starting parallel processing for all collections
+2025-10-03 05:38:29,876 - root - INFO - [parallel_hindi_translator.py:481] - Connected to MongoDB: jobsafal_test
+2025-10-03 05:38:29,960 - __main__ - INFO - [parallel_hindi_translator.py:855] - Collection ssc_cgl_questions: 1194 records to translate
+2025-10-03 05:38:30,034 - __main__ - INFO - [parallel_hindi_translator.py:855] - Collection ssc_chsl_questions: 1026 records to translate
+2025-10-03 05:38:30,103 - __main__ - INFO - [parallel_hindi_translator.py:855] - Collection upsc_prelims_questions: 588 records to translate
+2025-10-03 05:38:30,104 - __main__ - INFO - [parallel_hindi_translator.py:869] - Worker worker-4 processing collection: ssc_cgl_questions
+2025-10-03 05:38:30,104 - __main__ - INFO - [parallel_hindi_translator.py:757] - Starting processing for collection: ssc_cgl_questions
+2025-10-03 05:38:30,177 - __main__ - INFO - [parallel_hindi_translator.py:783] - Collection ssc_cgl_questions: 1194 records remaining to translate
+2025-10-03 05:38:30,389 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from ssc_cgl_questions
+2025-10-03 05:38:30,390 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch ssc_cgl_questions_1759469910 with 10 records
+2025-10-03 05:38:30,402 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:39:24,375 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:39:24,380 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:39:24,381 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:39:24,381 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:39:24,381 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 8156 characters
+2025-10-03 05:39:24,381 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [{"question": "दिए गए पैटर्न का अध्ययन करें और लुप्त संख्या ज्ञात करें: 3, 7, 15, 31, ?", "options": ["(a) 63", "(b) 65", "(c) 61", "(d) 67"], "answer": "उत्तर(a) : 63", "explanation": "प्रत्येक संख्य...
+2025-10-03 05:39:24,381 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:39:24,382 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 8156 characters
+2025-10-03 05:39:24,382 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [{"question": "दिए गए पैटर्न का अध्ययन करें और लुप्त संख्या ज्ञात करें: 3, 7, 15, 31, ?", "options": ["(a) 63", "(b) 65", "(c) 61", "(d) 67"], "answer": "उत्तर(a) : 63", "explanation": "प्रत्येक संख्या पिछली संख्या को 2 से गुणा करके और 1 जोड़कर प्राप्त की जाती है। इसलिए, 3×2+1=7, 7×2+1=15, 15×2+1=31, 31×2+1=63", "grade": "CGL Tier I", "exam_name": "SSC CGL", "exam_category": "सामान्य बुद्धिमत्ता एवं तर्कशक्ति", "exam_sub_category": "संख्या श्रृंखला", "svg_code": "<svg width='500' height='200' xm...
+2025-10-03 05:39:24,382 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=7936
+2025-10-03 05:39:24,382 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 1 column 7937 (char 7936)
+2025-10-03 05:39:24,382 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [{"question": "दिए गए पैटर्न का अध्ययन करें और लुप्त संख्या ज्ञात करें: 3, 7, 15, 31, ?", "options": ["(a) 63", "(b) 65", "(c) 61", "(d) 67"], "answer": "उत्तर(a) : 63", "explanation": "प्रत्येक संख्या पिछली संख्या को 2 से गुणा करके और 1 जोड़कर प्राप्त की जाती है। इसलिए, 3×2+1=7, 7×2+1=15, 15×2+1=31, 31×2+1=63", "grade": "CGL Tier I", "exam_name": "SSC CGL", "exam_category": "सामान्य बुद्धिमत्ता एवं तर्कशक्ति", "exam_sub_category": "संख्या श्रृंखला", "svg_code": "<svg width='500' height='200' xmlns='http://www.w3.org/2000/svg'><rect width='100%' height='100%' fill='#ffffff'/><g transform='translate(50,50)'><rect x='0' y='0' width='80' height='50' fill='#f8f9fa' stroke='#333' stroke-width='1'/><text x='40' y='30' text-anchor='middle' font-size='16'>3</text><path d='M 80 25 L 120 25' stroke='#666' stroke-width='2' marker-end='url(#arrowhead)'/><rect x='120' y='0' width='80' height='50' fill='#f8f9fa' stroke='#333' stroke-width='1'/><text x='160' y='30' text-anchor='middle' font-size='16'...
+2025-10-03 05:39:24,383 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch ssc_cgl_questions_1759469910
+2025-10-03 05:39:25,518 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from ssc_cgl_questions
+2025-10-03 05:39:25,519 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch ssc_cgl_questions_1759469965 with 10 records
+2025-10-03 05:39:25,528 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:40:18,568 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:40:18,640 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:40:18,640 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:40:18,640 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:40:18,641 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 8121 characters
+2025-10-03 05:40:18,641 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+"question": "निम्नलिखित में से कौन सा शब्द 'BENEVOLENT' के अर्थ के सबसे समान है?",
+"options": ["(a) Hostile", "(b) Generous", "(c) Malicious", "(d) Cruel"],
+"answer": "उत्तर(b) : Generous is the s...
+2025-10-03 05:40:18,641 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:40:18,642 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 8121 characters
+2025-10-03 05:40:18,642 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+"question": "निम्नलिखित में से कौन सा शब्द 'BENEVOLENT' के अर्थ के सबसे समान है?",
+"options": ["(a) Hostile", "(b) Generous", "(c) Malicious", "(d) Cruel"],
+"answer": "उत्तर(b) : Generous is the synonym of benevolent",
+"explanation": "'बेनेवोलेंट' का अर्थ है 'दयालु, उदार और दूसरों की परवाह करने वाला'। दिए गए विकल्पों में से 'जेनरस' अर्थ में सबसे समान है। अन्य विकल्प विलोम या नकारात्मक अर्थ वाले हैं।",
+"grade": "CGL Tier I",
+"exam_name": "SSC CGL",
+"exam_category": "अंग्रेजी बोध",
+"exam_sub_c...
+2025-10-03 05:40:18,642 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=6023
+2025-10-03 05:40:18,643 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 102 column 56 (char 6023)
+2025-10-03 05:40:18,643 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [
+{
+"question": "निम्नलिखित में से कौन सा शब्द 'BENEVOLENT' के अर्थ के सबसे समान है?",
+"options": ["(a) Hostile", "(b) Generous", "(c) Malicious", "(d) Cruel"],
+"answer": "उत्तर(b) : Generous is the synonym of benevolent",
+"explanation": "'बेनेवोलेंट' का अर्थ है 'दयालु, उदार और दूसरों की परवाह करने वाला'। दिए गए विकल्पों में से 'जेनरस' अर्थ में सबसे समान है। अन्य विकल्प विलोम या नकारात्मक अर्थ वाले हैं।",
+"grade": "CGL Tier I",
+"exam_name": "SSC CGL",
+"exam_category": "अंग्रेजी बोध",
+"exam_sub_category": "शब्दावली",
+"source_id": "68d683c38fc7121efc6bfe0b",
+"svg_code": "",
+"svg_explanation": "",
+"options_svg": null
+},
+{
+"question": "यदि GARDEN को ICUGTP के रूप में कूटबद्ध किया जाता है, तो FLOWER को कैसे कूटबद्ध किया जाएगा?",
+"options": ["(a) HNQYGT", "(b) HNQYGU", "(c) HNQXGT", "(d) HNQXGU"],
+"answer": "उत्तर(a) : HNQYGT सही कूट है",
+"explanation": "दिए गए कूट में:\nG → I (+2)\nA → C (+2)\nR → U (+3)\nD → G (+3)\nE → T (+15)\nN → P (+2)\nFLOWER के लिए इसी पैटर्न का अनुसरण करते हुए:\nF →...
+2025-10-03 05:40:18,643 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch ssc_cgl_questions_1759469965
+2025-10-03 05:40:19,775 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from ssc_cgl_questions
+2025-10-03 05:40:19,775 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch ssc_cgl_questions_1759470019 with 10 records
+2025-10-03 05:40:19,785 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:41:12,668 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:41:12,705 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:41:12,705 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:41:12,706 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:41:12,706 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 7820 characters
+2025-10-03 05:41:12,706 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+"question": "दिए गए शब्द का सबसे निकटतम विपरीत अर्थ वाला शब्द चुनें: BENEVOLENT",
+"options": ["(a) Cruel", "(b) Hostile", "(c) Malevolent", "(d) Beneficial"],
+"answer": "उत्तर(c) : Malevolent",
+"e...
+2025-10-03 05:41:12,706 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:41:12,707 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 7820 characters
+2025-10-03 05:41:12,707 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+"question": "दिए गए शब्द का सबसे निकटतम विपरीत अर्थ वाला शब्द चुनें: BENEVOLENT",
+"options": ["(a) Cruel", "(b) Hostile", "(c) Malevolent", "(d) Beneficial"],
+"answer": "उत्तर(c) : Malevolent",
+"explanation": "'Benevolent' का अर्थ है 'दयालु, उदार और दूसरों की परवाह करने वाला।' इसका सीधा विलोम 'malevolent' है जिसका अर्थ है 'दूसरों को नुकसान पहुंचाने की इच्छा रखने वाला।'",
+"grade": "CGL Tier I",
+"exam_name": "SSC CGL",
+"exam_category": "अंग्रेजी बोध",
+"exam_sub_category": "शब्दावली",
+"source_i...
+2025-10-03 05:41:12,707 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=7141
+2025-10-03 05:41:12,707 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 102 column 52 (char 7141)
+2025-10-03 05:41:12,707 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [
+{
+"question": "दिए गए शब्द का सबसे निकटतम विपरीत अर्थ वाला शब्द चुनें: BENEVOLENT",
+"options": ["(a) Cruel", "(b) Hostile", "(c) Malevolent", "(d) Beneficial"],
+"answer": "उत्तर(c) : Malevolent",
+"explanation": "'Benevolent' का अर्थ है 'दयालु, उदार और दूसरों की परवाह करने वाला।' इसका सीधा विलोम 'malevolent' है जिसका अर्थ है 'दूसरों को नुकसान पहुंचाने की इच्छा रखने वाला।'",
+"grade": "CGL Tier I",
+"exam_name": "SSC CGL",
+"exam_category": "अंग्रेजी बोध",
+"exam_sub_category": "शब्दावली",
+"source_id": "68d683f38fc7121efc6bfe15",
+"svg_code": "",
+"svg_explanation": "",
+"options_svg": null
+},
+{
+"question": "कौन सी आकृति पैटर्न को पूरा करेगी?",
+"options": ["(a) खाली वृत्त", "(b) भरा हुआ वृत्त", "(c) कोई वृत्त नहीं", "(d) आधा भरा वृत्त"],
+"answer": "उत्तर(a) : खाली वृत्त",
+"explanation": "पैटर्न में प्रत्येक पंक्ति और कॉलम में खाली और भरे हुए वृत्त बारी-बारी से आते हैं। इस पैटर्न का अनुसरण करते हुए, लुप्त आकृति एक खाली वृत्त होनी चाहिए।",
+"grade": "CGL Tier I",
+"exam_name": "SSC CGL",
+"exam_ca...
+2025-10-03 05:41:12,708 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch ssc_cgl_questions_1759470019
+2025-10-03 05:41:13,808 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from ssc_cgl_questions
+2025-10-03 05:41:13,809 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch ssc_cgl_questions_1759470073 with 10 records
+2025-10-03 05:41:13,820 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:42:09,905 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:42:09,955 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:42:09,956 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:42:09,956 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:42:09,956 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 7455 characters
+2025-10-03 05:42:09,956 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+"question": "भारत की पहली महिला राष्ट्रपति कौन थीं?",
+"options": ["(a) इंदिरा गांधी", "(b) प्रतिभा पाटिल", "(c) सोनिया गांधी", "(d) सरोजिनी नायडू"],
+"answer": "उत्तर(b) : प्रतिभा पाटिल",
+"explanat...
+2025-10-03 05:42:09,956 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:42:09,956 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 7455 characters
+2025-10-03 05:42:09,957 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+"question": "भारत की पहली महिला राष्ट्रपति कौन थीं?",
+"options": ["(a) इंदिरा गांधी", "(b) प्रतिभा पाटिल", "(c) सोनिया गांधी", "(d) सरोजिनी नायडू"],
+"answer": "उत्तर(b) : प्रतिभा पाटिल",
+"explanation": "प्रतिभा पाटिल ने 2007 से 2012 तक भारत के 12वें राष्ट्रपति के रूप में कार्य किया, वे इस पद को धारण करने वाली भारत की पहली महिला बनीं।",
+"grade": "CGL Tier I",
+"exam_name": "SSC CGL",
+"exam_category": "सामान्य जागरूकता",
+"exam_sub_category": "स्टैटिक जीके",
+"svg_code": "",
+"svg_explanation": ""...
+2025-10-03 05:42:09,957 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=7131
+2025-10-03 05:42:09,957 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 116 column 55 (char 7131)
+2025-10-03 05:42:09,957 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [
+{
+"question": "भारत की पहली महिला राष्ट्रपति कौन थीं?",
+"options": ["(a) इंदिरा गांधी", "(b) प्रतिभा पाटिल", "(c) सोनिया गांधी", "(d) सरोजिनी नायडू"],
+"answer": "उत्तर(b) : प्रतिभा पाटिल",
+"explanation": "प्रतिभा पाटिल ने 2007 से 2012 तक भारत के 12वें राष्ट्रपति के रूप में कार्य किया, वे इस पद को धारण करने वाली भारत की पहली महिला बनीं।",
+"grade": "CGL Tier I",
+"exam_name": "SSC CGL",
+"exam_category": "सामान्य जागरूकता",
+"exam_sub_category": "स्टैटिक जीके",
+"svg_code": "",
+"svg_explanation": "",
+"options_svg": null,
+"source_id": "68d68451f575c0b46b5eb8c4"
+},
+{
+"question": "निम्नलिखित पाई चार्ट का अध्ययन करें और ज्ञात करें कि किराए पर किया गया खर्च किस भिन्न को दर्शाता है।",
+"options": ["(a) 1/4", "(b) 1/3", "(c) 2/5", "(d) 1/5"],
+"answer": "उत्तर(a) : 1/4",
+"explanation": "पाई चार्ट से, किराए के लिए कोण 90° है, जो कुल 360° वृत्त का 1/4 दर्शाता है।",
+"grade": "CGL Tier I",
+"exam_name": "SSC CGL",
+"exam_category": "परिमाणात्मक अभिरुचि",
+"exam_sub_category": "डाटा व्याख्या",
+"svg_code": ...
+2025-10-03 05:42:09,957 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch ssc_cgl_questions_1759470073
+2025-10-03 05:42:11,141 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from ssc_cgl_questions
+2025-10-03 05:42:11,141 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch ssc_cgl_questions_1759470131 with 10 records
+2025-10-03 05:42:11,151 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:43:02,228 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:43:02,308 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:43:02,308 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:43:02,309 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:43:02,309 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 8141 characters
+2025-10-03 05:43:02,309 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+"question": "निम्नलिखित में से कौन मिजोरम की राजधानी है?",
+"options": ["(a) इंफाल", "(b) आइजोल", "(c) कोहिमा", "(d) शिलांग"],
+"answer": "उत्तर(b) : आइजोल",
+"explanation": "आइजोल मिजोरम की राजधानी ...
+2025-10-03 05:43:02,309 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:43:02,309 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 8141 characters
+2025-10-03 05:43:02,309 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+"question": "निम्नलिखित में से कौन मिजोरम की राजधानी है?",
+"options": ["(a) इंफाल", "(b) आइजोल", "(c) कोहिमा", "(d) शिलांग"],
+"answer": "उत्तर(b) : आइजोल",
+"explanation": "आइजोल मिजोरम की राजधानी है। यह पूर्वोत्तर भारत में स्थित है और राज्य का सबसे बड़ा शहर है।",
+"grade": "CGL Tier I",
+"exam_name": "SSC CGL",
+"exam_category": "सामान्य जागरूकता",
+"exam_sub_category": "स्टैटिक जीके",
+"svg_code": "",
+"svg_explanation": "",
+"options_svg": null,
+"source_id": "68d6e466de47ca218062631b"
+},
+{
+"quest...
+2025-10-03 05:43:02,310 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=6879
+2025-10-03 05:43:02,310 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 116 column 56 (char 6879)
+2025-10-03 05:43:02,310 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [
+{
+"question": "निम्नलिखित में से कौन मिजोरम की राजधानी है?",
+"options": ["(a) इंफाल", "(b) आइजोल", "(c) कोहिमा", "(d) शिलांग"],
+"answer": "उत्तर(b) : आइजोल",
+"explanation": "आइजोल मिजोरम की राजधानी है। यह पूर्वोत्तर भारत में स्थित है और राज्य का सबसे बड़ा शहर है।",
+"grade": "CGL Tier I",
+"exam_name": "SSC CGL",
+"exam_category": "सामान्य जागरूकता",
+"exam_sub_category": "स्टैटिक जीके",
+"svg_code": "",
+"svg_explanation": "",
+"options_svg": null,
+"source_id": "68d6e466de47ca218062631b"
+},
+{
+"question": "निम्नलिखित आकृति मैट्रिक्स में पैटर्न को पूरा करें।",
+"options": ["(a) बिंदु के साथ त्रिभुज", "(b) क्रॉस के साथ वृत्त", "(c) रेखा के साथ वर्ग", "(d) तारे के साथ पंचभुज"],
+"answer": "उत्तर(b) : क्रॉस के साथ वृत्त",
+"explanation": "पैटर्न में आकृतियों का घूर्णन होता है जहां प्रत्येक पंक्ति में अद्वितीय संयोजन होते हैं। पैटर्न का अनुसरण करते हुए, लुप्त आकृति क्रॉस के साथ वृत्त होनी चाहिए।",
+"grade": "CGL Tier I",
+"exam_name": "SSC CGL",
+"exam_category": "सामान्य बुद्धिमत्ता एवं तर्कशक्ति",
+"...
+2025-10-03 05:43:02,310 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch ssc_cgl_questions_1759470131
+2025-10-03 05:43:03,413 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from ssc_cgl_questions
+2025-10-03 05:43:03,413 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch ssc_cgl_questions_1759470183 with 10 records
+2025-10-03 05:43:03,423 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:43:53,919 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:43:53,932 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:43:53,933 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:43:53,933 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:43:53,933 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 8121 characters
+2025-10-03 05:43:53,934 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+  "question": "यदि एक त्रिभुज के कोणों का अनुपात 2:3:4 है, तो सबसे छोटे कोण की माप क्या है?",
+  "options": ["(a) 30°", "(b) 40°", "(c) 45°", "(d) 50°"],
+  "answer": "उत्तर(b) : 40°",
+  "explanatio...
+2025-10-03 05:43:53,934 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:43:53,934 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 8121 characters
+2025-10-03 05:43:53,934 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+  "question": "यदि एक त्रिभुज के कोणों का अनुपात 2:3:4 है, तो सबसे छोटे कोण की माप क्या है?",
+  "options": ["(a) 30°", "(b) 40°", "(c) 45°", "(d) 50°"],
+  "answer": "उत्तर(b) : 40°",
+  "explanation": "त्रिभुज में, सभी कोणों का योग = 180°। यदि अनुपात 2:3:4 है, तो 2x + 3x + 4x = 180°, जहाँ x इकाई है। हल करने पर: 9x = 180°, x = 20°। सबसे छोटा कोण = 2x = 40°",
+  "grade": "CGL Tier I",
+  "exam_name": "SSC CGL",
+  "exam_category": "परिमाणात्मक अभिरुचि",
+  "exam_sub_category": "ज्यामिति",
+  "svg_co...
+2025-10-03 05:43:53,935 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=7269
+2025-10-03 05:43:53,935 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 102 column 58 (char 7269)
+2025-10-03 05:43:53,936 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [
+{
+  "question": "यदि एक त्रिभुज के कोणों का अनुपात 2:3:4 है, तो सबसे छोटे कोण की माप क्या है?",
+  "options": ["(a) 30°", "(b) 40°", "(c) 45°", "(d) 50°"],
+  "answer": "उत्तर(b) : 40°",
+  "explanation": "त्रिभुज में, सभी कोणों का योग = 180°। यदि अनुपात 2:3:4 है, तो 2x + 3x + 4x = 180°, जहाँ x इकाई है। हल करने पर: 9x = 180°, x = 20°। सबसे छोटा कोण = 2x = 40°",
+  "grade": "CGL Tier I",
+  "exam_name": "SSC CGL",
+  "exam_category": "परिमाणात्मक अभिरुचि",
+  "exam_sub_category": "ज्यामिति",
+  "svg_code": "<svg width='400' height='300' xmlns='http://www.w3.org/2000/svg'><rect width='100%' height='100%' fill='#ffffff'/><polygon points='200,50 50,250 350,250' fill='none' stroke='#0066cc' stroke-width='2'/><text x='190' y='40' font-size='14'>A</text><text x='40' y='270' font-size='14'>B</text><text x='360' y='270' font-size='14'>C</text><path d='M 200,250 A 30,30 0 0 1 180,230' fill='none' stroke='#333' stroke-width='1'/><path d='M 70,250 A 30,30 0 0 0 90,230' fill='none' stroke='#333' stroke-w...
+2025-10-03 05:43:53,936 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch ssc_cgl_questions_1759470183
+2025-10-03 05:43:55,035 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from ssc_cgl_questions
+2025-10-03 05:43:55,035 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch ssc_cgl_questions_1759470235 with 10 records
+2025-10-03 05:43:55,040 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:44:48,388 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:44:48,390 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:44:48,391 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:44:48,391 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:44:48,391 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 7735 characters
+2025-10-03 05:44:48,391 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+  "question": "भारत में पहला प्रधानमंत्री जिसने केंद्रीय बजट पेश किया था:", 
+  "options": ["(a) जवाहरलाल नेहरू", "(b) इंदिरा गांधी", "(c) मोरारजी देसाई", "(d) राजीव गांधी"],
+  "answer": "उत्तर(a) ...
+2025-10-03 05:44:48,391 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:44:48,392 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 7735 characters
+2025-10-03 05:44:48,392 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+  "question": "भारत में पहला प्रधानमंत्री जिसने केंद्रीय बजट पेश किया था:", 
+  "options": ["(a) जवाहरलाल नेहरू", "(b) इंदिरा गांधी", "(c) मोरारजी देसाई", "(d) राजीव गांधी"],
+  "answer": "उत्तर(a) : जवाहरलाल नेहरू",
+  "explanation": "जवाहरलाल नेहरू ने अपने वित्त मंत्री जॉन मथाई की मृत्यु के बाद 1958-59 में केंद्रीय बजट पेश किया।",
+  "grade": "CGL Tier I",
+  "exam_name": "SSC CGL",
+  "exam_category": "सामान्य जागरूकता",
+  "exam_sub_category": "भारतीय इतिहास",
+  "svg_code": "",
+  "svg_explanati...
+2025-10-03 05:44:48,393 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=7139
+2025-10-03 05:44:48,393 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 102 column 77 (char 7139)
+2025-10-03 05:44:48,393 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [
+{
+  "question": "भारत में पहला प्रधानमंत्री जिसने केंद्रीय बजट पेश किया था:", 
+  "options": ["(a) जवाहरलाल नेहरू", "(b) इंदिरा गांधी", "(c) मोरारजी देसाई", "(d) राजीव गांधी"],
+  "answer": "उत्तर(a) : जवाहरलाल नेहरू",
+  "explanation": "जवाहरलाल नेहरू ने अपने वित्त मंत्री जॉन मथाई की मृत्यु के बाद 1958-59 में केंद्रीय बजट पेश किया।",
+  "grade": "CGL Tier I",
+  "exam_name": "SSC CGL",
+  "exam_category": "सामान्य जागरूकता",
+  "exam_sub_category": "भारतीय इतिहास",
+  "svg_code": "",
+  "svg_explanation": "",
+  "options_svg": null,
+  "source_id": "68d6e4c7de47ca2180626330"
+},
+{
+  "question": "एक ट्रेन 60 km/hr की गति से चलती है। 5 मिनट में वह कितने मीटर की दूरी तय करती है?",
+  "options": ["(a) 4000 meters", "(b) 5000 meters", "(c) 6000 meters", "(d) 7000 meters"],
+  "answer": "उत्तर(b) : 5000 meters",
+  "explanation": "गति = 60 km/hr = (60 × 1000)/(60 × 60) = 16.67 m/s\nसमय = 5 × 60 = 300 seconds\nदूरी = गति × समय = 16.67 × 300 = 5000 meters",
+  "grade": "CGL Tier I",
+  "exam_name": "SSC CGL...
+2025-10-03 05:44:48,393 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch ssc_cgl_questions_1759470235
+2025-10-03 05:44:49,528 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from ssc_cgl_questions
+2025-10-03 05:44:49,529 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch ssc_cgl_questions_1759470289 with 10 records
+2025-10-03 05:44:49,540 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:45:43,554 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:45:43,620 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:45:43,620 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:45:43,621 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:45:43,621 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 7841 characters
+2025-10-03 05:45:43,621 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+"question": "'They are building a new bridge' का सही passive voice चुनिए।",
+"options": ["(a) A new bridge is being built.", "(b) A new bridge was being built.", "(c) A new bridge has been built.",...
+2025-10-03 05:45:43,621 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:45:43,622 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 7841 characters
+2025-10-03 05:45:43,622 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+"question": "'They are building a new bridge' का सही passive voice चुनिए।",
+"options": ["(a) A new bridge is being built.", "(b) A new bridge was being built.", "(c) A new bridge has been built.", "(d) A new bridge will be built."],
+"answer": "उत्तर(a) : A new bridge is being built.",
+"explanation": "वर्तमान काल निरंतर (present continuous tense) को passive voice में बदलते समय:\n1. Object subject बन जाता है\n2. मुख्य क्रिया के past participle के साथ 'is/are being' का प्रयोग होता है\n3. Subjec...
+2025-10-03 05:45:43,622 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=7597
+2025-10-03 05:45:43,623 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 116 column 72 (char 7597)
+2025-10-03 05:45:43,623 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [
+{
+"question": "'They are building a new bridge' का सही passive voice चुनिए।",
+"options": ["(a) A new bridge is being built.", "(b) A new bridge was being built.", "(c) A new bridge has been built.", "(d) A new bridge will be built."],
+"answer": "उत्तर(a) : A new bridge is being built.",
+"explanation": "वर्तमान काल निरंतर (present continuous tense) को passive voice में बदलते समय:\n1. Object subject बन जाता है\n2. मुख्य क्रिया के past participle के साथ 'is/are being' का प्रयोग होता है\n3. Subject object बन जाता है और 'by' लगता है (वैकल्पिक)",
+"grade": "CGL Tier I",
+"exam_name": "SSC CGL",
+"exam_category": "अंग्रेजी बोध",
+"exam_sub_category": "व्याकरण",
+"source_id": "68d6e4f9de47ca218062633a",
+"svg_code": "",
+"svg_explanation": "",
+"options_svg": null
+},
+{
+"question": "14 सेमी भुजा वाले वर्ग में अंतर्लिखित वृत्त का क्षेत्रफल क्या होगा?",
+"options": ["(a) 154 cm²", "(b) 144 cm²", "(c) 156.8 cm²", "(d) 153.86 cm²"],
+"answer": "उत्तर(a) : 154 cm²",
+"explanation": "वर्ग में अंतर्लिखित वृत्त...
+2025-10-03 05:45:43,624 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch ssc_cgl_questions_1759470289
+2025-10-03 05:45:44,731 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from ssc_cgl_questions
+2025-10-03 05:45:44,732 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch ssc_cgl_questions_1759470344 with 10 records
+2025-10-03 05:45:44,743 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:46:40,055 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:46:40,143 - root - INFO - [parallel_hindi_translator.py:358] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:46:40,144 - root - INFO - [parallel_hindi_translator.py:359] - Claude response content type: <class 'list'>
+2025-10-03 05:46:40,144 - root - INFO - [parallel_hindi_translator.py:360] - Claude response content length: 1
+2025-10-03 05:46:40,144 - root - INFO - [parallel_hindi_translator.py:364] - Response text length: 7698 characters
+2025-10-03 05:46:40,144 - root - INFO - [parallel_hindi_translator.py:365] - Response preview: [
+{
+  "question": "दिए गए पाई चार्ट में एक परिवार के व्यय वितरण को दर्शाया गया है। उत्तर दें: कुल व्यय का कितना प्रतिशत भोजन पर खर्च किया जाता है?",
+  "options": ["(a) 35%", "(b) 30%", "(c) 25%", "(d)...
+2025-10-03 05:46:40,145 - root - INFO - [parallel_hindi_translator.py:366] - Claude API translation completed successfully
+2025-10-03 05:46:40,145 - root - INFO - [parallel_hindi_translator.py:414] - Extracting JSON from response content length: 7698 characters
+2025-10-03 05:46:40,145 - root - INFO - [parallel_hindi_translator.py:415] - Content preview: [
+{
+  "question": "दिए गए पाई चार्ट में एक परिवार के व्यय वितरण को दर्शाया गया है। उत्तर दें: कुल व्यय का कितना प्रतिशत भोजन पर खर्च किया जाता है?",
+  "options": ["(a) 35%", "(b) 30%", "(c) 25%", "(d) 40%"],
+  "answer": "उत्तर(a) : 35% - जैसा कि पाई चार्ट में दिखाया गया है, भोजन व्यय को दर्शाने वाला क्षेत्र कुल व्यय का 35% है",
+  "explanation": "पाई चार्ट स्पष्ट रूप से दर्शाता है कि भोजन व्यय वृत्त के 126 डिग्री को कवर करता है, जो कुल व्यय का 35% है (360° × 35% = 126°)",
+  "grade": "CGL Tier I",...
+2025-10-03 05:46:40,145 - root - INFO - [parallel_hindi_translator.py:424] - JSON array indices: start=0, end=7258
+2025-10-03 05:46:40,146 - root - ERROR - [parallel_hindi_translator.py:456] - Failed to parse JSON response: Expecting ',' delimiter: line 88 column 71 (char 7258)
+2025-10-03 05:46:40,146 - root - ERROR - [parallel_hindi_translator.py:457] - Response content: [
+{
+  "question": "दिए गए पाई चार्ट में एक परिवार के व्यय वितरण को दर्शाया गया है। उत्तर दें: कुल व्यय का कितना प्रतिशत भोजन पर खर्च किया जाता है?",
+  "options": ["(a) 35%", "(b) 30%", "(c) 25%", "(d) 40%"],
+  "answer": "उत्तर(a) : 35% - जैसा कि पाई चार्ट में दिखाया गया है, भोजन व्यय को दर्शाने वाला क्षेत्र कुल व्यय का 35% है",
+  "explanation": "पाई चार्ट स्पष्ट रूप से दर्शाता है कि भोजन व्यय वृत्त के 126 डिग्री को कवर करता है, जो कुल व्यय का 35% है (360° × 35% = 126°)",
+  "grade": "CGL Tier I",
+  "exam_name": "SSC CGL",
+  "exam_category": "परिमाणात्मक अभिरुचि",
+  "exam_sub_category": "डाटा व्याख्या",
+  "svg_code": "<svg width='400' height='400' xmlns='http://www.w3.org/2000/svg'><rect width='100%' height='100%' fill='#ffffff'/><g transform='translate(200,200)'><path d='M0,0 L173.2,100 A200,200 0 0,1 86.6,-173.2 Z' fill='#ff6600'/><path d='M0,0 L86.6,-173.2 A200,200 0 0,1 -86.6,-173.2 Z' fill='#0066cc'/><path d='M0,0 L-86.6,-173.2 A200,200 0 0,1 -173.2,100 Z' fill='#00cc66'/><path d='M...
+2025-10-03 05:46:40,146 - __main__ - WARNING - [parallel_hindi_translator.py:725] - No translations returned for batch ssc_cgl_questions_1759470344
+2025-10-03 05:46:41,261 - root - INFO - [parallel_hindi_translator.py:550] - Retrieved 10 untranslated records from ssc_cgl_questions
+2025-10-03 05:46:41,262 - __main__ - INFO - [parallel_hindi_translator.py:698] - Processing batch ssc_cgl_questions_1759470401 with 10 records
+2025-10-03 05:46:41,273 - root - INFO - [parallel_hindi_translator.py:345] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:47:06,039 - __main__ - INFO - [parallel_hindi_translator.py:692] - Received shutdown signal, initiating graceful shutdown...
+2025-10-03 05:47:08,325 - __main__ - INFO - [parallel_hindi_translator.py:692] - Received shutdown signal, initiating graceful shutdown...

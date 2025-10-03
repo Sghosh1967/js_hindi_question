@@ -1,0 +1,559 @@
+2025-10-03 05:25:52,354 - __main__ - INFO - [parallel_hindi_translator.py:611] - Parallel Hindi Translation Service started - Worker: worker-4
+2025-10-03 05:25:52,355 - __main__ - INFO - [parallel_hindi_translator.py:580] - Using API Provider: claude
+2025-10-03 05:25:52,355 - __main__ - INFO - [parallel_hindi_translator.py:582] - Claude Model: claude-3-5-sonnet-20241022
+2025-10-03 05:25:52,355 - __main__ - INFO - [parallel_hindi_translator.py:583] - Claude Base URL: https://api.anthropic.com
+2025-10-03 05:25:52,355 - __main__ - INFO - [parallel_hindi_translator.py:901] - Health check server started on port 8080
+2025-10-03 05:25:54,358 - __main__ - INFO - [parallel_hindi_translator.py:802] - Starting parallel processing for all collections
+2025-10-03 05:25:54,506 - root - INFO - [parallel_hindi_translator.py:445] - Connected to MongoDB: jobsafal_test
+2025-10-03 05:25:54,685 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection delhi_police_constable_questions: 1882 records to translate
+2025-10-03 05:25:54,764 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection ibps_clerk_questions: 1396 records to translate
+2025-10-03 05:25:54,834 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection ibps_po_questions: 1220 records to translate
+2025-10-03 05:25:54,899 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection ibps_rrb_po_questions: 940 records to translate
+2025-10-03 05:25:54,964 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection lic_aao_questions: 1033 records to translate
+2025-10-03 05:25:55,030 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection lic_ado_questions: 1575 records to translate
+2025-10-03 05:25:55,183 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection lic_assistant_questions: 1228 records to translate
+2025-10-03 05:25:55,259 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection rbi_assistant_questions: 804 records to translate
+2025-10-03 05:25:55,335 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection rbi_grade_b_questions: 475 records to translate
+2025-10-03 05:25:55,407 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection rrb_group_d_questions: 789 records to translate
+2025-10-03 05:25:55,482 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection rrb_je_questions: 1271 records to translate
+2025-10-03 05:25:55,570 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection rrb_ntpc_questions: 1240 records to translate
+2025-10-03 05:25:55,731 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection sbi_clerk_questions: 1311 records to translate
+2025-10-03 05:25:55,807 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection sbi_po_questions: 1153 records to translate
+2025-10-03 05:25:55,874 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection ssc_cgl_questions: 1194 records to translate
+2025-10-03 05:25:55,955 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection ssc_chsl_questions: 1026 records to translate
+2025-10-03 05:25:56,027 - __main__ - INFO - [parallel_hindi_translator.py:818] - Collection upsc_prelims_questions: 588 records to translate
+2025-10-03 05:25:56,027 - __main__ - INFO - [parallel_hindi_translator.py:831] - Using max concurrent collections: 1
+2025-10-03 05:25:56,028 - __main__ - INFO - [parallel_hindi_translator.py:851] - Processing batch 1: ['delhi_police_constable_questions', 'ibps_clerk_questions', 'ibps_po_questions']
+2025-10-03 05:25:56,028 - __main__ - INFO - [parallel_hindi_translator.py:720] - Starting processing for collection: delhi_police_constable_questions
+2025-10-03 05:25:56,126 - __main__ - INFO - [parallel_hindi_translator.py:746] - Collection delhi_police_constable_questions: 1882 records remaining to translate
+2025-10-03 05:25:56,339 - root - INFO - [parallel_hindi_translator.py:514] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-03 05:25:56,339 - __main__ - INFO - [parallel_hindi_translator.py:661] - Processing batch delhi_police_constable_questions_1759469156 with 10 records
+2025-10-03 05:25:56,351 - root - INFO - [parallel_hindi_translator.py:309] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:26:26,782 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:26:26,818 - root - INFO - [parallel_hindi_translator.py:322] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:26:26,819 - root - INFO - [parallel_hindi_translator.py:323] - Claude response content type: <class 'list'>
+2025-10-03 05:26:26,819 - root - INFO - [parallel_hindi_translator.py:324] - Claude response content length: 1
+2025-10-03 05:26:26,819 - root - INFO - [parallel_hindi_translator.py:328] - Response text length: 4311 characters
+2025-10-03 05:26:26,819 - root - INFO - [parallel_hindi_translator.py:329] - Response preview: [
+{
+"question": "एक निश्चित कोड भाषा में, यदि POLICE को QNMJDD के रूप में लिखा जाता है, तो DELHI को उस कोड में कैसे लिखा जाएगा?",
+"options": ["(a) CDKGH", "(b) EFMIJ", "(c) CDJKF", "(d) EFMIJ"],
+"answ...
+2025-10-03 05:26:26,819 - root - INFO - [parallel_hindi_translator.py:330] - Claude API translation completed successfully
+2025-10-03 05:26:26,820 - root - INFO - [parallel_hindi_translator.py:378] - Extracting JSON from response content length: 4311 characters
+2025-10-03 05:26:26,820 - root - INFO - [parallel_hindi_translator.py:379] - Content preview: [
+{
+"question": "एक निश्चित कोड भाषा में, यदि POLICE को QNMJDD के रूप में लिखा जाता है, तो DELHI को उस कोड में कैसे लिखा जाएगा?",
+"options": ["(a) CDKGH", "(b) EFMIJ", "(c) CDJKF", "(d) EFMIJ"],
+"answer": "उत्तर(b) : दिए गए कोड में, प्रत्येक अक्षर को वर्णमाला क्रम में अगले अक्षर से बदला जाता है। P→Q, O→N, L→M, I→J, C→D, E→F",
+"explanation": "चलिए चरण-दर-चरण डिकोड करें:\nP → Q (अगला अक्षर)\nO → N (अगला अक्षर)\nL → M (अगला अक्षर)\nI → J (अगला अक्षर)\nC → D (अगला अक्षर)\nE → F\nइसलिए, DELHI को कोड ...
+2025-10-03 05:26:26,820 - root - INFO - [parallel_hindi_translator.py:388] - JSON array indices: start=0, end=4144
+2025-10-03 05:26:26,844 - root - INFO - [parallel_hindi_translator.py:559] - Stored 3 Hindi records in delhi_police_constable_questions_hindi
+2025-10-03 05:26:26,844 - __main__ - INFO - [parallel_hindi_translator.py:677] - Batch delhi_police_constable_questions_1759469156 completed: 3 translated, 3 stored
+2025-10-03 05:26:27,967 - root - INFO - [parallel_hindi_translator.py:514] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-03 05:26:27,968 - __main__ - INFO - [parallel_hindi_translator.py:661] - Processing batch delhi_police_constable_questions_1759469187 with 10 records
+2025-10-03 05:26:27,979 - root - INFO - [parallel_hindi_translator.py:309] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:26:49,564 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:26:49,581 - root - INFO - [parallel_hindi_translator.py:322] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:26:49,581 - root - INFO - [parallel_hindi_translator.py:323] - Claude response content type: <class 'list'>
+2025-10-03 05:26:49,581 - root - INFO - [parallel_hindi_translator.py:324] - Claude response content length: 1
+2025-10-03 05:26:49,582 - root - INFO - [parallel_hindi_translator.py:328] - Response text length: 3129 characters
+2025-10-03 05:26:49,582 - root - INFO - [parallel_hindi_translator.py:329] - Response preview: [
+{
+  "question": "यदि 320 का 15% = x है, तो x का मान ज्ञात कीजिए।",
+  "options": ["(a) 48", "(b) 52", "(c) 46", "(d) 44"],
+  "answer": "उत्तर(a) : 320 का 15% = (15/100) × 320 = 48",
+  "explanation": ...
+2025-10-03 05:26:49,583 - root - INFO - [parallel_hindi_translator.py:330] - Claude API translation completed successfully
+2025-10-03 05:26:49,583 - root - INFO - [parallel_hindi_translator.py:378] - Extracting JSON from response content length: 3129 characters
+2025-10-03 05:26:49,584 - root - INFO - [parallel_hindi_translator.py:379] - Content preview: [
+{
+  "question": "यदि 320 का 15% = x है, तो x का मान ज्ञात कीजिए।",
+  "options": ["(a) 48", "(b) 52", "(c) 46", "(d) 44"],
+  "answer": "उत्तर(a) : 320 का 15% = (15/100) × 320 = 48",
+  "explanation": "320 का 15% ज्ञात करने के लिए:\n1. प्रतिशत को दशमलव में बदलें: 15% = 15/100 = 0.15\n2. गुणा करें: 320 × 0.15 = 48",
+  "grade": "Clerical Tier I",
+  "exam_name": "Delhi Police Constable",
+  "exam_category": "परिमाणात्मक अभिरुचि",
+  "exam_sub_category": "प्रतिशत",
+  "source_id": "68d7941163563415737f2...
+2025-10-03 05:26:49,584 - root - INFO - [parallel_hindi_translator.py:388] - JSON array indices: start=0, end=3129
+2025-10-03 05:26:49,610 - root - INFO - [parallel_hindi_translator.py:559] - Stored 3 Hindi records in delhi_police_constable_questions_hindi
+2025-10-03 05:26:49,610 - __main__ - INFO - [parallel_hindi_translator.py:677] - Batch delhi_police_constable_questions_1759469187 completed: 3 translated, 3 stored
+2025-10-03 05:26:50,824 - root - INFO - [parallel_hindi_translator.py:514] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-03 05:26:50,824 - __main__ - INFO - [parallel_hindi_translator.py:661] - Processing batch delhi_police_constable_questions_1759469210 with 10 records
+2025-10-03 05:26:50,835 - root - INFO - [parallel_hindi_translator.py:309] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:27:09,441 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:27:09,443 - root - INFO - [parallel_hindi_translator.py:322] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:27:09,443 - root - INFO - [parallel_hindi_translator.py:323] - Claude response content type: <class 'list'>
+2025-10-03 05:27:09,443 - root - INFO - [parallel_hindi_translator.py:324] - Claude response content length: 1
+2025-10-03 05:27:09,444 - root - INFO - [parallel_hindi_translator.py:328] - Response text length: 2503 characters
+2025-10-03 05:27:09,444 - root - INFO - [parallel_hindi_translator.py:329] - Response preview: [
+{
+  "question": "75 छात्रों की एक कक्षा में, लड़कों और लड़कियों का अनुपात 7:8 है। कक्षा में लड़कियों की संख्या ज्ञात करें।",
+  "options": ["(a) 35", "(b) 40", "(c) 45", "(d) 30"],
+  "answer": "उत्तर...
+2025-10-03 05:27:09,444 - root - INFO - [parallel_hindi_translator.py:330] - Claude API translation completed successfully
+2025-10-03 05:27:09,444 - root - INFO - [parallel_hindi_translator.py:378] - Extracting JSON from response content length: 2503 characters
+2025-10-03 05:27:09,445 - root - INFO - [parallel_hindi_translator.py:379] - Content preview: [
+{
+  "question": "75 छात्रों की एक कक्षा में, लड़कों और लड़कियों का अनुपात 7:8 है। कक्षा में लड़कियों की संख्या ज्ञात करें।",
+  "options": ["(a) 35", "(b) 40", "(c) 45", "(d) 30"],
+  "answer": "उत्तर(b) : लड़कियों की संख्या 40 है। कुल भाग = 7 + 8 = 15। प्रत्येक भाग = 75/15 = 5। लड़कियां = 8 × 5 = 40",
+  "explanation": "चरणबद्ध हल करें: 1) कुल अनुपात भाग = 7 + 8 = 15, 2) प्रत्येक भाग का मान = कुल छात्र ÷ कुल भाग = 75 ÷ 15 = 5, 3) लड़कियों की संख्या = लड़कियों का अनुपात × प्रत्येक भाग का मान = 8 ...
+2025-10-03 05:27:09,445 - root - INFO - [parallel_hindi_translator.py:388] - JSON array indices: start=0, end=2503
+2025-10-03 05:27:09,473 - root - INFO - [parallel_hindi_translator.py:559] - Stored 2 Hindi records in delhi_police_constable_questions_hindi
+2025-10-03 05:27:09,474 - __main__ - INFO - [parallel_hindi_translator.py:677] - Batch delhi_police_constable_questions_1759469210 completed: 2 translated, 2 stored
+2025-10-03 05:27:10,680 - root - INFO - [parallel_hindi_translator.py:514] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-03 05:27:10,680 - __main__ - INFO - [parallel_hindi_translator.py:661] - Processing batch delhi_police_constable_questions_1759469230 with 10 records
+2025-10-03 05:27:10,690 - root - INFO - [parallel_hindi_translator.py:309] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:27:30,080 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:27:30,083 - root - INFO - [parallel_hindi_translator.py:322] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:27:30,083 - root - INFO - [parallel_hindi_translator.py:323] - Claude response content type: <class 'list'>
+2025-10-03 05:27:30,083 - root - INFO - [parallel_hindi_translator.py:324] - Claude response content length: 1
+2025-10-03 05:27:30,083 - root - INFO - [parallel_hindi_translator.py:328] - Response text length: 2984 characters
+2025-10-03 05:27:30,083 - root - INFO - [parallel_hindi_translator.py:329] - Response preview: [
+{
+  "question": "कंप्यूटर शब्दावली में RAM का पूर्ण रूप क्या है?",
+  "options": ["(a) Random Access Memory", "(b) Read Access Memory", "(c) Read Alternative Memory", "(d) Random Alternative Memory"]...
+2025-10-03 05:27:30,083 - root - INFO - [parallel_hindi_translator.py:330] - Claude API translation completed successfully
+2025-10-03 05:27:30,084 - root - INFO - [parallel_hindi_translator.py:378] - Extracting JSON from response content length: 2984 characters
+2025-10-03 05:27:30,084 - root - INFO - [parallel_hindi_translator.py:379] - Content preview: [
+{
+  "question": "कंप्यूटर शब्दावली में RAM का पूर्ण रूप क्या है?",
+  "options": ["(a) Random Access Memory", "(b) Read Access Memory", "(c) Read Alternative Memory", "(d) Random Alternative Memory"],
+  "answer": "उत्तर(a) : RAM का पूर्ण रूप Random Access Memory है",
+  "explanation": "RAM (Random Access Memory) एक प्रकार की कंप्यूटर मेमोरी है जिसे किसी भी क्रम में पढ़ा और बदला जा सकता है, जो आमतौर पर कार्यशील डेटा और मशीन कोड को स्टोर करने के लिए उपयोग की जाती है। यह अस्थायी मेमोरी का एक रूप है...
+2025-10-03 05:27:30,084 - root - INFO - [parallel_hindi_translator.py:388] - JSON array indices: start=0, end=2858
+2025-10-03 05:27:30,110 - root - INFO - [parallel_hindi_translator.py:559] - Stored 2 Hindi records in delhi_police_constable_questions_hindi
+2025-10-03 05:27:30,111 - __main__ - INFO - [parallel_hindi_translator.py:677] - Batch delhi_police_constable_questions_1759469230 completed: 2 translated, 2 stored
+2025-10-03 05:27:31,261 - root - INFO - [parallel_hindi_translator.py:514] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-03 05:27:31,261 - __main__ - INFO - [parallel_hindi_translator.py:661] - Processing batch delhi_police_constable_questions_1759469251 with 10 records
+2025-10-03 05:27:31,271 - root - INFO - [parallel_hindi_translator.py:309] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:28:23,874 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:28:23,876 - root - INFO - [parallel_hindi_translator.py:322] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:28:23,876 - root - INFO - [parallel_hindi_translator.py:323] - Claude response content type: <class 'list'>
+2025-10-03 05:28:23,876 - root - INFO - [parallel_hindi_translator.py:324] - Claude response content length: 1
+2025-10-03 05:28:23,876 - root - INFO - [parallel_hindi_translator.py:328] - Response text length: 7939 characters
+2025-10-03 05:28:23,877 - root - INFO - [parallel_hindi_translator.py:329] - Response preview: [
+{
+"question": "भारत के वर्तमान मुख्य न्यायाधीश (2024 के अनुसार) कौन हैं?",
+"options": ["(a) न्यायमूर्ति एन.वी. रमना", "(b) न्यायमूर्ति डी.वाई. चंद्रचूड़", "(c) न्यायमूर्ति यू.यू. ललित", "(d) न्यायमू...
+2025-10-03 05:28:23,877 - root - INFO - [parallel_hindi_translator.py:330] - Claude API translation completed successfully
+2025-10-03 05:28:23,877 - root - INFO - [parallel_hindi_translator.py:378] - Extracting JSON from response content length: 7939 characters
+2025-10-03 05:28:23,877 - root - INFO - [parallel_hindi_translator.py:379] - Content preview: [
+{
+"question": "भारत के वर्तमान मुख्य न्यायाधीश (2024 के अनुसार) कौन हैं?",
+"options": ["(a) न्यायमूर्ति एन.वी. रमना", "(b) न्यायमूर्ति डी.वाई. चंद्रचूड़", "(c) न्यायमूर्ति यू.यू. ललित", "(d) न्यायमूर्ति एस.ए. बोबडे"],
+"answer": "उत्तर(b) : न्यायमूर्ति डी.वाई. चंद्रचूड़ वर्तमान में भारत के मुख्य न्यायाधीश हैं।",
+"explanation": "न्यायमूर्ति डी.वाई. चंद्रचूड़ ने 9 नवंबर, 2022 को भारत के 50वें मुख्य न्यायाधीश के रूप में शपथ ली। वे 10 नवंबर, 2024 तक सीजेआई के रूप में कार्य करेंगे। वे अपने प्रगतिशील...
+2025-10-03 05:28:23,878 - root - INFO - [parallel_hindi_translator.py:388] - JSON array indices: start=0, end=7761
+2025-10-03 05:28:23,878 - root - ERROR - [parallel_hindi_translator.py:420] - Failed to parse JSON response: Expecting ',' delimiter: line 88 column 64 (char 7761)
+2025-10-03 05:28:23,878 - root - ERROR - [parallel_hindi_translator.py:421] - Response content: [
+{
+"question": "भारत के वर्तमान मुख्य न्यायाधीश (2024 के अनुसार) कौन हैं?",
+"options": ["(a) न्यायमूर्ति एन.वी. रमना", "(b) न्यायमूर्ति डी.वाई. चंद्रचूड़", "(c) न्यायमूर्ति यू.यू. ललित", "(d) न्यायमूर्ति एस.ए. बोबडे"],
+"answer": "उत्तर(b) : न्यायमूर्ति डी.वाई. चंद्रचूड़ वर्तमान में भारत के मुख्य न्यायाधीश हैं।",
+"explanation": "न्यायमूर्ति डी.वाई. चंद्रचूड़ ने 9 नवंबर, 2022 को भारत के 50वें मुख्य न्यायाधीश के रूप में शपथ ली। वे 10 नवंबर, 2024 तक सीजेआई के रूप में कार्य करेंगे। वे अपने प्रगतिशील निर्णयों के लिए जाने जाते हैं और पूर्व सीजेआई वाई.वी. चंद्रचूड़ के पुत्र हैं।",
+"grade": "Clerical Tier I",
+"exam_name": "Delhi Police Constable",
+"exam_category": "सामान्य ज्ञान",
+"exam_sub_category": "भारतीय न्यायपालिका",
+"svg_code": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='100' y='50' width='200' height='200' fill='#E6F2FF' stroke='#003366' stroke-width='2'/><path d='M200,80 L150,150 L250,150 Z' fill='none' stroke='#003366' stroke-width='2'/><rect x='170' y='15...
+2025-10-03 05:28:23,879 - __main__ - WARNING - [parallel_hindi_translator.py:688] - No translations returned for batch delhi_police_constable_questions_1759469251
+2025-10-03 05:28:25,007 - root - INFO - [parallel_hindi_translator.py:514] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-03 05:28:25,007 - __main__ - INFO - [parallel_hindi_translator.py:661] - Processing batch delhi_police_constable_questions_1759469305 with 10 records
+2025-10-03 05:28:25,018 - root - INFO - [parallel_hindi_translator.py:309] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:29:01,899 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:29:01,944 - root - INFO - [parallel_hindi_translator.py:322] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:29:01,944 - root - INFO - [parallel_hindi_translator.py:323] - Claude response content type: <class 'list'>
+2025-10-03 05:29:01,944 - root - INFO - [parallel_hindi_translator.py:324] - Claude response content length: 1
+2025-10-03 05:29:01,944 - root - INFO - [parallel_hindi_translator.py:328] - Response text length: 5434 characters
+2025-10-03 05:29:01,945 - root - INFO - [parallel_hindi_translator.py:329] - Response preview: [
+{
+  "question": "निम्नलिखित में से कौन सी नदी अमरकंटक पठार से निकलती है?",
+  "options": ["(a) नर्मदा", "(b) गोदावरी", "(c) कृष्णा", "(d) कावेरी"],
+  "answer": "उत्तर(a) : नर्मदा नदी अमरकंटक पठार से ...
+2025-10-03 05:29:01,945 - root - INFO - [parallel_hindi_translator.py:330] - Claude API translation completed successfully
+2025-10-03 05:29:01,945 - root - INFO - [parallel_hindi_translator.py:378] - Extracting JSON from response content length: 5434 characters
+2025-10-03 05:29:01,945 - root - INFO - [parallel_hindi_translator.py:379] - Content preview: [
+{
+  "question": "निम्नलिखित में से कौन सी नदी अमरकंटक पठार से निकलती है?",
+  "options": ["(a) नर्मदा", "(b) गोदावरी", "(c) कृष्णा", "(d) कावेरी"],
+  "answer": "उत्तर(a) : नर्मदा नदी अमरकंटक पठार से निकलती है",
+  "explanation": "नर्मदा नदी मध्य प्रदेश के अमरकंटक पठार से निकलती है। यह प्रायद्वीपीय भारत की प्रमुख पश्चिम की ओर बहने वाली नदियों में से एक है और इसे 'मध्य प्रदेश और गुजरात की जीवन रेखा' भी कहा जाता है।",
+  "grade": "Clerical Tier I",
+  "exam_name": "Delhi Police Constable",
+  "exam_ca...
+2025-10-03 05:29:01,945 - root - INFO - [parallel_hindi_translator.py:388] - JSON array indices: start=0, end=5434
+2025-10-03 05:29:01,945 - root - ERROR - [parallel_hindi_translator.py:420] - Failed to parse JSON response: Expecting ',' delimiter: line 44 column 1 (char 3895)
+2025-10-03 05:29:01,945 - root - ERROR - [parallel_hindi_translator.py:421] - Response content: [
+{
+  "question": "निम्नलिखित में से कौन सी नदी अमरकंटक पठार से निकलती है?",
+  "options": ["(a) नर्मदा", "(b) गोदावरी", "(c) कृष्णा", "(d) कावेरी"],
+  "answer": "उत्तर(a) : नर्मदा नदी अमरकंटक पठार से निकलती है",
+  "explanation": "नर्मदा नदी मध्य प्रदेश के अमरकंटक पठार से निकलती है। यह प्रायद्वीपीय भारत की प्रमुख पश्चिम की ओर बहने वाली नदियों में से एक है और इसे 'मध्य प्रदेश और गुजरात की जीवन रेखा' भी कहा जाता है।",
+  "grade": "Clerical Tier I",
+  "exam_name": "Delhi Police Constable",
+  "exam_category": "सामान्य ज्ञान",
+  "exam_sub_category": "भारत का भूगोल",
+  "source_id": "68d7bbebca491c6f9d8e8ee2",
+  "svg_code": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='50' y='50' width='300' height='200' fill='#E6F2FF' stroke='#003366' stroke-width='2'/><path d='M100,150 Q200,100 300,150' fill='none' stroke='#0066CC' stroke-width='2'/><text x='200' y='80' font-family='Arial' font-size='14' text-anchor='middle'>नदी प्रवाह</text><circle cx='100' cy='150' r='5' fill='#CC0...
+2025-10-03 05:29:01,945 - __main__ - WARNING - [parallel_hindi_translator.py:688] - No translations returned for batch delhi_police_constable_questions_1759469305
+2025-10-03 05:29:03,072 - root - INFO - [parallel_hindi_translator.py:514] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-03 05:29:03,072 - __main__ - INFO - [parallel_hindi_translator.py:661] - Processing batch delhi_police_constable_questions_1759469343 with 10 records
+2025-10-03 05:29:03,082 - root - INFO - [parallel_hindi_translator.py:309] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:29:24,371 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:29:24,400 - root - INFO - [parallel_hindi_translator.py:322] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:29:24,401 - root - INFO - [parallel_hindi_translator.py:323] - Claude response content type: <class 'list'>
+2025-10-03 05:29:24,401 - root - INFO - [parallel_hindi_translator.py:324] - Claude response content length: 1
+2025-10-03 05:29:24,401 - root - INFO - [parallel_hindi_translator.py:328] - Response text length: 3102 characters
+2025-10-03 05:29:24,401 - root - INFO - [parallel_hindi_translator.py:329] - Response preview: [
+{
+"question": "40 छात्रों की एक पंक्ति में, यदि रोहित बाएं से 11वें स्थान पर है, तो दाएं छोर से उसका स्थान क्या होगा?",
+"options": ["(a) 29th", "(b) 30th", "(c) 31st", "(d) 28th"],
+"answer": "उत्तर(...
+2025-10-03 05:29:24,401 - root - INFO - [parallel_hindi_translator.py:330] - Claude API translation completed successfully
+2025-10-03 05:29:24,401 - root - INFO - [parallel_hindi_translator.py:378] - Extracting JSON from response content length: 3102 characters
+2025-10-03 05:29:24,401 - root - INFO - [parallel_hindi_translator.py:379] - Content preview: [
+{
+"question": "40 छात्रों की एक पंक्ति में, यदि रोहित बाएं से 11वें स्थान पर है, तो दाएं छोर से उसका स्थान क्या होगा?",
+"options": ["(a) 29th", "(b) 30th", "(c) 31st", "(d) 28th"],
+"answer": "उत्तर(b) : दाएं छोर से उसका स्थान 30th है",
+"explanation": "छात्रों की कुल संख्या = 40, बाएं से स्थान = 11। इसलिए, दाएं से स्थान = कुल छात्र - बाएं से स्थान + 1 = 40 - 11 + 1 = 30",
+"grade": "Clerical Tier I",
+"exam_name": "Delhi Police Constable",
+"exam_category": "तार्किक क्षमता",
+"exam_sub_category": "...
+2025-10-03 05:29:24,402 - root - INFO - [parallel_hindi_translator.py:388] - JSON array indices: start=0, end=2943
+2025-10-03 05:29:24,427 - root - INFO - [parallel_hindi_translator.py:559] - Stored 3 Hindi records in delhi_police_constable_questions_hindi
+2025-10-03 05:29:24,427 - __main__ - INFO - [parallel_hindi_translator.py:677] - Batch delhi_police_constable_questions_1759469343 completed: 3 translated, 3 stored
+2025-10-03 05:29:25,555 - root - INFO - [parallel_hindi_translator.py:514] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-03 05:29:25,556 - __main__ - INFO - [parallel_hindi_translator.py:661] - Processing batch delhi_police_constable_questions_1759469365 with 10 records
+2025-10-03 05:29:25,567 - root - INFO - [parallel_hindi_translator.py:309] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:29:47,962 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:29:47,964 - root - INFO - [parallel_hindi_translator.py:322] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:29:47,964 - root - INFO - [parallel_hindi_translator.py:323] - Claude response content type: <class 'list'>
+2025-10-03 05:29:47,965 - root - INFO - [parallel_hindi_translator.py:324] - Claude response content length: 1
+2025-10-03 05:29:47,965 - root - INFO - [parallel_hindi_translator.py:328] - Response text length: 2973 characters
+2025-10-03 05:29:47,965 - root - INFO - [parallel_hindi_translator.py:329] - Response preview: [
+{
+"source_id": "68d7bcf7ca491c6f9d8e8f10",
+"question": "दिल्ली पुलिस के वर्तमान महानिदेशक (2024 के अनुसार) कौन हैं?",
+"options": ["(a) राकेश अस्थाना", "(b) संजय अरोड़ा", "(c) एस एन श्रीवास्तव", "(d)...
+2025-10-03 05:29:47,965 - root - INFO - [parallel_hindi_translator.py:330] - Claude API translation completed successfully
+2025-10-03 05:29:47,965 - root - INFO - [parallel_hindi_translator.py:378] - Extracting JSON from response content length: 2973 characters
+2025-10-03 05:29:47,966 - root - INFO - [parallel_hindi_translator.py:379] - Content preview: [
+{
+"source_id": "68d7bcf7ca491c6f9d8e8f10",
+"question": "दिल्ली पुलिस के वर्तमान महानिदेशक (2024 के अनुसार) कौन हैं?",
+"options": ["(a) राकेश अस्थाना", "(b) संजय अरोड़ा", "(c) एस एन श्रीवास्तव", "(d) अमूल्य पटनायक"],
+"answer": "उत्तर(b) : संजय अरोड़ा वर्तमान दिल्ली पुलिस महानिदेशक हैं, जिन्होंने 2022 में कार्यभार संभाला।",
+"explanation": "संजय अरोड़ा, 1988 बैच के तमिलनाडु कैडर के IPS अधिकारी, ने 2022 में दिल्ली पुलिस आयुक्त का पदभार संभाला। वे राकेश अस्थाना की सेवानिवृत्ति के बाद उनके उत्तराधिक...
+2025-10-03 05:29:47,966 - root - INFO - [parallel_hindi_translator.py:388] - JSON array indices: start=0, end=2973
+2025-10-03 05:29:47,991 - root - INFO - [parallel_hindi_translator.py:559] - Stored 3 Hindi records in delhi_police_constable_questions_hindi
+2025-10-03 05:29:47,991 - __main__ - INFO - [parallel_hindi_translator.py:677] - Batch delhi_police_constable_questions_1759469365 completed: 3 translated, 3 stored
+2025-10-03 05:29:49,155 - root - INFO - [parallel_hindi_translator.py:514] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-03 05:29:49,156 - __main__ - INFO - [parallel_hindi_translator.py:661] - Processing batch delhi_police_constable_questions_1759469389 with 10 records
+2025-10-03 05:29:49,166 - root - INFO - [parallel_hindi_translator.py:309] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:30:32,861 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:30:32,869 - root - INFO - [parallel_hindi_translator.py:322] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:30:32,869 - root - INFO - [parallel_hindi_translator.py:323] - Claude response content type: <class 'list'>
+2025-10-03 05:30:32,869 - root - INFO - [parallel_hindi_translator.py:324] - Claude response content length: 1
+2025-10-03 05:30:32,870 - root - INFO - [parallel_hindi_translator.py:328] - Response text length: 6384 characters
+2025-10-03 05:30:32,870 - root - INFO - [parallel_hindi_translator.py:329] - Response preview: [
+{
+"source_id": "68d7cacb7888c91c12bd1637",
+"question": "निम्नलिखित में से कौन सा शहर भारत का 'गुलाबी शहर' कहलाता है?",
+"options": ["(a) जयपुर", "(b) जोधपुर", "(c) उदयपुर", "(d) बीकानेर"],
+"answer": ...
+2025-10-03 05:30:32,870 - root - INFO - [parallel_hindi_translator.py:330] - Claude API translation completed successfully
+2025-10-03 05:30:32,870 - root - INFO - [parallel_hindi_translator.py:378] - Extracting JSON from response content length: 6384 characters
+2025-10-03 05:30:32,871 - root - INFO - [parallel_hindi_translator.py:379] - Content preview: [
+{
+"source_id": "68d7cacb7888c91c12bd1637",
+"question": "निम्नलिखित में से कौन सा शहर भारत का 'गुलाबी शहर' कहलाता है?",
+"options": ["(a) जयपुर", "(b) जोधपुर", "(c) उदयपुर", "(d) बीकानेर"],
+"answer": "उत्तर(a) : जयपुर को अपनी इमारतों, विशेष रूप से पुराने शहर क्षेत्र में विशिष्ट गुलाबी रंग के कारण गुलाबी शहर के रूप में जाना जाता है।",
+"explanation": "जयपुर को यह उपनाम 1876 में मिला जब प्रिंस अल्बर्ट, महारानी विक्टोरिया के पति के स्वागत के लिए शहर को गुलाबी रंग से रंगा गया था। राजस्थानी संस्कृति म...
+2025-10-03 05:30:32,871 - root - INFO - [parallel_hindi_translator.py:388] - JSON array indices: start=0, end=6275
+2025-10-03 05:30:32,871 - root - ERROR - [parallel_hindi_translator.py:420] - Failed to parse JSON response: Extra data: line 74 column 1 (char 6229)
+2025-10-03 05:30:32,871 - root - ERROR - [parallel_hindi_translator.py:421] - Response content: [
+{
+"source_id": "68d7cacb7888c91c12bd1637",
+"question": "निम्नलिखित में से कौन सा शहर भारत का 'गुलाबी शहर' कहलाता है?",
+"options": ["(a) जयपुर", "(b) जोधपुर", "(c) उदयपुर", "(d) बीकानेर"],
+"answer": "उत्तर(a) : जयपुर को अपनी इमारतों, विशेष रूप से पुराने शहर क्षेत्र में विशिष्ट गुलाबी रंग के कारण गुलाबी शहर के रूप में जाना जाता है।",
+"explanation": "जयपुर को यह उपनाम 1876 में मिला जब प्रिंस अल्बर्ट, महारानी विक्टोरिया के पति के स्वागत के लिए शहर को गुलाबी रंग से रंगा गया था। राजस्थानी संस्कृति में गुलाबी रंग आतिथ्य का प्रतीक माना जाता है। तब से यह परंपरा बनी हुई है, और स्थानीय कानूनों के अनुसार पुराने शहर की सभी इमारतों को इस विशिष्ट रंग में रंगा जाना आवश्यक है।",
+"grade": "Clerical Tier I",
+"exam_name": "Delhi Police Constable",
+"exam_category": "सामान्य ज्ञान",
+"exam_sub_category": "भारतीय संस्कृति और विरासत",
+"svg_code": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='50' y='50' width='300' height='200' fill='#FFC0CB' stroke='#003366' stroke-width='2'/><path ...
+2025-10-03 05:30:32,872 - __main__ - WARNING - [parallel_hindi_translator.py:688] - No translations returned for batch delhi_police_constable_questions_1759469389
+2025-10-03 05:30:34,105 - root - INFO - [parallel_hindi_translator.py:514] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-03 05:30:34,105 - __main__ - INFO - [parallel_hindi_translator.py:661] - Processing batch delhi_police_constable_questions_1759469434 with 10 records
+2025-10-03 05:30:34,114 - root - INFO - [parallel_hindi_translator.py:309] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:31:25,485 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:31:25,487 - root - INFO - [parallel_hindi_translator.py:322] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:31:25,487 - root - INFO - [parallel_hindi_translator.py:323] - Claude response content type: <class 'list'>
+2025-10-03 05:31:25,488 - root - INFO - [parallel_hindi_translator.py:324] - Claude response content length: 1
+2025-10-03 05:31:25,488 - root - INFO - [parallel_hindi_translator.py:328] - Response text length: 7798 characters
+2025-10-03 05:31:25,488 - root - INFO - [parallel_hindi_translator.py:329] - Response preview: [
+{
+  "question": "गणना करें: 15% of 480 + 25% of 360 = ?",
+  "options": ["(a) 162", "(b) 172", "(c) 182", "(d) 192"],
+  "answer": "उत्तर(a) : 15% of 480 + 25% of 360 = 72 + 90 = 162",
+  "explanation"...
+2025-10-03 05:31:25,488 - root - INFO - [parallel_hindi_translator.py:330] - Claude API translation completed successfully
+2025-10-03 05:31:25,488 - root - INFO - [parallel_hindi_translator.py:378] - Extracting JSON from response content length: 7798 characters
+2025-10-03 05:31:25,489 - root - INFO - [parallel_hindi_translator.py:379] - Content preview: [
+{
+  "question": "गणना करें: 15% of 480 + 25% of 360 = ?",
+  "options": ["(a) 162", "(b) 172", "(c) 182", "(d) 192"],
+  "answer": "उत्तर(a) : 15% of 480 + 25% of 360 = 72 + 90 = 162",
+  "explanation": "चरण 1: 15% of 480 = (15/100) × 480 = 72\nचरण 2: 25% of 360 = (25/100) × 360 = 90\nचरण 3: 72 + 90 = 162",
+  "grade": "Clerical Tier I",
+  "exam_name": "Delhi Police Constable",
+  "exam_category": "परिमाणात्मक अभिरुचि",
+  "exam_sub_category": "प्रतिशत",
+  "source_id": "68d7cb007888c91c12bd1644",
+  ...
+2025-10-03 05:31:25,489 - root - INFO - [parallel_hindi_translator.py:388] - JSON array indices: start=0, end=7110
+2025-10-03 05:31:25,489 - root - ERROR - [parallel_hindi_translator.py:420] - Failed to parse JSON response: Expecting ',' delimiter: line 88 column 128 (char 7110)
+2025-10-03 05:31:25,489 - root - ERROR - [parallel_hindi_translator.py:421] - Response content: [
+{
+  "question": "गणना करें: 15% of 480 + 25% of 360 = ?",
+  "options": ["(a) 162", "(b) 172", "(c) 182", "(d) 192"],
+  "answer": "उत्तर(a) : 15% of 480 + 25% of 360 = 72 + 90 = 162",
+  "explanation": "चरण 1: 15% of 480 = (15/100) × 480 = 72\nचरण 2: 25% of 360 = (25/100) × 360 = 90\nचरण 3: 72 + 90 = 162",
+  "grade": "Clerical Tier I",
+  "exam_name": "Delhi Police Constable",
+  "exam_category": "परिमाणात्मक अभिरुचि",
+  "exam_sub_category": "प्रतिशत",
+  "source_id": "68d7cb007888c91c12bd1644",
+  "svg_code": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='50' y='50' width='300' height='200' fill='#E6F2FF' stroke='#003366' stroke-width='2'/><text x='200' y='100' font-family='Arial' font-size='14' fill='#333333' text-anchor='middle'>प्रतिशत गणना</text><line x1='100' y1='150' x2='300' y2='150' stroke='#0066CC' stroke-width='2'/><text x='150' y='140' font-family='Arial' font-size='12' fill='#333333'>15% of 480</text><text x='250' y='140' font-family='Arial' font-size=...
+2025-10-03 05:31:25,490 - __main__ - WARNING - [parallel_hindi_translator.py:688] - No translations returned for batch delhi_police_constable_questions_1759469434
+2025-10-03 05:31:26,676 - root - INFO - [parallel_hindi_translator.py:514] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-03 05:31:26,677 - __main__ - INFO - [parallel_hindi_translator.py:661] - Processing batch delhi_police_constable_questions_1759469486 with 10 records
+2025-10-03 05:31:26,686 - root - INFO - [parallel_hindi_translator.py:309] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:31:48,621 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:31:48,644 - root - INFO - [parallel_hindi_translator.py:322] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:31:48,645 - root - INFO - [parallel_hindi_translator.py:323] - Claude response content type: <class 'list'>
+2025-10-03 05:31:48,645 - root - INFO - [parallel_hindi_translator.py:324] - Claude response content length: 1
+2025-10-03 05:31:48,645 - root - INFO - [parallel_hindi_translator.py:328] - Response text length: 3221 characters
+2025-10-03 05:31:48,645 - root - INFO - [parallel_hindi_translator.py:329] - Response preview: [
+{
+"source_id": "68d7cb357888c91c12bd1650",
+"question": "यदि ROSE = 1234 और SOIL = 2356, तो LIES = ?",
+"options": ["(a) 6542", "(b) 6534", "(c) 6532", "(d) 6524"],
+"answer": "उत्तर(b) : दिए गए कोड पै...
+2025-10-03 05:31:48,645 - root - INFO - [parallel_hindi_translator.py:330] - Claude API translation completed successfully
+2025-10-03 05:31:48,646 - root - INFO - [parallel_hindi_translator.py:378] - Extracting JSON from response content length: 3221 characters
+2025-10-03 05:31:48,646 - root - INFO - [parallel_hindi_translator.py:379] - Content preview: [
+{
+"source_id": "68d7cb357888c91c12bd1650",
+"question": "यदि ROSE = 1234 और SOIL = 2356, तो LIES = ?",
+"options": ["(a) 6542", "(b) 6534", "(c) 6532", "(d) 6524"],
+"answer": "उत्तर(b) : दिए गए कोड पैटर्न का उपयोग करते हुए, L=6, I=5, E=3, S=4, इसलिए LIES = 6534",
+"explanation": "दिए गए कोड से: S=2, O=3, I=5, L=6, R=1, E=3. इन मानों का उपयोग करते हुए, LIES को 6534 के रूप में कोड किया जाएगा।",
+"grade": "Clerical Tier I",
+"exam_name": "Delhi Police Constable",
+"exam_category": "तार्किक क्षमता",
+"ex...
+2025-10-03 05:31:48,647 - root - INFO - [parallel_hindi_translator.py:388] - JSON array indices: start=0, end=3116
+2025-10-03 05:31:48,671 - root - INFO - [parallel_hindi_translator.py:559] - Stored 3 Hindi records in delhi_police_constable_questions_hindi
+2025-10-03 05:31:48,671 - __main__ - INFO - [parallel_hindi_translator.py:677] - Batch delhi_police_constable_questions_1759469486 completed: 3 translated, 3 stored
+2025-10-03 05:31:49,825 - root - INFO - [parallel_hindi_translator.py:514] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-03 05:31:49,825 - __main__ - INFO - [parallel_hindi_translator.py:661] - Processing batch delhi_police_constable_questions_1759469509 with 10 records
+2025-10-03 05:31:49,834 - root - INFO - [parallel_hindi_translator.py:309] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:32:25,986 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:32:26,038 - root - INFO - [parallel_hindi_translator.py:322] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:32:26,038 - root - INFO - [parallel_hindi_translator.py:323] - Claude response content type: <class 'list'>
+2025-10-03 05:32:26,038 - root - INFO - [parallel_hindi_translator.py:324] - Claude response content length: 1
+2025-10-03 05:32:26,038 - root - INFO - [parallel_hindi_translator.py:328] - Response text length: 5066 characters
+2025-10-03 05:32:26,038 - root - INFO - [parallel_hindi_translator.py:329] - Response preview: [
+{
+  "question": "निम्नलिखित में से कौन सा इनपुट डिवाइस बायोमेट्रिक प्रमाणीकरण के लिए प्रयोग किया जाता है?",
+  "options": ["(a) स्कैनर", "(b) फिंगरप्रिंट रीडर", "(c) वेबकैम", "(d) माइक्रोफोन"],
+  "an...
+2025-10-03 05:32:26,038 - root - INFO - [parallel_hindi_translator.py:330] - Claude API translation completed successfully
+2025-10-03 05:32:26,038 - root - INFO - [parallel_hindi_translator.py:378] - Extracting JSON from response content length: 5066 characters
+2025-10-03 05:32:26,039 - root - INFO - [parallel_hindi_translator.py:379] - Content preview: [
+{
+  "question": "निम्नलिखित में से कौन सा इनपुट डिवाइस बायोमेट्रिक प्रमाणीकरण के लिए प्रयोग किया जाता है?",
+  "options": ["(a) स्कैनर", "(b) फिंगरप्रिंट रीडर", "(c) वेबकैम", "(d) माइक्रोफोन"],
+  "answer": "उत्तर(b) : फिंगरप्रिंट रीडर विशेष रूप से फिंगरप्रिंट को स्कैन और सत्यापित करके बायोमेट्रिक प्रमाणीकरण के लिए डिज़ाइन किया गया है।",
+  "explanation": "फिंगरप्रिंट रीडर एक बायोमेट्रिक सुरक्षा उपकरण है जो फिंगरप्रिंट की डिजिटल छवियों को कैप्चर करता है। इसका उपयोग कानून प्रवर्तन, सुरक्षा प्रणालि...
+2025-10-03 05:32:26,039 - root - INFO - [parallel_hindi_translator.py:388] - JSON array indices: start=0, end=5066
+2025-10-03 05:32:26,039 - root - ERROR - [parallel_hindi_translator.py:420] - Failed to parse JSON response: Expecting ',' delimiter: line 44 column 1 (char 3566)
+2025-10-03 05:32:26,039 - root - ERROR - [parallel_hindi_translator.py:421] - Response content: [
+{
+  "question": "निम्नलिखित में से कौन सा इनपुट डिवाइस बायोमेट्रिक प्रमाणीकरण के लिए प्रयोग किया जाता है?",
+  "options": ["(a) स्कैनर", "(b) फिंगरप्रिंट रीडर", "(c) वेबकैम", "(d) माइक्रोफोन"],
+  "answer": "उत्तर(b) : फिंगरप्रिंट रीडर विशेष रूप से फिंगरप्रिंट को स्कैन और सत्यापित करके बायोमेट्रिक प्रमाणीकरण के लिए डिज़ाइन किया गया है।",
+  "explanation": "फिंगरप्रिंट रीडर एक बायोमेट्रिक सुरक्षा उपकरण है जो फिंगरप्रिंट की डिजिटल छवियों को कैप्चर करता है। इसका उपयोग कानून प्रवर्तन, सुरक्षा प्रणालियों और उपयोगकर्ता प्रमाणीकरण के लिए मोबाइल उपकरणों में व्यापक रूप से किया जाता है। जबकि स्कैनर, वेबकैम और माइक्रोफोन विभिन्न उद्देश्यों के लिए उपयोग किए जा सकते हैं, फिंगरप्रिंट रीडर विशेष रूप से बायोमेट्रिक प्रमाणीकरण के लिए डिज़ाइन किया गया है।",
+  "grade": "Clerical Tier I",
+  "exam_name": "Delhi Police Constable",
+  "exam_category": "कंप्यूटर जागरूकता",
+  "exam_sub_category": "कंप्यूटर हार्डवेयर",
+  "source_id": "68d7cb987888c91c12bd1662",
+  "svg_code": "<svg viewBox='0 0 400 300' xmlns='htt...
+2025-10-03 05:32:26,040 - __main__ - WARNING - [parallel_hindi_translator.py:688] - No translations returned for batch delhi_police_constable_questions_1759469509
+2025-10-03 05:32:27,228 - root - INFO - [parallel_hindi_translator.py:514] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-03 05:32:27,229 - __main__ - INFO - [parallel_hindi_translator.py:661] - Processing batch delhi_police_constable_questions_1759469547 with 10 records
+2025-10-03 05:32:27,235 - root - INFO - [parallel_hindi_translator.py:309] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:33:19,254 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:33:19,286 - root - INFO - [parallel_hindi_translator.py:322] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:33:19,287 - root - INFO - [parallel_hindi_translator.py:323] - Claude response content type: <class 'list'>
+2025-10-03 05:33:19,287 - root - INFO - [parallel_hindi_translator.py:324] - Claude response content length: 1
+2025-10-03 05:33:19,287 - root - INFO - [parallel_hindi_translator.py:328] - Response text length: 7616 characters
+2025-10-03 05:33:19,287 - root - INFO - [parallel_hindi_translator.py:329] - Response preview: [
+{
+"question": "400 का कितना प्रतिशत 100 है?",
+"options": ["(a) 20%", "(b) 25%", "(c) 30%", "(d) 35%"],
+"answer": "उत्तर(b) : 100, 400 का 25% है क्योंकि (100/400) × 100 = 25",
+"explanation": "किसी सं...
+2025-10-03 05:33:19,288 - root - INFO - [parallel_hindi_translator.py:330] - Claude API translation completed successfully
+2025-10-03 05:33:19,288 - root - INFO - [parallel_hindi_translator.py:378] - Extracting JSON from response content length: 7616 characters
+2025-10-03 05:33:19,288 - root - INFO - [parallel_hindi_translator.py:379] - Content preview: [
+{
+"question": "400 का कितना प्रतिशत 100 है?",
+"options": ["(a) 20%", "(b) 25%", "(c) 30%", "(d) 35%"],
+"answer": "उत्तर(b) : 100, 400 का 25% है क्योंकि (100/400) × 100 = 25",
+"explanation": "किसी संख्या का दूसरी संख्या का कितना प्रतिशत है यह जानने के लिए: (पहली संख्या/दूसरी संख्या) × 100। यहाँ, (100/400) × 100 = 0.25 × 100 = 25%",
+"grade": "Clerical Tier I",
+"exam_name": "Delhi Police Constable",
+"exam_category": "परिमाणात्मक अभिरुचि",
+"exam_sub_category": "प्रतिशत",
+"svg_code": "<svg viewBox=...
+2025-10-03 05:33:19,288 - root - INFO - [parallel_hindi_translator.py:388] - JSON array indices: start=0, end=6944
+2025-10-03 05:33:19,288 - root - ERROR - [parallel_hindi_translator.py:420] - Failed to parse JSON response: Expecting ',' delimiter: line 88 column 76 (char 6944)
+2025-10-03 05:33:19,288 - root - ERROR - [parallel_hindi_translator.py:421] - Response content: [
+{
+"question": "400 का कितना प्रतिशत 100 है?",
+"options": ["(a) 20%", "(b) 25%", "(c) 30%", "(d) 35%"],
+"answer": "उत्तर(b) : 100, 400 का 25% है क्योंकि (100/400) × 100 = 25",
+"explanation": "किसी संख्या का दूसरी संख्या का कितना प्रतिशत है यह जानने के लिए: (पहली संख्या/दूसरी संख्या) × 100। यहाँ, (100/400) × 100 = 0.25 × 100 = 25%",
+"grade": "Clerical Tier I",
+"exam_name": "Delhi Police Constable",
+"exam_category": "परिमाणात्मक अभिरुचि",
+"exam_sub_category": "प्रतिशत",
+"svg_code": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='50' y='50' width='300' height='200' fill='#E6F2FF' stroke='#003366' stroke-width='2'/><circle cx='200' cy='150' r='50' fill='none' stroke='#0066CC' stroke-width='2'/><text x='200' y='250' font-family='Arial' text-anchor='middle' font-size='14'>प्रतिशत प्रदर्शन</text></svg>",
+"svg_explanation": "",
+"options_svg": null,
+"source_id": "68d7cbc27888c91c12bd166d"
+},
+{
+"question": "किस भारतीय राज्य ने हाल ही में 'ग्लोबल मैरीटाइम इंडिया समिट 2023...
+2025-10-03 05:33:19,289 - __main__ - WARNING - [parallel_hindi_translator.py:688] - No translations returned for batch delhi_police_constable_questions_1759469547
+2025-10-03 05:33:20,458 - root - INFO - [parallel_hindi_translator.py:514] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-03 05:33:20,458 - __main__ - INFO - [parallel_hindi_translator.py:661] - Processing batch delhi_police_constable_questions_1759469600 with 10 records
+2025-10-03 05:33:20,468 - root - INFO - [parallel_hindi_translator.py:309] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:33:42,738 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:33:42,740 - root - INFO - [parallel_hindi_translator.py:322] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:33:42,740 - root - INFO - [parallel_hindi_translator.py:323] - Claude response content type: <class 'list'>
+2025-10-03 05:33:42,741 - root - INFO - [parallel_hindi_translator.py:324] - Claude response content length: 1
+2025-10-03 05:33:42,741 - root - INFO - [parallel_hindi_translator.py:328] - Response text length: 3098 characters
+2025-10-03 05:33:42,741 - root - INFO - [parallel_hindi_translator.py:329] - Response preview: [
+{
+  "question": "यदि एक निश्चित कूट भाषा में 'POLICE' को 'QNMJDF' लिखा जाता है, तो 'DELHI' को उस कूट में कैसे लिखा जाएगा?",
+  "options": ["(a) EFMIJ", "(b) CDKGH", "(c) EFMGH", "(d) EFMHI"],
+  "answ...
+2025-10-03 05:33:42,741 - root - INFO - [parallel_hindi_translator.py:330] - Claude API translation completed successfully
+2025-10-03 05:33:42,741 - root - INFO - [parallel_hindi_translator.py:378] - Extracting JSON from response content length: 3098 characters
+2025-10-03 05:33:42,742 - root - INFO - [parallel_hindi_translator.py:379] - Content preview: [
+{
+  "question": "यदि एक निश्चित कूट भाषा में 'POLICE' को 'QNMJDF' लिखा जाता है, तो 'DELHI' को उस कूट में कैसे लिखा जाएगा?",
+  "options": ["(a) EFMIJ", "(b) CDKGH", "(c) EFMGH", "(d) EFMHI"],
+  "answer": "उत्तर(d) : शब्द के प्रत्येक अक्षर को वर्णमाला में अगले अक्षर से बदल दिया जाता है। इस प्रकार, DELHI बन जाता है EFMHI।",
+  "explanation": "पैटर्न को देखें: P → Q (+1), O → N (-1), L → M (+1), I → J (+1), C → D (+1), E → F (+1)। DELHI के लिए इसी पैटर्न का अनुसरण करते हुए: D → E (+1), E → F (+1), ...
+2025-10-03 05:33:42,742 - root - INFO - [parallel_hindi_translator.py:388] - JSON array indices: start=0, end=3098
+2025-10-03 05:33:42,844 - root - INFO - [parallel_hindi_translator.py:559] - Stored 3 Hindi records in delhi_police_constable_questions_hindi
+2025-10-03 05:33:42,845 - __main__ - INFO - [parallel_hindi_translator.py:677] - Batch delhi_police_constable_questions_1759469600 completed: 3 translated, 3 stored
+2025-10-03 05:33:44,048 - root - INFO - [parallel_hindi_translator.py:514] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-03 05:33:44,048 - __main__ - INFO - [parallel_hindi_translator.py:661] - Processing batch delhi_police_constable_questions_1759469624 with 10 records
+2025-10-03 05:33:44,059 - root - INFO - [parallel_hindi_translator.py:309] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:34:36,088 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:34:36,160 - root - INFO - [parallel_hindi_translator.py:322] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:34:36,160 - root - INFO - [parallel_hindi_translator.py:323] - Claude response content type: <class 'list'>
+2025-10-03 05:34:36,160 - root - INFO - [parallel_hindi_translator.py:324] - Claude response content length: 1
+2025-10-03 05:34:36,161 - root - INFO - [parallel_hindi_translator.py:328] - Response text length: 7752 characters
+2025-10-03 05:34:36,161 - root - INFO - [parallel_hindi_translator.py:329] - Response preview: [
+{
+"question": "यदि एक निश्चित कोड में POLICE को QPMJDF लिखा जाता है, तो DELHI को उस कोड में कैसे लिखा जाएगा?",
+"options": ["(a) EFMIJ", "(b) CDKGH", "(c) EFMIJ", "(d) DELHI"],
+"answer": "उत्तर(a) : ...
+2025-10-03 05:34:36,161 - root - INFO - [parallel_hindi_translator.py:330] - Claude API translation completed successfully
+2025-10-03 05:34:36,161 - root - INFO - [parallel_hindi_translator.py:378] - Extracting JSON from response content length: 7752 characters
+2025-10-03 05:34:36,161 - root - INFO - [parallel_hindi_translator.py:379] - Content preview: [
+{
+"question": "यदि एक निश्चित कोड में POLICE को QPMJDF लिखा जाता है, तो DELHI को उस कोड में कैसे लिखा जाएगा?",
+"options": ["(a) EFMIJ", "(b) CDKGH", "(c) EFMIJ", "(d) DELHI"],
+"answer": "उत्तर(a) : प्रत्येक अक्षर को वर्णमाला में अगले अक्षर से बदला जाता है",
+"explanation": "इस कोड में, प्रत्येक अक्षर को वर्णमाला में अगले अक्षर से बदला जाता है। इसलिए:\nD → E\nE → F\nL → M\nH → I\nI → J\nअतः, DELHI बन जाता है EFMIJ",
+"grade": "Clerical Tier I",
+"exam_name": "Delhi Police Constable",
+"exam_categor...
+2025-10-03 05:34:36,162 - root - INFO - [parallel_hindi_translator.py:388] - JSON array indices: start=0, end=6932
+2025-10-03 05:34:36,162 - root - ERROR - [parallel_hindi_translator.py:420] - Failed to parse JSON response: Expecting ',' delimiter: line 88 column 52 (char 6932)
+2025-10-03 05:34:36,162 - root - ERROR - [parallel_hindi_translator.py:421] - Response content: [
+{
+"question": "यदि एक निश्चित कोड में POLICE को QPMJDF लिखा जाता है, तो DELHI को उस कोड में कैसे लिखा जाएगा?",
+"options": ["(a) EFMIJ", "(b) CDKGH", "(c) EFMIJ", "(d) DELHI"],
+"answer": "उत्तर(a) : प्रत्येक अक्षर को वर्णमाला में अगले अक्षर से बदला जाता है",
+"explanation": "इस कोड में, प्रत्येक अक्षर को वर्णमाला में अगले अक्षर से बदला जाता है। इसलिए:\nD → E\nE → F\nL → M\nH → I\nI → J\nअतः, DELHI बन जाता है EFMIJ",
+"grade": "Clerical Tier I",
+"exam_name": "Delhi Police Constable",
+"exam_category": "तार्किक क्षमता",
+"exam_sub_category": "कोडिंग-डिकोडिंग",
+"svg_code": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='50' y='50' width='300' height='200' fill='#E6F2FF' stroke='#003366' stroke-width='2'/><text x='100' y='100' font-family='Arial' font-size='14' fill='#333333'>मूल:</text><text x='100' y='150' font-family='Arial' font-size='14' fill='#333333'>कोडित:</text><path d='M80,120 L320,120' stroke='#0066CC' stroke-width='1' stroke-dasharray='5,5'/></svg>",
+"svg_e...
+2025-10-03 05:34:36,162 - __main__ - WARNING - [parallel_hindi_translator.py:688] - No translations returned for batch delhi_police_constable_questions_1759469624
+2025-10-03 05:34:37,292 - root - INFO - [parallel_hindi_translator.py:514] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-03 05:34:37,292 - __main__ - INFO - [parallel_hindi_translator.py:661] - Processing batch delhi_police_constable_questions_1759469677 with 10 records
+2025-10-03 05:34:37,302 - root - INFO - [parallel_hindi_translator.py:309] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:35:31,242 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-10-03 05:35:31,309 - root - INFO - [parallel_hindi_translator.py:322] - Claude response type: <class 'anthropic.types.message.Message'>
+2025-10-03 05:35:31,309 - root - INFO - [parallel_hindi_translator.py:323] - Claude response content type: <class 'list'>
+2025-10-03 05:35:31,310 - root - INFO - [parallel_hindi_translator.py:324] - Claude response content length: 1
+2025-10-03 05:35:31,310 - root - INFO - [parallel_hindi_translator.py:328] - Response text length: 7753 characters
+2025-10-03 05:35:31,310 - root - INFO - [parallel_hindi_translator.py:329] - Response preview: [
+{
+"question": "यदि एक वर्ग का परिमाप 40 cm है, तो उसका क्षेत्रफल क्या होगा?",
+"options": ["(a) 100 sq cm", "(b) 400 sq cm", "(c) 25 sq cm", "(d) 225 sq cm"],
+"answer": "उत्तर(a) : क्षेत्रफल 100 sq c...
+2025-10-03 05:35:31,310 - root - INFO - [parallel_hindi_translator.py:330] - Claude API translation completed successfully
+2025-10-03 05:35:31,311 - root - INFO - [parallel_hindi_translator.py:378] - Extracting JSON from response content length: 7753 characters
+2025-10-03 05:35:31,311 - root - INFO - [parallel_hindi_translator.py:379] - Content preview: [
+{
+"question": "यदि एक वर्ग का परिमाप 40 cm है, तो उसका क्षेत्रफल क्या होगा?",
+"options": ["(a) 100 sq cm", "(b) 400 sq cm", "(c) 25 sq cm", "(d) 225 sq cm"],
+"answer": "उत्तर(a) : क्षेत्रफल 100 sq cm है। यदि परिमाप 40 cm है, तो प्रत्येक भुजा 10 cm है, इसलिए क्षेत्रफल = 10 × 10 = 100 sq cm।",
+"explanation": "वर्ग का परिमाप = 4 × भुजा\n40 = 4 × भुजा\nभुजा = 40 ÷ 4 = 10 cm\nवर्ग का क्षेत्रफल = भुजा × भुजा\n= 10 × 10 = 100 sq cm",
+"grade": "Clerical Tier I",
+"exam_name": "Delhi Police Constable",
+...
+2025-10-03 05:35:31,311 - root - INFO - [parallel_hindi_translator.py:388] - JSON array indices: start=0, end=6681
+2025-10-03 05:35:31,311 - root - ERROR - [parallel_hindi_translator.py:420] - Failed to parse JSON response: Expecting ',' delimiter: line 88 column 98 (char 6681)
+2025-10-03 05:35:31,311 - root - ERROR - [parallel_hindi_translator.py:421] - Response content: [
+{
+"question": "यदि एक वर्ग का परिमाप 40 cm है, तो उसका क्षेत्रफल क्या होगा?",
+"options": ["(a) 100 sq cm", "(b) 400 sq cm", "(c) 25 sq cm", "(d) 225 sq cm"],
+"answer": "उत्तर(a) : क्षेत्रफल 100 sq cm है। यदि परिमाप 40 cm है, तो प्रत्येक भुजा 10 cm है, इसलिए क्षेत्रफल = 10 × 10 = 100 sq cm।",
+"explanation": "वर्ग का परिमाप = 4 × भुजा\n40 = 4 × भुजा\nभुजा = 40 ÷ 4 = 10 cm\nवर्ग का क्षेत्रफल = भुजा × भुजा\n= 10 × 10 = 100 sq cm",
+"grade": "Clerical Tier I",
+"exam_name": "Delhi Police Constable",
+"exam_category": "परिमाणात्मक अभिरुचि",
+"exam_sub_category": "क्षेत्रमिति",
+"svg_code": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='100' y='50' width='200' height='200' fill='#E6F2FF' stroke='#003366' stroke-width='2'/><line x1='100' y1='50' x2='300' y2='50' stroke='#0066CC' stroke-width='1.5'/><text x='190' y='40' font-family='Arial' font-size='12' fill='#333333'>s</text></svg>",
+"svg_explanation": "",
+"options_svg": null,
+"source_id": "68da226764227f9cc0f483fb"
+},
+{...
+2025-10-03 05:35:31,312 - __main__ - WARNING - [parallel_hindi_translator.py:688] - No translations returned for batch delhi_police_constable_questions_1759469677
+2025-10-03 05:35:32,460 - root - INFO - [parallel_hindi_translator.py:514] - Retrieved 10 untranslated records from delhi_police_constable_questions
+2025-10-03 05:35:32,460 - __main__ - INFO - [parallel_hindi_translator.py:661] - Processing batch delhi_police_constable_questions_1759469732 with 10 records
+2025-10-03 05:35:32,470 - root - INFO - [parallel_hindi_translator.py:309] - Making Claude API request with model: claude-3-5-sonnet-20241022
+2025-10-03 05:35:57,415 - __main__ - INFO - [parallel_hindi_translator.py:655] - Received shutdown signal, initiating graceful shutdown...
